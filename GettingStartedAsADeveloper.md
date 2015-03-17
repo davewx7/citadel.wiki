@@ -56,7 +56,7 @@ If you e.g. change the rules of a card (say by editing cards-blood.cfg the file 
 
 Likewise you can edit campaign scenarios, and make most other modifications without worrying about the matchmaking or game servers at all.
 
-** Important files
+## Important files
 
 Here are some important files under the Citadel module:
 
