@@ -14,7 +14,7 @@ To do this, go to the location of your Argentum Age ("Citadel") install, and edi
 
 You'll also see an argument "--auto-update-module". Remove this argument. Leave the "--auto-update-anura"  argument as this is what keeps Anura itself updating and there is probably no reason for you to build Anura yourself, you can just rely on the updates.
 
-Now, get the Argentum Age module from https://github.com/davewx7/Citadel -- make sure you switch to the **trunk** branch. That's what we're doing active development on. Do not get the 'master' branch. 
+Now, get the Argentum Age module from https://github.com/davewx7/Citadel
 
 You want to sync the module to under your install, [install location]\modules\citadel_dev (or a different name to citadel_dev if you chose something different above).
 
@@ -28,7 +28,7 @@ To build Anura yourself, consult these instructions (it talks about Frogatto, an
 
 Alternatively you can just use the binary available at http://theargentlark.com/david/ArgentumAge-OSX.zip. However, currently you will have to update this binary periodically (whenever we update it).
 
-Next, you will want to get the Argentum Age game files from Git. You can get them from here: https://github.com/davewx7/Citadel -- make sure to switch to the trunk branch, not the default master branch. Sync these files to [Anura install location]/modules/citadel_dev
+Next, you will want to get the Argentum Age game files from Git. You can get them from here: https://github.com/davewx7/Citadel
 
 Then you want to tell Anura that citadel_dev is the module you want to run. To do this, edit the master-config.cfg file in the install, and add to the "arguments" a "--module=citadel_dev" argument (removing any existing --module argument). Also remove any "--auto-update-module" directory since we don't want to do automatic updates when developing.
 
@@ -36,7 +36,7 @@ Now when you run the Anura binary it should run with the Citadel development fil
 
 ## Linux users
 
-Sync anura from https://github.com/anura-engine/anura switch to the trunk branch. Sync citadel from https://github.com/davewx7/Citadel and put it under [anura location]/modules/citadel switch it to the trunk branch as well.
+Sync anura from https://github.com/anura-engine/anura . Sync citadel from https://github.com/davewx7/Citadel and put it under [anura location]/modules/citadel
 
 Build anura by using 'make'. You may need to install some dependencies.
 
