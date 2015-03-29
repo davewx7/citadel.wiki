@@ -4,29 +4,25 @@ We assume you know the basics of editing text files, and how to use github. If y
 
 # Getting setup to develop
 
-## Windows users
+## Windows/Mac users
 
-You have probably downloaded the Windows binary (from http://theargentlark.com/david/ArgentumAge-setup.exe) right? If you haven't, get that now.
+You should have downloaded Argentum Age:
 
-Next you want to locate the directory that the Argentum Age game rules are synced to. This should look something like User\(your username)\AppData\Roaming\citadel\dlc\citadel
+ - Windows: http://theargentlark.com/david/ArgentumAge-setup.exe
+ - OSX: http://theargentlark.com/david/ArgentumAge-OSX.zip
 
-This directory is automatically updated, and we don't want to interfere with that, but we can put another set of game rules in a parallel directory. So, sync the citadel github at https://github.com/davewx7/Citadel into  User\(your username)\AppData\Roaming\citadel\dlc\citadel_dev -- i.e. exactly the same but just with a citadel_dev instead of citadel on the end. You can look inside the directories and make sure the file structures inside citadel and citadel_dev are similar, they should be.
+You should have run the game at least once and started it up. Then quit the game.
 
-You now have two alternative versions of the game on your system, one automatically syncing with the latest user version and one from github. Now to tell the game to load from the citadel_dev directory. To do this you want to go to the folder you installed Argentum Age into and find the **master-config.cfg** file. When you open this, at the very end of the arguments line you should see "--module=citadel". Change this to "--module=citadel_dev". It is very important you only change the LAST occurrence of this in the line, after the "--args". Leave the rest untouched.
+Now, you want to locate the directory that the Argentum Age game rules are synced to.
 
-Now when you run Argentum Age it will use your citadel_dev folder, and you can modify files in this folder, sync from Github and develop as normal!
+ - On Windows this will be something like User\(your username)\AppData\Roaming\citadel\dlc\citadel
+ - On OSX this will be something like ~/Library/Application Support/citadel/dlc/citadel
 
-## Mac users
+Delete this directory (or rename it to something else) and in its place sync the citadel github from https://github.com/davewx7/Citadel
 
-You should have gotten Argentum Age from http://theargentlark.com/david/ArgentumAge-OSX.zip -- and would have unzipped it into an ArgentumAge-OSX.app application.
+You want to make sure the auto update process doesn't overwrite what you have from github though. To do this you want to go to the folder you installed Argentum Age into and find the **master-config.cfg** file. Find the argument reading "--update-module=true" and change it to "--update-module=false"
 
-Locate the directory that Argentum Age's game rules are synced into. It should be something like ~/Library/Application Support/citadel/dlc/citadel -- this folder holds all the Argentum Age data. It gets automatically synced when you run Argentum Age and we don't want to interfere with this. What we want to do is create a parallel directory which contains the same data, but synced from the Argentum Age github repository at https://github.com/davewx7/Citadel
-
-Sync the repository to ~/Library/Application Support/citadel/dlc/citadel_dev -- the exact same path just with an extra _dev on the end.
-
-Now we just have to tell Argentum Age to load this folder when it starts up. Edit ArgentumAge.app/Contents/Resources/master-config.cfg and change the very LAST argument that says "--module=citadel" to "--module=citadel_dev" -- leave the other similar arguments untouched.
-
-This changes the game to use your citadel_dev directory when you run it. You are now ready to develop.
+Now when you run Argentum Age it will use what you synced from github. It might still do some automatic updates to update the Anura engine, but will leave you to sync your game data from github. You're ready to develop.
 
 ## Linux users
 
