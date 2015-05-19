@@ -32,7 +32,8 @@ Build anura by using 'make'. You may need to install some dependencies. More inf
 
 Run the game with **./anura --module=citadel**
 
-To adjust the resolution / enable full screen from the start, use **./anura --module=Citadel --fullscreen --width=1366 --height=768**
+To adjust the resolution / enable full screen from the start, use e.g.
+    ./anura --module=Citadel --fullscreen --width=1366 --height=768
 
 To run a local matchmaking server and connect several clients to it for testing, I use a pair of scripts like this:
 
