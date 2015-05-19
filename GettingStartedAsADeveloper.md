@@ -28,9 +28,43 @@ Now when you run Argentum Age it will use what you synced from github. It might 
 
 Sync anura from https://github.com/anura-engine/anura . Sync citadel from https://github.com/davewx7/Citadel and put it under [anura location]/modules/citadel
 
-Build anura by using 'make'. You may need to install some dependencies.
+Build anura by using 'make'. You may need to install some dependencies. More info here: https://github.com/anura-engine/anura/blob/trunk/INSTALL
 
 Run the game with **./anura --module=citadel**
+
+To adjust the resolution / enable full screen from the start, use **./anura --module=Citadel --fullscreen --width=1366 --height=768**
+
+To run a local matchmaking server and connect several clients to it, I use a pair of scripts like this:
+
+    $ cat local_citadel.sh 
+    #!/bin/bash
+    if [[ $# -ge 1 ]]; then
+      gdb -q -batch -ex "run" -ex "bt" --args ./anura --module=Citadel --user="$1" --pass="$2" --fullscreen --width=1366 --height=768 --server=localhost:23456
+    else
+      gdb -q -batch -ex "run" -ex "bt" --args ./anura --module=Citadel --fullscreen --width=1366 --height=768 --server=localhost:23456
+    fi
+
+
+    $ cat launch.exe 
+    #!/bin/bash
+    
+    tab="--tab"
+    cmd0="bash -c './anura --db-json-file=db.json --module=Citadel --utility=tbs_matchmaking_server';bash"
+    cmd1="bash -c './local_citadel.exe user1 password';bash"
+    cmd2="bash -c './local_citadel.exe user2 password';bash"
+    cmd3="bash -c './local_citadel.exe user3 password';bash"
+    
+    foo=""
+    
+    foo+=($tab -e "$cmd0")
+    foo+=($tab -e "$cmd1")
+    foo+=($tab -e "$cmd2")
+    foo+=($tab -e "$cmd3")
+    
+    gnome-terminal "${foo[@]}"
+    
+    exit 0
+
 
 # Development process
 
