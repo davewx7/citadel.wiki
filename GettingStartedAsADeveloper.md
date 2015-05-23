@@ -36,14 +36,16 @@ To adjust the resolution / enable full screen from the start, use e.g.
 
     ./anura --module=Citadel --fullscreen --width=1366 --height=768
 
-To run a local matchmaking server and connect several clients to it for testing, I use a pair of scripts like this:
+At time of writing I recommend not using fullscreen, because of some issues with alt-tabbing out of it which you often want to do when developing.
+
+Generally this is the only thing you should need if you want to create *content* for argentum age -- you will be able to modify the local game files and have them appear in game for you. If you want to develop more than that e.g. make modifications to the client-server protocol, you will probably want to be able to run a local matchmaking server with modifications and connect several clients to it for testing. I use a pair of scripts like this:
 
     $ cat local_citadel.sh 
     #!/bin/bash
     if [[ $# -ge 1 ]]; then
-      gdb -q -batch -ex "run" -ex "bt" --args ./anura --module=Citadel --user="$1" --pass="$2" --fullscreen --width=1366 --height=768 --server=localhost:23456
+      gdb -q -batch -ex "run" -ex "bt" --args ./anura --module=Citadel --user="$1" --pass="$2" --width=1366 --height=718 --server=localhost:23456
     else
-      gdb -q -batch -ex "run" -ex "bt" --args ./anura --module=Citadel --fullscreen --width=1366 --height=768 --server=localhost:23456
+      gdb -q -batch -ex "run" -ex "bt" --args ./anura --module=Citadel --width=1366 --height=718 --server=localhost:23456
     fi
 
 
@@ -76,7 +78,7 @@ When you start Argentum Age, it connects to the Argentum Age **matchmaking serve
 
 If you start a multiplayer game of Argentum Age, a **game server** is started and the clients connect to it. It arbitrates moves.
 
-However, if you start a campaign game vs the AI, an **internal game server** on your local machine is started and you play on that. This means that if you edit most data files and game rules locally they will show up in local games against the AI without any problems. This makes it very convenient to develop without having to run your own matchmaking server or game server.
+However, if you start a campaign game vs the AI, an game server on your local machine is started and you play on that. This means that if you edit most data files and game rules locally they will show up in local games against the AI without any problems. This makes it very convenient to develop without having to run your own matchmaking server or game server manually.
 
 If you e.g. change the rules of a card (say by editing cards-blood.cfg the file containing all Entropia cards) it will show up in your local games though not if you play an online game against someone.
 
@@ -91,3 +93,5 @@ Here are some important files under the Citadel module:
  * data/campaign-*.cfg: Each one of these files contains a single 'campaign'. That is the set of scenarios at a location
  * data/classes/*.cfg: This contains most of the **rules logic** of Argentum Age. All the game rules are implemented in here. In particular, game.cfg, card.cfg, player.cfg, and creature.cfg contain all the game rules.
  * data/objects/*.cfg: This contains most of the **presentation logic** of Argentum Age. It uses information from the classes to present the UI to the user.
+
+ * images/portraits/*.png: This contains all the card art.
