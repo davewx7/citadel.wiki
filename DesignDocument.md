@@ -44,6 +44,12 @@ When the Spire was first created was the golden, or "gilded" age, a time of perf
 
 This led to a time of war but also of heroic acts of bravery. Of great giants and creatures, men and women of renown roaming out on adventure, going into battle in the worlds of the Spire. This is the Silver Age. The Argentum Age.
 
+Argentum Age takes place in a slightly surreal fantasy world full of magic, but also with anachronistic steampunk and cyberpunk features. There will be no mundane 'modern' weapons such as guns. There might be computer-like devices, electronic-looking lights, etc.
+
+## Character diversity
+
+Human or human-like characters in Argentum Age should be chosen with a diverse range of races and balanced gender ratios. Characters should not be sexualized.
+
 ## The five schools of Magic
 
 ### Entropia
