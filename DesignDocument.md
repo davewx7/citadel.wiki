@@ -55,9 +55,13 @@ Human or human-like characters in Argentum Age should be chosen with a diverse r
 ### In Brief
 
 Aether: Magic of faith and the divine
-Entropia: Magic of chaos and death
+
+Entropia: Magic of death and chaos
+
 Gaea: Magic of nature and the wild
+
 Sapienza: Arcane magic and magic of the elements
+
 Materia: Magic of wealth and empire
 
 ### Gameplay
