@@ -52,9 +52,19 @@ Human or human-like characters in Argentum Age should be chosen with a diverse r
 
 ## The five schools of Magic
 
-### Entropia
+### In Brief
 
-#### Primary
+Aether: Magic of faith and the divine
+Entropia: Magic of chaos and death
+Gaea: Magic of nature and the wild
+Sapienza: Arcane magic and magic of the elements
+Materia: Magic of wealth and empire
+
+### Gameplay
+
+#### Entropia
+
+##### Primary
 * Life Drain
 * Benefits from creatures dying
 * Reanimating the dead
@@ -63,21 +73,21 @@ Human or human-like characters in Argentum Age should be chosen with a diverse r
 * Transforming creatures
 * Destroying creatures
 
-#### Secondary
+##### Secondary
 * Flying
 * Converting creatures into mana (only if the creatures are dying)
 * Converting creatures into cards (only if the creatures are dying)
 * Creature bonuses (static bonuses from other creatures)
 
-#### Bad at
+##### Bad at
 * Directly removing wounds
 * Ranged attacks
 * Armor
 
 
-### Aether
+#### Aether
 
-#### Primary
+##### Primary
 * Removing wounds
 * Adding life
 * First Strike
@@ -87,19 +97,19 @@ Human or human-like characters in Argentum Age should be chosen with a diverse r
 * Reducing attack
 * Adding exhaust
 
-#### Secondary
+##### Secondary
 * Benefits from creatures dying (only their own creatures)
 * Regeneration (spells give Regeneration)
 * Creature bonuses (static bonuses from buildings)
 
-#### Bad at
+##### Bad at
 * Directly damaging
 * Massive creatures
 * Creatures that grow
 
-### Gaea
+#### Gaea
 
-#### Primary
+##### Primary
 * Massive creatures
 * Aggressive creatures with lots of attack
 * Regeneration
@@ -111,12 +121,12 @@ Human or human-like characters in Argentum Age should be chosen with a diverse r
 * Removing exhaust
 * Creature bonuses (in large, temporary bursts; response)
 
-#### Secondary
+##### Secondary
 * Cover (spells give Cover)
 * Poisoned (creatures give Poisoned to others)
 * Removing wounds (creatures remove their own wounds)
 
-#### Bad at
+##### Bad at
 * Ranged attacks
 * First strike
 * Direct damage from spells
@@ -124,9 +134,9 @@ Human or human-like characters in Argentum Age should be chosen with a diverse r
 * Drawing cards
 
 
-### Materia
+#### Materia
 
-#### Primary
+##### Primary
 * Armor
 * Ranged attacks
 * Converting creatures into mana
@@ -136,17 +146,17 @@ Human or human-like characters in Argentum Age should be chosen with a diverse r
 * Constant mana boosts
 * Creature bonuses (moderate, permanent bonuses with an equipment flavor)
 
-#### Secondary
+##### Secondary
 * Relocating creatures (only friendly creatures)
 * Lands that grant life and other creature bonuses
 
-#### Bad at
+##### Bad at
 * Flying
 * Drawing cards
 
-### Sapienza
+#### Sapienza
 
-#### Primary
+###### Primary
 * Drawing cards
 * Deck and hand manipulation
 * Relocating creatures
@@ -154,10 +164,10 @@ Human or human-like characters in Argentum Age should be chosen with a diverse r
 * Converting creatures into cards
 * Transforming creatures
 
-#### Secondary
+##### Secondary
 * Removing wounds (creatures remove their own wounds)
 * Creature bonuses (transformation and evolution)
 
-#### Bad at
+##### Bad at
 * Combat abilities
 * Large creatures
