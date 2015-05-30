@@ -86,6 +86,7 @@ Human or human-like characters in Argentum Age should be chosen with a diverse r
 * Mobility
 * Counter Magic (dodges, counterspells, reversals, applyable cover, ect.)
 
+
 #### Aether
 
 ##### Style
@@ -104,6 +105,7 @@ Human or human-like characters in Argentum Age should be chosen with a diverse r
 * Speed boosts
 * Creatures with high stats for their price
 * Direct Damage to the other player (to the point of being nearly forbidden)
+
 
 #### Gaea
 
@@ -124,6 +126,7 @@ Human or human-like characters in Argentum Age should be chosen with a diverse r
 * Spells that directly deal damage to players (to the point of being forbidden)
 * Efficient trading mechanisms
 * Buildings
+
 
 #### Materia
 
@@ -144,6 +147,7 @@ Human or human-like characters in Argentum Age should be chosen with a diverse r
 * Removal or disabling effects of any kind.
 * Counter Magic Effects
 * Card Draw
+
 
 #### Sapienza
 
