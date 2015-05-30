@@ -100,7 +100,7 @@ Human or human-like characters in Argentum Age should be chosen with a diverse r
 * The ability to remove abilities/buffs and/or blunt enemy offenses.
 * Efficient trading mechanisms particularly first strike.
 
-##### Weak Access to
+##### Weak Access to:
 * Damage
 * Speed boosts
 * Creatures with high stats for their price
@@ -144,7 +144,7 @@ Human or human-like characters in Argentum Age should be chosen with a diverse r
 * Buildings
 * Armor
 
-##### Weak Access to
+##### Weak Access to:
 * Removal or disabling effects of any kind.
 * Counter Magic Effects
 * Card Draw
