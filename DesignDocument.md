@@ -64,112 +64,104 @@ Human or human-like characters in Argentum Age should be chosen with a diverse r
 
 ### Gameplay
 
+* The following is a description of how the schools play and the strengths and capabilities of them. If a capability is not mentioned it may exist in the school but options in schools that specialize in it will likely be better. If it is mentioned in weak access to, it may exist in a school but as a limited/weak option.
+
 #### Entropia
 
-##### Primary
-* Life Drain
-* Benefits from creatures dying
-* Reanimating the dead
-* Removing life
-* Poisoned
-* Transforming creatures
-* Destroying creatures
+##### Style
+* Entropia has a theme of power at a price, and frequently the price is the players own life or sacrifice of creatures.
+* Entropia has the most abilities of any school revolving around creatures dieing/being sacrificed and recovering dead creatures.
+* If anything in Entropia gains life, it's likely at the expense of something else.
+* Entropia spells are much more likely to cause things to lose life or directly destroy them than to deal damage.
+* Entropia generally has poor combat stats for the cost, particularly in the life department but benefits from trading.
 
-##### Secondary
-* Flying
-* Converting creatures into mana (only if the creatures are dying)
-* Converting creatures into cards (only if the creatures are dying)
-* Creature bonuses (static bonuses from other creatures)
+##### Strong Access to:
+* Hard Removal
+* Poison and disabling effects
+* Effects that directly damage the other player
 
-##### Bad at
-* Directly removing wounds
-* Ranged attacks
-* Armor
+##### Weak Access to:
+* Individual creature buffs that do not require some sacrifice
+* Efficient Trading Mechanisms (First strike, range) except for drain life.
+* Mobility
+* Counter Magic (dodges, counterspells, reversals, applyable cover, ect.)
 
-
 #### Aether
 
-##### Primary
-* Removing wounds
-* Adding life
-* First Strike
-* Cover
-* Flying
-* Moving multiple tiles per turn
-* Reducing attack
-* Adding exhaust
+##### Style
+* Aether has great ability to control the field and keep their creatures alive at the expense of having limited ability to press their advantage.
+* Aether will tend much more towards creatures with high life and low attack and effects that give life than which deal damage.
+* Aether tends to use efficient trading mechanisms on their creatures to deal with small threats and effects on their spells to deal with large threats.
+* Aether has very limited ability to win quickly or suddenly.
 
-##### Secondary
-* Benefits from creatures dying (only their own creatures)
-* Regeneration (spells give Regeneration)
-* Creature bonuses (static bonuses from buildings)
+##### Strong Access to:
+* Life gain (both player and creatures) and other individual creature buffs.
+* The ability to remove abilities/buffs and/or blunt enemy offenses.
+* Efficient trading mechanisms particularly first strike.
 
-##### Bad at
-* Directly damaging
-* Massive creatures
-* Creatures that grow
+##### Weak Access to
+* Damage
+* Speed boosts
+* Creatures with high stats for their price
+* Direct Damage to the other player (to the point of being nearly forbidden)
 
 #### Gaea
 
-##### Primary
-* Massive creatures
-* Aggressive creatures with lots of attack
-* Regeneration
-* Haste
-* Marauder
-* Creatures that grow
-* Destroying buildings and land
-* Summoning multiple creatures at once
-* Removing exhaust
-* Creature bonuses (in large, temporary bursts; response)
+##### Style
+* Gaea is partially focused on gaining control of the board through quantity and size/speed of its creatures.
+* Gaea invocations are heavily focused on helping them push their creatures forward and through their enemies.
+* Gaea is much more likely to have effects that give temporary bursts of mana than sustained mana over time.
+* Gaea has access to many effects that benefit from lands particularly terrain
 
-##### Secondary
-* Cover (spells give Cover)
-* Poisoned (creatures give Poisoned to others)
-* Removing wounds (creatures remove their own wounds)
+##### Strong Access to:
+* Creature buffs, particularly bursty aggressive ones and speed boosts.
+* Creatures that get stronger as they stay on the board.
+* Creatures that are strong and/or fast.
+* Spells which destroy lands and/or buildings
 
-##### Bad at
-* Ranged attacks
-* First strike
-* Direct damage from spells
+##### Weak Access to:
+* Spells that directly damage or remove creatures (to the point of being nearly forbidden)
+* Spells that directly deal damage to players (to the point of being forbidden)
+* Efficient trading mechanisms
 * Buildings
-* Drawing cards
-
 
 #### Materia
 
-##### Primary
-* Armor
-* Ranged attacks
-* Converting creatures into mana
-* Altering summoning locations
-* Indestructible
+##### Style
+* Materia isn't fast (in terms of style, creatures may move extra and cards may move creatures but material as a whole doesn't lend itself to lots of pressure early). and rarely does damage in any unconventional way and mostly relies on being able to be tougher than anyone else to crush through in the end.
+* Like Gaea, Materia is very much focused on controlling the board with efficient creatures but with an emphasis on durability and staying power over aggression.
+* Materia is exceptionally resistant to conventional damage but somewhat vulnerable to other methods of removal.
+* Materia has strong permanent mana gain in its lands and options to protect it.
+* Materia is much more likely to give permanent creature buffs than temporary ones.
+
+##### Strong Access to:
+* Permanent mana gain.
+* Creature Buffs
 * Buildings
-* Constant mana boosts
-* Creature bonuses (moderate, permanent bonuses with an equipment flavor)
+* Armor
 
-##### Secondary
-* Relocating creatures (only friendly creatures)
-* Lands that grant life and other creature bonuses
-
-##### Bad at
-* Flying
-* Drawing cards
+##### Weak Access to
+* Removal or disabling effects of any kind.
+* Counter Magic Effects
+* Card Draw
 
 #### Sapienza
 
-###### Primary
-* Drawing cards
-* Deck and hand manipulation
-* Relocating creatures
-* Directly adding wounds
-* Converting creatures into cards
-* Transforming creatures
+###### Style
+* Sapienza has the weakest ability to efficiently put power on the board in the form of creatures but makes up for it by having by far the most versatile, varied, and powerful set of evocations of any school and the card draw to help them have just the effect they need in their hand at any time.
+* Sapienza is more likely to transform or deal direct damage with their invocations than they are to have access to hard removal.
+* Sapienza relies on trickery to protect its creatures from their generally higher stat counter parts and to keep them alive long enough to cross the enemy finish line.
+* Sapienza is much more likely to decrease the price of their cards than to gain mana.
+* Sapienza creatures are more likely than any school to have activated abilities and/or abilities that you actively have to pay attention to in your planning.
 
-##### Secondary
-* Removing wounds (creatures remove their own wounds)
-* Creature bonuses (transformation and evolution)
+##### Strong Access to:
+* Card Draw/Deck Manipulation/Permanent hand size bonuses
+* Counter Magic Effects
+* Creature Relocation
+* Direct damage spells (to both creatures and players)
+* Transformation and other ability nullifying effects.
 
-##### Bad at
-* Combat abilities
+##### Weak Access to:
+* Creature buffs
+* Efficient creatures
 * Large creatures
