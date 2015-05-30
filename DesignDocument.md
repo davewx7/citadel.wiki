@@ -119,6 +119,7 @@ Human or human-like characters in Argentum Age should be chosen with a diverse r
 * Creature buffs, particularly bursty aggressive ones and speed boosts.
 * Creatures that get stronger as they stay on the board.
 * Creatures that are strong and/or fast.
+* Effects which allow them to put many creatures on the field at a time.
 * Spells which destroy lands and/or buildings
 
 ##### Weak Access to:
