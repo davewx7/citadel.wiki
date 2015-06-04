@@ -30,6 +30,10 @@ Sync anura from https://github.com/anura-engine/anura . Sync citadel from https:
 
 Build anura by using 'make'. You may need to install some dependencies. More info here: https://github.com/anura-engine/anura/blob/trunk/INSTALL
 
+Note that the makefile uses the headers which are included in the repository, not the ones on your system (may have changed since time of writing this). If your build is broken this may be the cause.
+
+The licensed font for Argentum Age is "Core Mellow". It is not licensed such that it can be placed in the git repo. To install it, download this zip file and extract it to "/data/fonts" inside the Citadel module. If you don't you will get the fallback font instead. http://theargentlark.com/david/core-mellow.zip
+
 Run the game with **./anura --module=citadel**
 
 To adjust the resolution / enable full screen from the start, use e.g.
