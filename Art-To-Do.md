@@ -5,7 +5,7 @@
 * Darkwood Denizen DONE
 * Green Adder -- A vicious snake. Can be anything as long as it has very low health very high attack.
 * Cave Troll (LUCY - IN PROGRESS) -- A powerful creature that regenerates its health.
-* Goblin King -- Should probably be renamed something like "Guardian Lord". Basically one of the forest guardian creatures and when he's summoned he brings along other guardians as well (one on each side of him) and buffs nearby guardians
+* Guardian King -- DONE - Lucy
 * Call of the Pack DONE
 * Nature's Blessing -- Spell which gives you bonus mana
 * Outsmart the Guards DONE
