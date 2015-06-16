@@ -64,6 +64,7 @@
 * Astral Walk -- A spell which lets you make a creature move forward or backward one space.
 * Mage Tower -- DONE - Stephen
 * Translocate -- DONE - Lisa
+* Fire Elemental -- IN PROGRESS - Lisa
 
 #MATERIA
 
