@@ -75,7 +75,7 @@
 * Thunderer -- A creature that uses a steampunk-looking gun/rifle. Perhaps a dwarf?
 * Dwarvish Armourer -- A creature with high armor/resistance to damage.
 * Wall of Stone DONE
-* Guard Post -- A tower which can shoot in all directions around it.
+* Guard Post -- DONE -- Sara
 * Oldric's Trap -- A land which has a 'trap' in it. When an enemy creature goes on it it will take damage. Maybe a pit of spikes?
 * Armed to the Teeth
 * Toughness -- A spell which gives an attack/armor/life buff to all your creatures.
