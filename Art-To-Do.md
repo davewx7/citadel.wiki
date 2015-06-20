@@ -42,7 +42,7 @@
 * Soothsayer DONE
 * Vampire -- A creature which drains life on attacks.
 * Dark Emissary -- Gains control of enemies when it kills them.
-* Blood Altar -- A land which makes it so when creatures die the enemy takes damage.
+* Blood Altar -- Stephen -- A land which makes it so when creatures die the enemy takes damage.
 * Ghost -- A creature which returns to your hand when it dies.
 * Curse -- A spell which does a small amount of damage to an enemy creature or player
 * Grave Stalker DONE - Stephen
@@ -68,7 +68,7 @@
 
 #MATERIA
 
-* Janus, the Great -- A powerful general. Could be male or female. Gives a huge buff to your creatures.
+* Janus, the Great -- Stephen -- A powerful general. Could be male or female. Gives a huge buff to your creatures.
 * Oldric, Lord of the Hold
 * King's Rider -- A cavalry creature, moves two spaces each turn.
 * Mercenary DONE
