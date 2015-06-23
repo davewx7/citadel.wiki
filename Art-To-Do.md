@@ -10,7 +10,7 @@
 * Nature's Blessing -- Lucy (In progress) -- Spell which gives you bonus mana
 * Outsmart the Guards DONE
 * Furious Rampage-- Lucy (In progress)  -- Spell which buffs a single creature heavily for one turn making it faster and more powerul. Should maybe show a vicious looking creature in a rage. Or could just be a red texture or something. :)
-* Cover -- Spell which makes it so a creature can't be targetted by enemy spells (like Rihn's Anointed)
+* Cover -- DONE -- Spell which makes it so a creature can't be targetted by enemy spells (like Rihn's Anointed)
 * Intense Warfare-- Lucy (In progress)  -- Spell which makes it so all your creatures move and attack twice this turn. Might show creatures charging forward viciously.
 * Savage Lands -- DONE - Sara
 * Forest -- DONE - Sara
