@@ -1,56 +1,56 @@
 #GAEA  
 
-* Grizzis, Lord of the Hunt -- Gaea lord that gives your creatures a buff and haste
+* Grizzis, Lord of the Hunt -- Lucy (In progress) Gaea lord that gives your creatures a buff and haste
 * Wolf Rider DONE
 * Darkwood Denizen DONE
-* Green Adder -- A vicious snake. Can be anything as long as it has very low health very high attack.
-* Cave Troll (LUCY - IN PROGRESS) -- A powerful creature that regenerates its health.
+* Green Adder-- Lucy (In progress)  -- A vicious snake. Can be anything as long as it has very low health very high attack.
+* Cave Troll Done - Lucy -- A powerful creature that regenerates its health.
 * Guardian King -- DONE - Lucy
 * Call of the Pack DONE
-* Nature's Blessing -- Spell which gives you bonus mana
+* Nature's Blessing -- Lucy (In progress) -- Spell which gives you bonus mana
 * Outsmart the Guards DONE
-* Furious Rampage -- Spell which buffs a single creature heavily for one turn making it faster and more powerul. Should maybe show a vicious looking creature in a rage. Or could just be a red texture or something. :)
+* Furious Rampage-- Lucy (In progress)  -- Spell which buffs a single creature heavily for one turn making it faster and more powerul. Should maybe show a vicious looking creature in a rage. Or could just be a red texture or something. :)
 * Cover -- Spell which makes it so a creature can't be targetted by enemy spells (like Rihn's Anointed)
-* Intense Warfare -- Spell which makes it so all your creatures move and attack twice this turn. Might show creatures charging forward viciously.
+* Intense Warfare-- Lucy (In progress)  -- Spell which makes it so all your creatures move and attack twice this turn. Might show creatures charging forward viciously.
 * Savage Lands -- DONE - Sara
 * Forest -- DONE - Sara
 
 #AETHER
 
 * Divine Restoration Lisa -- DONE
-* Rihn, Incarnate -- The Goddess of Aether, indestructible and very powerful.
-* Blessed Lance -- A spell which Gives one of your creatures First Strike. Can just show a long looking lance maybe?
-* Orin's Phalanx -- A fairly expensive, powerful creature who has first strike. Probably should have a shield and very long looking spear/pike.
-* Inquisition -- A spell which lets you look at the opponent's hand and makes them discard a spell.
+* Rihn, Incarnate-- Lucy (In progress)  -- The Goddess of Aether, indestructible and very powerful.
+* Blessed Lance-- Lucy (In progress)  -- A spell which Gives one of your creatures First Strike. Can just show a long looking lance maybe?
+* Orin's Phalanx-- Lucy (In progress)  -- A fairly expensive, powerful creature who has first strike. Probably should have a shield and very long looking spear/pike.
+* Inquisition-- Lucy (In progress)  -- A spell which lets you look at the opponent's hand and makes them discard a spell.
 * Blessing of Endurance -- A spell which gives one of your creatures a permanent health buff.
 * Inquisitor DONE
 * Rihn's Anointed DONE
-* Disciple -- A basic Aether creature. No special abilities. Should look like a simple devout disciple.
+* Disciple-- Lucy (In progress)  -- A basic Aether creature. No special abilities. Should look like a simple devout disciple.
 * Dawn Obelisk DONE
-* Temple Guard -- A slightly more powerful Aether creature than Disciple. Has First Strike. Not as powerful as Orin's Phalanx.
-* Silence -- A spell which makes a creature lose all its special abilities etc.
+* Temple Guard-- Lucy (In progress)  -- A slightly more powerful Aether creature than Disciple. Has First Strike. Not as powerful as Orin's Phalanx.
+* Silence-- Lucy (In progress)  -- A spell which makes a creature lose all its special abilities etc.
 * Rokh -- DONE - Lucy
 
 #ENTROPIA
 
 * Gezzix, Lord of Death -- Lord of Death who makes enemy creatures very weak.
 * Skeletal Parasite DONE
-* Nightblade -- A weak creature, but if he gets to the enemy Citadel is an instant win.
+* Nightblade-- Lucy (In progress)  -- A weak creature, but if he gets to the enemy Citadel is an instant win.
 * Duskwind Obelisk DONE
 * Hypothermia DONE
 * Knife in the Dark DONE
 * Soothsayer DONE
-* Vampire -- A creature which drains life on attacks.
+* Vampire-- Lucy (In progress)  -- A creature which drains life on attacks.
 * Dark Emissary -- Gains control of enemies when it kills them.
 * Blood Altar -- Stephen -- A land which makes it so when creatures die the enemy takes damage.
-* Ghost -- A creature which returns to your hand when it dies.
-* Curse -- A spell which does a small amount of damage to an enemy creature or player
+* Ghost -- Lucy (In progress) -- A creature which returns to your hand when it dies.
+* Curse-- Lucy (In progress)  -- A spell which does a small amount of damage to an enemy creature or player
 * Grave Stalker DONE - Stephen
 * Shadow Elemental DONE - Lisa
 
 #SAPIENZA
 
-* Eji, the Summoner -- A powerful lord of sapienza who can summon creatures around them.
+* Eji, the Summoner ---- Lucy (In progress)  A powerful lord of sapienza who can summon creatures around them.
 * Cunning Wisp DONE
 * Ilz Apprentice -- A basic sapienza creature. 
 * Acolyte DONE
