@@ -1,5 +1,8 @@
 #GAEA  
 
+* Wolf -- a basic aggressive looking wolf creature
+* Burrow -- a spell where a creature burrows underground to defend itself.
+* Monstrous Growth -- a spell where a creature suddenly grows much more powerful
 
 #AETHER
 
