@@ -170,3 +170,10 @@ Human or human-like characters in Argentum Age should be chosen with a diverse r
 * Creature buffs
 * Efficient creatures
 * Large creatures
+
+#### Colorless:
+
+Colorless cards should be rare and follow these style specifications.
+
+* A colorless card should not be a card that would work well in any deck.
+* Colorless cards should work around a specific mechanic or gimmick but not one that is a specific strength or weakness of any particular school.
