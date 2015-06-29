@@ -10,7 +10,6 @@
 
 #ENTROPIA
 
-* Gezzix, Lord of Death -- Lord of Death who makes enemy creatures very weak.
 
 #SAPIENZA
 
@@ -90,3 +89,4 @@
 * Janus, the Great -- Stephen IN PROGRESS -- A powerful general. Could be male or female. Gives a huge buff to your creatures.
 * Oldric's Trap -- IN PROGRESS -- Lisa A land which has a 'trap' in it. When an enemy creature goes on it it will take damage. Maybe a pit of spikes?
 * Oldric, Lord of the Hold -- In Progress -- Wendy
+* Gezzix, Lord of Death -- In Progress -- Lisa -- Lord of Death who makes enemy creatures very weak.
