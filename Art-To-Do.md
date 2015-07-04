@@ -1,12 +1,9 @@
 #GAEA  
 
-* Wolf -- a basic aggressive looking wolf creature
 * Burrow -- a spell where a creature burrows underground to defend itself.
 * Monstrous Growth -- a spell where a creature suddenly grows much more powerful
 
 #AETHER
-
-* Blessing of Endurance -- A spell which gives one of your creatures a permanent health buff.
 
 #ENTROPIA
 
@@ -64,6 +61,7 @@
 * Guard Post -- DONE -- Sara
 * Mine DONE
 * Stone Elemental -- DONE - Lisa
+* Gezzix, Lord of Death -- DONE -- Lisa 
 
 #In progress/assigned
 
@@ -89,4 +87,5 @@
 * Janus, the Great -- Stephen IN PROGRESS -- A powerful general. Could be male or female. Gives a huge buff to your creatures.
 * Oldric's Trap -- IN PROGRESS -- Lisa A land which has a 'trap' in it. When an enemy creature goes on it it will take damage. Maybe a pit of spikes?
 * Oldric, Lord of the Hold -- In Progress -- Wendy
-* Gezzix, Lord of Death -- In Progress -- Lisa -- Lord of Death who makes enemy creatures very weak.
+* Wolf -- In Progress -- Lisa -- a basic aggressive looking wolf creature
+* Blessing of Endurance -- In Progress -- Lisa -- A spell which gives one of your creatures a permanent health buff.
