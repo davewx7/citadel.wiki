@@ -2,11 +2,20 @@
 
 * Burrow -- a spell where a creature burrows underground to defend itself.
 * Monstrous Growth -- a spell where a creature suddenly grows much more powerful
+* If-Uluk, the Swift -- a powerful Gaea lord, most likely riding a wolf, who can move swiftly and attack aggressively
+* Guardian Sapper -- A forest guardian that specializes in mining under human buildings and destroying them.
+* Purrsan Ambusher -- A large cat, perhaps a jaguar or puma, stalking prey in a jungle setting.
+* Quillboar -- A boar that is covered in quills that it can shoot out at nearby enemies.
 
 #AETHER
+* Hymn to the Goddess -- a spell which silences all enemy creatures. Perhaps portrayed as an epic stain glass scene like you might find in some kind of cathedral.
+* Smite the Defilers -- a spell that destroys an enemy creature that is attacking a temple, like they are struck down from heaven as they approach the temple.
 
 #ENTROPIA
 
+* Diseased Corpse -- a walking zombie which spreads disease to living creatures around it.
+* Dark Emissary -- a creature that can suck the power out of other creatures you control
+* Skeleton -- an animated skeleton which can reassemble itself after dying
 
 #SAPIENZA
 
@@ -16,6 +25,8 @@
 * Tactical Blunder -- A spell which makes an enemy creature get summoned into a different lane than intended.
 * Eji's Cunning -- A spell which changes the target of another spell. Would be cool to show a fireball or something changing direction.
 * Astral Walk -- A spell which lets you make a creature move forward or backward one space.
+* Spirit of Intellect -- A mysterious ominous mage-like creature
+* Scry -- a spell which allows you to draw cards of your choice
 
 #MATERIA
 
@@ -24,7 +35,7 @@
 * Dwarvish Armourer -- A creature with high armor/resistance to damage.
 * Armed to the Teeth -- A spell which gives all your creatures bonus attack, life, and armor.
 * Toughness -- A spell which gives an attack/armor/life buff to all your creatures.
-
+* Loyal Guard -- A brave, valiant warrior who fights on even after he is doomed to die.
 
 #COMPLETED ART
 * Fire Elemental -- DONE - Lisa
