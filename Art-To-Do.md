@@ -33,7 +33,6 @@
 * King's Rider -- A cavalry creature, moves two spaces each turn.
 * Thunderer -- A creature that uses a steampunk-looking gun/rifle. Perhaps a dwarf?
 * Dwarvish Armourer -- A creature with high armor/resistance to damage.
-* Armed to the Teeth -- A spell which gives all your creatures bonus attack, life, and armor.
 * Toughness -- A spell which gives an attack/armor/life buff to all your creatures.
 * Loyal Guard -- A brave, valiant warrior who fights on even after he is doomed to die.
 
@@ -73,6 +72,10 @@
 * Mine DONE
 * Stone Elemental -- DONE - Lisa
 * Gezzix, Lord of Death -- DONE -- Lisa 
+* Armed to the Teeth -- DONE -- Stephen.
+* Blood Altar -- Stephen DONE
+* Janus, the Great -- Stephen DONE
+
 
 #In progress/assigned
 
@@ -94,8 +97,6 @@
 * Ghost -- Lucy (In progress) -- A creature which returns to your hand when it dies.
 * Curse-- Lucy (In progress)  -- A spell which does a small amount of damage to an enemy creature or player
 * Eji, the Summoner ---- Lucy (In progress)  A powerful lord of sapienza who can summon creatures around them.
-* Blood Altar -- Stephen IN PROGRESS -- A land which makes it so when creatures die the enemy takes damage.
-* Janus, the Great -- Stephen IN PROGRESS -- A powerful general. Could be male or female. Gives a huge buff to your creatures.
 * Oldric's Trap -- IN PROGRESS -- Lisa A land which has a 'trap' in it. When an enemy creature goes on it it will take damage. Maybe a pit of spikes?
 * Oldric, Lord of the Hold -- In Progress -- Wendy
 * Wolf -- In Progress -- Lisa -- a basic aggressive looking wolf creature
