@@ -75,6 +75,9 @@
 * Armed to the Teeth -- DONE -- Stephen.
 * Blood Altar -- Stephen DONE
 * Janus, the Great -- Stephen DONE
+* Wolf -- DONE -- Lisa
+* Oldric's Trap -- DONE -- Lisa A land which has a 'trap' in it. When an enemy creature goes on it it will take damage. Maybe a pit of spikes?
+* Rihn, Incarnate-- Lucy DONE  -- The Goddess of Aether, indestructible and very powerful.
 
 
 #In progress/assigned
@@ -85,7 +88,6 @@
 * Nature's Blessing -- Lucy (In progress) -- Spell which gives you bonus mana
 * Furious Rampage-- Lucy (In progress)  -- Spell which buffs a single creature heavily for one turn making it faster and more powerul. Should maybe show a vicious looking creature in a rage. Or could just be a red texture or something. :)
 * Intense Warfare-- Lucy (In progress)  -- Spell which makes it so all your creatures move and attack twice this turn. Might show creatures charging forward viciously.
-* Rihn, Incarnate-- Lucy (In progress)  -- The Goddess of Aether, indestructible and very powerful.
 * Blessed Lance-- Lucy (In progress)  -- A spell which Gives one of your creatures First Strike. Can just show a long looking lance maybe?
 * Orin's Phalanx-- Lucy (In progress)  -- A fairly expensive, powerful creature who has first strike. Probably should have a shield and very long looking spear/pike.
 * Inquisition-- Lucy (In progress)  -- A spell which lets you look at the opponent's hand and makes them discard a spell.
@@ -97,7 +99,5 @@
 * Ghost -- Lucy (In progress) -- A creature which returns to your hand when it dies.
 * Curse-- Lucy (In progress)  -- A spell which does a small amount of damage to an enemy creature or player
 * Eji, the Summoner ---- Lucy (In progress)  A powerful lord of sapienza who can summon creatures around them.
-* Oldric's Trap -- IN PROGRESS -- Lisa A land which has a 'trap' in it. When an enemy creature goes on it it will take damage. Maybe a pit of spikes?
 * Oldric, Lord of the Hold -- In Progress -- Wendy
-* Wolf -- In Progress -- Lisa -- a basic aggressive looking wolf creature
 * Blessing of Endurance -- In Progress -- Lisa -- A spell which gives one of your creatures a permanent health buff.
