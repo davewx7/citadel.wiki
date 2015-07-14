@@ -31,8 +31,8 @@
 #MATERIA
 
 * King's Rider -- A cavalry creature, moves two spaces each turn.
-* Thunderer -- A creature that uses a steampunk-looking gun/rifle. Perhaps a dwarf?
-* Dwarvish Armourer -- A creature with high armor/resistance to damage.
+* Thunderer -- A creature that uses a steampunk-looking gun/rifle.
+* Royal Armourer -- A creature with high armor/resistance to damage.
 * Toughness -- A spell which gives an attack/armor/life buff to all your creatures.
 * Loyal Guard -- A brave, valiant warrior who fights on even after he is doomed to die.
 
