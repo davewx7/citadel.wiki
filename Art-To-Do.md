@@ -1,7 +1,6 @@
 #GAEA  
 
 * Burrow -- a spell where a creature burrows underground to defend itself.
-* Monstrous Growth -- a spell where a creature suddenly grows much more powerful
 * If-Uluk, the Swift -- a powerful Gaea lord, most likely riding a wolf, who can move swiftly and attack aggressively
 * Guardian Sapper -- A forest guardian that specializes in mining under human buildings and destroying them.
 * Purrsan Ambusher -- A large cat, perhaps a jaguar or puma, stalking prey in a jungle setting.
@@ -15,7 +14,6 @@
 
 * Diseased Corpse -- a walking zombie which spreads disease to living creatures around it.
 * Dark Emissary -- a creature that can suck the power out of other creatures you control
-* Skeleton -- an animated skeleton which can reassemble itself after dying
 
 #SAPIENZA
 
@@ -101,3 +99,5 @@
 * Eji, the Summoner ---- Lucy (In progress)  A powerful lord of sapienza who can summon creatures around them.
 * Oldric, Lord of the Hold -- In Progress -- Wendy
 * Blessing of Endurance -- In Progress -- Lisa -- A spell which gives one of your creatures a permanent health buff.
+* Monstrous Growth -- LordBob -- a spell where a creature suddenly grows much more powerful
+* Skeleton -- LordBob -- an animated skeleton which can reassemble itself after dying
