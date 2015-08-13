@@ -1,18 +1,14 @@
 #GAEA  
 
-* Burrow -- a spell where a creature burrows underground to defend itself.
 * If-Uluk, the Swift -- a powerful Gaea lord, most likely riding a wolf, who can move swiftly and attack aggressively
 * Guardian Sapper -- A forest guardian that specializes in mining under human buildings and destroying them.
 * Purrsan Ambusher -- A large cat, perhaps a jaguar or puma, stalking prey in a jungle setting.
-* Quillboar -- A boar that is covered in quills that it can shoot out at nearby enemies.
 
 #AETHER
-* Hymn to the Goddess -- a spell which silences all enemy creatures. Perhaps portrayed as an epic stain glass scene like you might find in some kind of cathedral.
 * Smite the Defilers -- a spell that destroys an enemy creature that is attacking a temple, like they are struck down from heaven as they approach the temple.
 
 #ENTROPIA
 
-* Diseased Corpse -- a walking zombie which spreads disease to living creatures around it.
 * Dark Emissary -- a creature that can suck the power out of other creatures you control
 
 #SAPIENZA
@@ -76,6 +72,14 @@
 * Wolf -- DONE -- Lisa
 * Oldric's Trap -- DONE -- Lisa A land which has a 'trap' in it. When an enemy creature goes on it it will take damage. Maybe a pit of spikes?
 * Rihn, Incarnate-- Lucy DONE  -- The Goddess of Aether, indestructible and very powerful.
+* Quillboar -- Lisa -- DONE -- A boar that is covered in quills that it can shoot out at nearby enemies.
+* Oldric, Lord of the Hold -- DONE -- Wendy
+* Blessing of Endurance -- DONE -- Lisa -- A spell which gives one of your creatures a permanent health buff.
+* Hymn to the Goddess -- DONE -- Stephen -- a spell which silences all enemy creatures. Perhaps portrayed as an epic stain glass scene like you might find in some kind of cathedral.
+* Diseased Corpse -- DONE -- Lisa a walking zombie which spreads disease to living creatures around it.
+
+
+
 
 
 #In progress/assigned
@@ -97,7 +101,6 @@
 * Ghost -- Lucy (In progress) -- A creature which returns to your hand when it dies.
 * Curse-- Lucy (In progress)  -- A spell which does a small amount of damage to an enemy creature or player
 * Eji, the Summoner ---- Lucy (In progress)  A powerful lord of sapienza who can summon creatures around them.
-* Oldric, Lord of the Hold -- In Progress -- Wendy
-* Blessing of Endurance -- In Progress -- Lisa -- A spell which gives one of your creatures a permanent health buff.
 * Monstrous Growth -- LordBob -- a spell where a creature suddenly grows much more powerful
 * Skeleton -- LordBob -- an animated skeleton which can reassemble itself after dying
+* Burrow -- Lisa -- a spell where a creature burrows underground to defend itself.
