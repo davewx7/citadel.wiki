@@ -24,6 +24,36 @@ You want to make sure the auto update process doesn't overwrite what you have fr
 
 Now when you run Argentum Age it will use what you synced from github. It might still do some automatic updates to update the Anura engine, but will leave you to sync your game data from github. You're ready to develop.
 
+## Running your own local server
+
+If you're adding new cards you probably want to have your own private 'universe' to test your creations. Doing this is easy. Just edit the **master-config.cfg** file and in the arguments, add the following:
+
+> "--internal-tbs-matchmaking-server", "--server=localhost:23456", "--db-json-file=db.json"
+
+This will make it so when you run Argentum Age, you will run your own local server which you will connect to instead of connecting to the online server. To be clear, this will make it so Argentum Age makes *no* network connections for gameplay outside of your machine. So if you add a card to the game, the server will recognize it.
+
+This means that you will start over with a brand new user account that is played on your local server.
+
+The server will save its database in db.json ... you can edit this file with a text editor and change the details of your account. You can use this to 'cheat' and give yourself new cards quickly so you can test them.
+
+## Debug Console
+
+While in the game, you can press ctrl+d to bring up the debug console (press ctrl+d again to close it when you're done). You can type commands into the debug console to do a variety of debugging.
+
+One useful thing you can do is type, for instance,
+
+> debug_card('Blink Mage')
+
+To award yourself the 'Blink Mage' card. When testing a new card you have created you can use this to give yourself the card easily. You can also give yourself mana:
+
+> debug_mana(10)
+
+There are also some special debug cards:
+
+> debug_card('Debug Victory')
+
+This will give you a special card called 'Debug Victory' which will make you win the game immediately when cast. This is useful when debugging to move quickly through scenarios.
+
 ## Linux users
 
 Sync anura from https://github.com/anura-engine/anura . Sync citadel from https://github.com/davewx7/Citadel and put it under [anura location]/modules/citadel
