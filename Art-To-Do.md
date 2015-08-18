@@ -16,7 +16,6 @@
 * Blink Mage -- A cunning mage who can blink between lanes.
 * Tactical Blunder -- A spell which makes an enemy creature get summoned into a different lane than intended.
 * Eji's Cunning -- A spell which changes the target of another spell. Would be cool to show a fireball or something changing direction.
-* Astral Walk -- A spell which lets you make a creature move forward or backward one space.
 * Spirit of Intellect -- A mysterious ominous mage-like creature
 * Scry -- a spell which allows you to draw cards of your choice
 
@@ -77,6 +76,7 @@
 * Diseased Corpse -- DONE -- Lisa a walking zombie which spreads disease to living creatures around it.
 * Dark Emissary -- DONE -- Wendy -- a creature that can suck the power out of other creatures you control
 * Burrow -- Lisa -- DONE -- a spell where a creature burrows underground to defend itself.
+* Astral Walk -- Wendy -- DONE -- A spell which lets you make a creature move forward or backward one space.
 
 
 
