@@ -5,7 +5,6 @@
 * Purrsan Ambusher -- A large cat, perhaps a jaguar or puma, stalking prey in a jungle setting.
 
 #AETHER
-* Smite the Defilers -- a spell that destroys an enemy creature that is attacking a temple, like they are struck down from heaven as they approach the temple.
 
 #ENTROPIA
 
@@ -104,3 +103,4 @@
 * Eji, the Summoner ---- Lucy (In progress)  A powerful lord of sapienza who can summon creatures around them.
 * Monstrous Growth -- LordBob -- a spell where a creature suddenly grows much more powerful
 * Skeleton -- LordBob -- an animated skeleton which can reassemble itself after dying
+* Smite the Defilers -- stepwang -- a spell that destroys an enemy creature that is attacking a temple, like they are struck down from heaven as they approach the temple.
