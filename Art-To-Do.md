@@ -9,7 +9,6 @@
 
 #ENTROPIA
 
-* Dark Emissary -- a creature that can suck the power out of other creatures you control
 
 #SAPIENZA
 
@@ -77,6 +76,8 @@
 * Blessing of Endurance -- DONE -- Lisa -- A spell which gives one of your creatures a permanent health buff.
 * Hymn to the Goddess -- DONE -- Stephen -- a spell which silences all enemy creatures. Perhaps portrayed as an epic stain glass scene like you might find in some kind of cathedral.
 * Diseased Corpse -- DONE -- Lisa a walking zombie which spreads disease to living creatures around it.
+* Dark Emissary -- DONE -- Wendy -- a creature that can suck the power out of other creatures you control
+* Burrow -- Lisa -- DONE -- a spell where a creature burrows underground to defend itself.
 
 
 
@@ -103,4 +104,3 @@
 * Eji, the Summoner ---- Lucy (In progress)  A powerful lord of sapienza who can summon creatures around them.
 * Monstrous Growth -- LordBob -- a spell where a creature suddenly grows much more powerful
 * Skeleton -- LordBob -- an animated skeleton which can reassemble itself after dying
-* Burrow -- Lisa -- a spell where a creature burrows underground to defend itself.
