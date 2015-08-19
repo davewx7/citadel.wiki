@@ -129,3 +129,9 @@ Here are some important files under the Citadel module:
  * data/objects/*.cfg: This contains most of the **presentation logic** of Argentum Age. It uses information from the classes to present the UI to the user.
 
  * images/portraits/*.png: This contains all the card art.
+
+## Relevant Links:
+
+The game uses the Frogatto Formula Language (FFL), and here are some brief introductions to the FFL:
+* http://www.frogatto.com/?p=1060
+* http://www.frogatto.com/?p=999
