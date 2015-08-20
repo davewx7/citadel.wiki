@@ -6,3 +6,4 @@ Some Fiddly rules in the game:
 * Some abilities are used in the form of pseudo-cards in game, but these pseudo-cards are not considered as cards.
 * The timing for a creature to capture the land it's summoned on and for the land to take effects needs clarification.[*]
 * Spell fizzle: All the effects of a spell would fail if any of its targets fail to pass the validity check.
+* In defense, a ranged unit retaliate in the same way as a normal melee creature.
