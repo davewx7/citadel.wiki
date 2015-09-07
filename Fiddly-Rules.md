@@ -1,8 +1,8 @@
 Some Fiddly rules in the game:
 
 * Creatures always move immediately when it's their turn, as long as they have unexpended movement, and they are not obstructed. The moving can happen between two response spells.
-* A creature is unable to attack with a 0 attack. And it would never choose not to engage when it can, no matter how infeasible the result can be anticipated.
-* Negative attack is identical as a zero attack, while negative armor increase the damage the creature gets.
+* A creature is unable to attack with a zero attack. And it would never choose not to engage when it can, no matter how infeasible the result can be anticipated.
+* Negative attack is identical to a zero attack, while negative armor increase the damage the creature gets.
 * Creatures and some lands have actions, which replendish every turn. Some ability uses an action, and it takes an action for a creature to engage in offense.
 * A creature with multiple actions would engage with a Valiant creature for multiple times, even if the Valiant creature's life already dropped below zero.
 * Some abilities are used in the form of pseudo-cards in game, but these pseudo-cards are not considered as cards.
