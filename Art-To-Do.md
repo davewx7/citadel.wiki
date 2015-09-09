@@ -16,7 +16,6 @@
 * Blink Mage -- A cunning mage who can blink between lanes.
 * Tactical Blunder -- A spell which makes an enemy creature get summoned into a different lane than intended.
 * Eji's Cunning -- A spell which changes the target of another spell. Would be cool to show a fireball or something changing direction.
-* Spirit of Intellect -- A mysterious ominous mage-like creature
 * Scry -- a spell which allows you to draw cards of your choice
 
 #MATERIA
@@ -28,6 +27,7 @@
 * Loyal Guard -- A brave, valiant warrior who fights on even after he is doomed to die.
 
 #COMPLETED ART
+* Spirit of Intellect -- DONE -- Wendy -- A mysterious ominous mage-like creature
 * Fire Elemental -- DONE - Lisa
 * Cave Troll Done - Lucy -- A powerful creature that regenerates its health.
 * Wolf Rider DONE
