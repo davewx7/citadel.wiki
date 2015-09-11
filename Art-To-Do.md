@@ -20,8 +20,6 @@
 
 #MATERIA
 
-* King's Rider -- A cavalry creature, moves two spaces each turn.
-* Thunderer -- A creature that uses a steampunk-looking gun/rifle.
 * Royal Armourer -- A creature with high armor/resistance to damage.
 * Toughness -- A spell which gives an attack/armor/life buff to all your creatures.
 * Loyal Guard -- A brave, valiant warrior who fights on even after he is doomed to die.
@@ -77,6 +75,8 @@
 * Dark Emissary -- DONE -- Wendy -- a creature that can suck the power out of other creatures you control
 * Burrow -- Lisa -- DONE -- a spell where a creature burrows underground to defend itself.
 * Astral Walk -- Wendy -- DONE -- A spell which lets you make a creature move forward or backward one space.
+* Monstrous Growth -- LordBob -- DONE -- a spell where a creature suddenly grows much more powerful
+* Skeleton -- LordBob -- DONE -- an animated skeleton which can reassemble itself after dying
 
 
 
@@ -101,6 +101,6 @@
 * Ghost -- Lucy (In progress) -- A creature which returns to your hand when it dies.
 * Curse-- Lucy (In progress)  -- A spell which does a small amount of damage to an enemy creature or player
 * Eji, the Summoner ---- Lucy (In progress)  A powerful lord of sapienza who can summon creatures around them.
-* Monstrous Growth -- LordBob -- a spell where a creature suddenly grows much more powerful
-* Skeleton -- LordBob -- an animated skeleton which can reassemble itself after dying
 * Smite the Defilers -- stepwang -- a spell that destroys an enemy creature that is attacking a temple, like they are struck down from heaven as they approach the temple.
+* King's Rider -- LordBob -- A cavalry creature, moves two spaces each turn.
+* Thunderer -- LordBob -- A creature that uses a steampunk-looking gun/rifle.
