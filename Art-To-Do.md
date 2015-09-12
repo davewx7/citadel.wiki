@@ -2,7 +2,6 @@
 
 * If-Uluk, the Swift -- a powerful Gaea lord, most likely riding a wolf, who can move swiftly and attack aggressively
 * Guardian Sapper -- A forest guardian that specializes in mining under human buildings and destroying them.
-* Purrsan Ambusher -- A large cat, perhaps a jaguar or puma, stalking prey in a jungle setting.
 
 #AETHER
 
@@ -12,11 +11,9 @@
 #SAPIENZA
 
 * Ilz Apprentice -- A basic sapienza creature. 
-* Flesh Golem -- A huge powerful golem. Mana can be paid to 'rebuild' it if it is injured.
 * Blink Mage -- A cunning mage who can blink between lanes.
 * Tactical Blunder -- A spell which makes an enemy creature get summoned into a different lane than intended.
 * Eji's Cunning -- A spell which changes the target of another spell. Would be cool to show a fireball or something changing direction.
-* Scry -- a spell which allows you to draw cards of your choice
 
 #MATERIA
 
@@ -77,6 +74,8 @@
 * Astral Walk -- Wendy -- DONE -- A spell which lets you make a creature move forward or backward one space.
 * Monstrous Growth -- LordBob -- DONE -- a spell where a creature suddenly grows much more powerful
 * Skeleton -- LordBob -- DONE -- an animated skeleton which can reassemble itself after dying
+* Smite the Defilers -- stepwang -- DONE -- a spell that destroys an enemy creature that is attacking a temple, like they are struck down from heaven as they approach the temple.
+* Flesh Golem -- DONE -- Wendy -- A huge powerful golem. Mana can be paid to 'rebuild' it if it is injured.
 
 
 
@@ -101,6 +100,7 @@
 * Ghost -- Lucy (In progress) -- A creature which returns to your hand when it dies.
 * Curse-- Lucy (In progress)  -- A spell which does a small amount of damage to an enemy creature or player
 * Eji, the Summoner ---- Lucy (In progress)  A powerful lord of sapienza who can summon creatures around them.
-* Smite the Defilers -- stepwang -- a spell that destroys an enemy creature that is attacking a temple, like they are struck down from heaven as they approach the temple.
-* King's Rider -- LordBob -- A cavalry creature, moves two spaces each turn.
+* King's Rider -- Wendy -- A cavalry creature, moves two spaces each turn.
 * Thunderer -- LordBob -- A creature that uses a steampunk-looking gun/rifle.
+* Purrsan Ambusher -- Lisa -- A large cat, perhaps a jaguar or puma, stalking prey in a jungle setting.
+* Scry -- stepwang -- a spell which allows you to draw cards of your choice
