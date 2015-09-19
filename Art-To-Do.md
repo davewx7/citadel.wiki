@@ -76,7 +76,7 @@
 * Skeleton -- LordBob -- DONE -- an animated skeleton which can reassemble itself after dying
 * Smite the Defilers -- stepwang -- DONE -- a spell that destroys an enemy creature that is attacking a temple, like they are struck down from heaven as they approach the temple.
 * Flesh Golem -- DONE -- Wendy -- A huge powerful golem. Mana can be paid to 'rebuild' it if it is injured.
-
+* Purrsan Ambusher -- DONE -- Lisa -- A large cat, perhaps a jaguar or puma, stalking prey in a jungle setting.
 
 
 
@@ -102,5 +102,4 @@
 * Eji, the Summoner ---- Lucy (In progress)  A powerful lord of sapienza who can summon creatures around them.
 * King's Rider -- Wendy -- A cavalry creature, moves two spaces each turn.
 * Thunderer -- LordBob -- A creature that uses a steampunk-looking gun/rifle.
-* Purrsan Ambusher -- Lisa -- A large cat, perhaps a jaguar or puma, stalking prey in a jungle setting.
 * Scry -- stepwang -- a spell which allows you to draw cards of your choice
