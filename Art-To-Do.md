@@ -12,7 +12,7 @@
 
 * Ilz Apprentice -- A basic sapienza creature. 
 * Blink Mage -- A cunning mage who can blink between lanes.
-* Eji's Cunning -- A spell which changes the target of another spell. Would be cool to show a fireball or something changing direction.
+
 
 #MATERIA
 
@@ -103,3 +103,4 @@
 * Thunderer -- LordBob -- A creature that uses a steampunk-looking gun/rifle.
 * Scry -- stepwang -- a spell which allows you to draw cards of your choice
 * Tactical Blunder -- LordBob -- A spell which makes an enemy creature get summoned into a different lane than intended.
+* Eji's Cunning -- LordBob -- A spell which changes the target of another spell. Would be cool to show a fireball or something changing direction.
