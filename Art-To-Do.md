@@ -16,12 +16,12 @@
 
 #MATERIA
 
-* Royal Armourer -- A creature with high armor/resistance to damage.
 * Toughness -- A spell which gives an attack/armor/life buff to all your creatures.
 * Loyal Guard -- A brave, valiant warrior who fights on even after he is doomed to die.
 
 #COMPLETED ART
 * Thunderer -- DONE --LordBob -- A creature that uses a steampunk-looking gun/rifle.
+* Royal Armourer -- DONE -- Lisa A creature with high armor/resistance to damage.
 * King's Rider -- DONE -- Wendy -- A cavalry creature, moves two spaces each turn.
 * Spirit of Intellect -- DONE -- Lisa -- A mysterious ominous mage-like creature
 * Fire Elemental -- DONE - Lisa
