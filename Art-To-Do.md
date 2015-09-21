@@ -96,7 +96,7 @@
 * Disciple-- Lucy (In progress)  -- A basic Aether creature. No special abilities. Should look like a simple devout disciple.
 * Temple Guard-- Lucy (In progress)  -- A slightly more powerful Aether creature than Disciple. Has First Strike. Not as powerful as Orin's Phalanx.
 * Silence-- Lucy (In progress)  -- A spell which makes a creature lose all its special abilities etc.
-* Nightblade-- Lucy (In progress)  -- A weak creature, but if he gets to the enemy Citadel is an instant win.
+* Nightblade-- Lucy (In progress)  -- A weak creature that instantly destroys any creature it damages.
 * Vampire-- Lucy (In progress)  -- A creature which drains life on attacks.
 * Ghost -- Lucy (In progress) -- A creature which returns to your hand when it dies.
 * Curse-- Lucy (In progress)  -- A spell which does a small amount of damage to an enemy creature or player
