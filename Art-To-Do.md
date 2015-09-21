@@ -21,7 +21,9 @@
 * Loyal Guard -- A brave, valiant warrior who fights on even after he is doomed to die.
 
 #COMPLETED ART
-* Spirit of Intellect -- DONE -- Wendy -- A mysterious ominous mage-like creature
+* Thunderer -- DONE --LordBob -- A creature that uses a steampunk-looking gun/rifle.
+* King's Rider -- DONE -- Wendy -- A cavalry creature, moves two spaces each turn.
+* Spirit of Intellect -- DONE -- Lisa -- A mysterious ominous mage-like creature
 * Fire Elemental -- DONE - Lisa
 * Cave Troll Done - Lucy -- A powerful creature that regenerates its health.
 * Wolf Rider DONE
@@ -99,8 +101,6 @@
 * Ghost -- Lucy (In progress) -- A creature which returns to your hand when it dies.
 * Curse-- Lucy (In progress)  -- A spell which does a small amount of damage to an enemy creature or player
 * Eji, the Summoner ---- Lucy (In progress)  A powerful lord of sapienza who can summon creatures around them.
-* King's Rider -- Wendy -- A cavalry creature, moves two spaces each turn.
-* Thunderer -- LordBob -- A creature that uses a steampunk-looking gun/rifle.
 * Scry -- stepwang -- a spell which allows you to draw cards of your choice
 * Tactical Blunder -- LordBob -- A spell which makes an enemy creature get summoned into a different lane than intended.
 * Eji's Cunning -- LordBob -- A spell which changes the target of another spell. Would be cool to show a fireball or something changing direction.
