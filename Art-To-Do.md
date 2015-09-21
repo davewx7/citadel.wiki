@@ -1,6 +1,6 @@
 #GAEA  
 
-* If-Uluk, the Swift -- a powerful Gaea lord, most likely riding a wolf, who can move swiftly and attack aggressively
+
 * Guardian Sapper -- A forest guardian that specializes in mining under human buildings and destroying them.
 
 #AETHER
@@ -11,7 +11,7 @@
 #SAPIENZA
 
 * Ilz Apprentice -- A basic sapienza creature. 
-* Blink Mage -- A cunning mage who can blink between lanes.
+
 
 
 #MATERIA
@@ -104,3 +104,5 @@
 * Scry -- stepwang -- a spell which allows you to draw cards of your choice
 * Tactical Blunder -- LordBob -- A spell which makes an enemy creature get summoned into a different lane than intended.
 * Eji's Cunning -- LordBob -- A spell which changes the target of another spell. Would be cool to show a fireball or something changing direction.
+* If-Uluk, the Swift -- Lisa a powerful Gaea lord, most likely riding a wolf, who can move swiftly and attack aggressively
+* Blink Mage --Wendy-- A cunning mage who can blink between lanes.
