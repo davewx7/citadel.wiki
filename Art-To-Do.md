@@ -1,17 +1,14 @@
-#GAEA  
-
+#GAEA
 
 * Guardian Sapper -- A forest guardian that specializes in mining under human buildings and destroying them.
 
 #AETHER
 
+
 #ENTROPIA
 
 
 #SAPIENZA
-
-* Ilz Apprentice -- A basic sapienza creature. 
-
 
 
 #MATERIA
@@ -78,7 +75,8 @@
 * Smite the Defilers -- stepwang -- DONE -- a spell that destroys an enemy creature that is attacking a temple, like they are struck down from heaven as they approach the temple.
 * Flesh Golem -- DONE -- Wendy -- A huge powerful golem. Mana can be paid to 'rebuild' it if it is injured.
 * Purrsan Ambusher -- DONE -- Lisa -- A large cat, perhaps a jaguar or puma, stalking prey in a jungle setting.
-
+* Tactical Blunder -- DONE -- LordBob -- A spell which makes an enemy creature get summoned into a different lane than intended.
+* Eji's Cunning -- DONE -- LordBob -- A spell which changes the target of another spell. Would be cool to show a fireball or something changing direction.
 
 
 
@@ -102,7 +100,6 @@
 * Curse-- Lucy (In progress)  -- A spell which does a small amount of damage to an enemy creature or player
 * Eji, the Summoner ---- Lucy (In progress)  A powerful lord of sapienza who can summon creatures around them.
 * Scry -- stepwang -- a spell which allows you to draw cards of your choice
-* Tactical Blunder -- LordBob -- A spell which makes an enemy creature get summoned into a different lane than intended.
-* Eji's Cunning -- LordBob -- A spell which changes the target of another spell. Would be cool to show a fireball or something changing direction.
 * If-Uluk, the Swift -- Lisa a powerful Gaea lord, most likely riding a wolf, who can move swiftly and attack aggressively
 * Blink Mage --Wendy-- A cunning mage who can blink between lanes.
+* Ilz Apprentice -- LordBob -- A basic sapienza creature. 
