@@ -14,7 +14,6 @@
 #MATERIA
 
 * Toughness -- A spell which gives an attack/armor/life buff to all your creatures.
-* Loyal Guard -- A brave, valiant warrior who fights on even after he is doomed to die.
 
 #COMPLETED ART
 * Thunderer -- DONE --LordBob -- A creature that uses a steampunk-looking gun/rifle.
@@ -102,4 +101,5 @@
 * Scry -- stepwang -- a spell which allows you to draw cards of your choice
 * If-Uluk, the Swift -- Lisa a powerful Gaea lord, most likely riding a wolf, who can move swiftly and attack aggressively
 * Blink Mage --Wendy-- A cunning mage who can blink between lanes.
-* Ilz Apprentice -- LordBob -- A basic sapienza creature. 
+* Ilz Apprentice -- LordBob -- A basic sapienza creature.
+* Loyal Guard -- LordBob -- A brave, valiant warrior who fights on even after he is doomed to die.
