@@ -1,6 +1,5 @@
 #GAEA
 
-* Guardian Sapper -- A forest guardian that specializes in mining under human buildings and destroying them.
 
 #AETHER
 
@@ -79,6 +78,8 @@
 * Curse-- DONE -- Lucy -- A spell which does a small amount of damage to an enemy creature or player
 * Silence-- DONE -- Lucy -- A spell which makes a creature lose all its special abilities etc.
 * Unnamed card -- DONE -- illustration that was Grizzis but will be used in another card (?)
+* Ilz Apprentice -- LordBob -- A basic sapienza creature.
+* Loyal Guard -- LordBob -- A brave, valiant warrior who fights on even after he is doomed to die. Replaces the previous Oldric illustration
 
 
 #In progress/assigned
@@ -101,5 +102,4 @@
 * Scry -- stepwang -- a spell which allows you to draw cards of your choice
 * If-Uluk, the Swift -- Lisa a powerful Gaea lord, most likely riding a wolf, who can move swiftly and attack aggressively
 * Blink Mage --Wendy-- A cunning mage who can blink between lanes.
-* Ilz Apprentice -- LordBob -- A basic sapienza creature.
-* Loyal Guard -- LordBob -- A brave, valiant warrior who fights on even after he is doomed to die.
+* Guardian Sapper -- LordBob -- A forest guardian that specializes in mining under human buildings and destroying them.
