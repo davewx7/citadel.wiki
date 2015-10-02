@@ -12,7 +12,6 @@
 
 #MATERIA
 
-* Toughness -- A spell which gives an attack/armor/life buff to all your creatures.
 
 #COMPLETED ART
 * Thunderer -- DONE --LordBob -- A creature that uses a steampunk-looking gun/rifle.
@@ -103,3 +102,4 @@
 * If-Uluk, the Swift -- Lisa a powerful Gaea lord, most likely riding a wolf, who can move swiftly and attack aggressively
 * Blink Mage --Wendy-- A cunning mage who can blink between lanes.
 * Guardian Sapper -- LordBob -- A forest guardian that specializes in mining under human buildings and destroying them.
+* Toughness -- LordBob -- A spell which gives an attack/armor/life buff to all your creatures.
