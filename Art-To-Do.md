@@ -77,8 +77,8 @@
 * Curse-- DONE -- Lucy -- A spell which does a small amount of damage to an enemy creature or player
 * Silence-- DONE -- Lucy -- A spell which makes a creature lose all its special abilities etc.
 * Unnamed card -- DONE -- illustration that was Grizzis but will be used in another card (?)
-* Ilz Apprentice -- LordBob -- A basic sapienza creature.
-* Loyal Guard -- LordBob -- A brave, valiant warrior who fights on even after he is doomed to die. Replaces the previous Oldric illustration
+* Ilz Apprentice -- DONE -- LordBob -- A basic sapienza creature.
+* Loyal Guard -- DONE -- LordBob -- A brave, valiant warrior who fights on even after he is doomed to die. Replaces the previous Oldric illustration
 
 
 #In progress/assigned
