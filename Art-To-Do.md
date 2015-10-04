@@ -1,17 +1,58 @@
 #GAEA
 
+Troll Whelp: A young troll. Substantially weaker than the adult form (3/2).
+
+Relentless Behemeth: A large tough (5/8+1armour) beast that can attack twice per turn.
+
+Gilbane Hatching Ground/Gilbane Spider: A terrain land which allows you to spawn spiders/(3/3)Spiders spawned by that land.
 
 #AETHER
 
+High Guard: A sturdy soldier (4/6) with first strike. Basically an upgraded Temple Guard.
+
+Lady Meira, the Hopeful: An expensive Aether hero (5/5) who gives all of your creatures valiant and makes it so that if your creatures life is reduced to 0 or below they'll recover some before having a chance to die.
+
+Water Elemental: A being of water that immediately recovers combat damage insufficient to immediately kill it.
+
+Prayer of the Valorous: Gives all of your creatures an attack buff equal to your aether level. (Velensk: I must say, that I really like the placeholder as is. Unfortunately it's not the right size).
+
+Weakness: A spell that reduces a creature's attack substancially.
+
+Tree of Life: A fragile land that increases your life while it is unharmed.
 
 #ENTROPIA
 
+-Doomsday Crypt: Epic land which you must sacrifice a creature to build. If it is not captured within a 4 turn window it destroys all enemy creatures.
+
+-Deathly Arrow: Inflicts direct life loss to a creature equal to your Entropia level.
+
+-Festering Wound: Inflicts poison
+
+-Demanding Devlings: Very cheap creature with very high attack but which decreases it's owners hand size. (Velensk: I actually really like the placeholder art (which is freely available) but it needs a background. If someone just wants to provide a background I think it'd work as is.
+
+-Zombie: Of the slow, shambling, weak, but turns victims into new zombies variety.
 
 #SAPIENZA
 
+Polymorph/Frog: Spell that turns target into a frog/the frog the spell turns you into.
+
+Hailstorm: Spell which pelts all creatures with hail for very minor damage.
+
+Chain Lightning: Spell which hits a target with lightning then bounces to other nearby creatures.
+
+Mystic Schoolar: A (5/6) Mage creature which allows you to draw a card for a small mana cost.
+
+Channeler: A (4/7) Mage creature which can steal/give attack power from/to allies.
+
+Morgan the Entrancer: a Sorcerer Hero (8/5) that decreases your opponents hand size.
+
+Zupadin's Moving Castle: A Large Fortification that can pay mana to move. (Velensk: I'd always imagined it as a castle with legs but any take on the idea would work.)
 
 #MATERIA
 
+-Hillclan Auxiliary: Cheap weak soldier which makes an ally in front of it hit harder. (Velensk: I'd always imagined it as representing skirmishers or light ranged units of some kind)
+
+-Staged Duel: One of your creatures and an adjacent creature deal damage equal to their attack to each other.
 
 #COMPLETED ART
 * Thunderer -- DONE --LordBob -- A creature that uses a steampunk-looking gun/rifle.
