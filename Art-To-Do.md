@@ -50,9 +50,9 @@ Zupadin's Moving Castle: A Large Fortification that can pay mana to move. (Velen
 
 #MATERIA
 
--Hillclan Auxiliary: Cheap weak soldier which makes an ally in front of it hit harder. (Velensk: I'd always imagined it as representing skirmishers or light ranged units of some kind)
+Hillclan Auxiliary: Cheap weak soldier which makes an ally in front of it hit harder. (Velensk: I'd always imagined it as representing skirmishers or light ranged units of some kind)
 
--Staged Duel: One of your creatures and an adjacent creature deal damage equal to their attack to each other.
+Staged Duel: One of your creatures and an adjacent creature deal damage equal to their attack to each other.
 
 #COMPLETED ART
 * Thunderer -- DONE --LordBob -- A creature that uses a steampunk-looking gun/rifle.
