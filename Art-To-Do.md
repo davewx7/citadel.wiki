@@ -79,6 +79,8 @@
 * Unnamed card -- DONE -- illustration that was Grizzis but will be used in another card (?)
 * Ilz Apprentice -- DONE -- LordBob -- A basic sapienza creature.
 * Loyal Guard -- DONE -- LordBob -- A brave, valiant warrior who fights on even after he is doomed to die. Replaces the previous Oldric illustration
+* Guardian Sapper -- DONE -- LordBob -- A forest guardian that specializes in mining under human buildings and destroying them.
+* Toughness -- DONE -- LordBob -- A spell which gives an attack/armor/life buff to all your creatures.
 
 
 #In progress/assigned
@@ -101,5 +103,3 @@
 * Scry -- stepwang -- a spell which allows you to draw cards of your choice
 * If-Uluk, the Swift -- Lisa a powerful Gaea lord, most likely riding a wolf, who can move swiftly and attack aggressively
 * Blink Mage --Wendy-- A cunning mage who can blink between lanes.
-* Guardian Sapper -- LordBob -- A forest guardian that specializes in mining under human buildings and destroying them.
-* Toughness -- LordBob -- A spell which gives an attack/armor/life buff to all your creatures.
