@@ -9,3 +9,4 @@ Some Fiddly rules in the game:
 * The timing for a creature to capture the land it's summoned on and for the land to take effects needs clarification.[*]
 * Spell fizzle: All the effects of a spell would fail if any of its targets fail to pass the validity check.
 * In defense, a ranged unit retaliate in the same way as a normal melee creature.
+* When a land overwrites an old land, the new lands effects are applied before the old ones effects are removed (so you can place a dusk wind obelisk onto another dusk wind obelisk to cause all creatures to lose an extra 2 life for an instant (long enough for them to die).
