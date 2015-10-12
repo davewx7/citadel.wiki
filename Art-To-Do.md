@@ -8,6 +8,8 @@ Gilbane Hatching Ground/Gilbane Spider: A terrain land which allows you to spawn
 
 #AETHER
 
+Rider of the Thorn: Cheap aggressive cavalry unit (5/3)
+
 High Guard: A sturdy soldier (4/6) with first strike. Basically an upgraded Temple Guard.
 
 Lady Meira, the Hopeful: An expensive Aether hero (5/5) who gives all of your creatures valiant and makes it so that if your creatures life is reduced to 0 or below they'll recover some before having a chance to die.
