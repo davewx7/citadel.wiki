@@ -22,6 +22,8 @@ Weakness: A spell that reduces a creature's attack substancially.
 
 Tree of Life: A fragile land that increases your life while it is unharmed.
 
+Monument: A token land that does nothing, spawn from the death of Rihn's Martyr.
+
 #ENTROPIA
 
 -Doomsday Crypt: Epic land which you must sacrifice a creature to build. If it is not captured within a 4 turn window it destroys all enemy creatures.
