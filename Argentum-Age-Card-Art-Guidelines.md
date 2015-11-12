@@ -1,3 +1,5 @@
+## Technical Guidelines
+
 A piece of card art for Argentum Age is an illustration commissioned for the purpose of displaying on one of our in-game cards. An illustration might start off looking like this:
 
 ![](http://theargentlark.com/david/art-guidelines/wolf.png)
