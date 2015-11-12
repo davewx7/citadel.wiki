@@ -22,4 +22,4 @@ Art for large format art may be delivered in 800x996 (portrait, usually used for
 
 **Deliverables**
 
-Art in the game is shipped in PNG format at the specified resolutions. However, artists should submit their source file with layers (PSD or other format, depending on the program they used) so we can file it for possible future uses.
+Art in the game is shipped in PNG format at the specified resolutions. However, artists should submit their source file with layers (PSD or other format, depending on the program they used) so we can file it for possible future uses. It is ideal if art for characters is on a separate layer to their background so we might use the characters separately for promotional purposes.
