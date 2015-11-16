@@ -14,7 +14,7 @@ However, while cards are the primary use of the art, we do use the art in other 
 
 Artists should note this template that can be used when composing their art to see which part fits within the card area:
 
-![](http://theargentlark.com/david/art-guidelines/card-template.png)
+![](http://theargentlark.com/david/card-template.png)
 
 Art for Argentum Age is commissioned in one of two formats. Our *Large* format is for the more important cards in the game, cards which reflect important characters in the lore of Argentum Age or important scenes. This will be for art which will likely be used in several places other than just on the cards.
 
