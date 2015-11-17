@@ -37,8 +37,22 @@ The school of Materia aims to recover from the Fall by constructing traditional 
 
 The school of Gaea aims to create a world ruled by the forces of nature. Wanting to construct a world full of animal and plant life, the forces of Gaea see humans and other sapient life as having no place in the world beyond that of other animals. 
 
+- Gaea is largely populated by ordinary animals, such as wolves, bears, and great cats, as well as humans who respect the ways of nature and the Guardians (see below).
+- Gaea creatures prefer to fight with bare fist and claw or with simple weapons forged of wood and stone (avoid anything metallic).
+
 #### Race: Guardians
 
+The **Guardians** are a Gaea-specific race of mysterious creatures which ferociously guard the forest and ways of nature against attack. The Guardians are diminutive creatures that can vary from 2 to 4 feet tall. Their bodies are made of wood, and they wear masks over their faces with holes apparently to allow for vision and smell.
+
+Guardians are agile, aggressive, and cunning creatures. They bond easily with animals and are often found riding wolves.
+
+Examples:
+
+![](http://theargentlark.com/david/art-guidelines/marauder.png)
+
+![](http://theargentlark.com/david/art-guidelines/guardian-sapper.png)
+
+![](http://theargentlark.com/david/art-guidelines/guardian-king-01_960.png)
 
 ### Minerva
 
@@ -54,4 +68,3 @@ The school of Entropia aims to bring an end to things. They see this fallen worl
 ### Aether
 
 The school of Aether believes that the Fall was caused by lack of reverence for the gods, and wishes to establish worship of and devotion to the gods. There are certain 'gods' that will appear in the lore, though it is left intentionally ambiguous as to whether they are truly gods or simply powerful beings which are worshiped as such.
-
