@@ -8,7 +8,7 @@ _eval_gamestate=eval_players()+eval_creatures()+eval_lands()_,
 
 _eval_creatures=sum(eval_creature(ai's creature))-sum(eval_creature(opponent's creature))_ and same with the other 2 terms
 
-_eval_player=15*life+10*income+5*max_handsize_,
+_eval_player=life x15+income x10+max_handsize x5_,
 
 _eval_land=num(your creature in lane) - num(opponent's creature in lane) - num(opponent's land in lane)_,
 
