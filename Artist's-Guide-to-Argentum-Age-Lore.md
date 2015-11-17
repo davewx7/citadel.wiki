@@ -58,13 +58,36 @@ Examples:
 
 The school of Minerva (previously known as Sapienza) aims to restore the world to its perfect state by studying science and technology. They believe through knowledge and wisdom the world can be completely restored. Minerva's followers seek after any and all knowledge, including both magic and technology.
 
+- Minerva magic should use bright, saturated colors 
+
+![](http://theargentlark.com/david/art-guidelines/blink-mage.png)
+![](http://theargentlark.com/david/art-guidelines/astral-walk.png)
+
+
+
 ### Entropia
 
 The school of Entropia aims to bring an end to things. They see this fallen world as inherently corrupt and wish to ultimately snuff out all life. Entropia may contain ghosts and ghouls and demonic creatures, however it also may contain simple priests and followers of a dark order who somberly believe that life is inherently destructive and would be better of snuffed out.
 
 - Cold, ice, freezing is a common theme of Entropia. 
+- Entropia magical effects might use black, deep red, and light blue (for ice), or a sickly green as their main color choices.
 - Altars, sacrifices, rituals, monks with robes are a common Entropia theme.
 
 ### Aether
 
 The school of Aether believes that the Fall was caused by lack of reverence for the gods, and wishes to establish worship of and devotion to the gods. There are certain 'gods' that will appear in the lore, though it is left intentionally ambiguous as to whether they are truly gods or simply powerful beings which are worshiped as such.
+
+- Aether devotees see themselves as pure, holy, sacred. They try to dress in clean elegant robes of a single color or with simple designs, emphasizing purity.
+- Aether creatures are devout. Others might see them as single-minded zealots. Followers of Aether are not prone to compromise. As such, Aether followers might be portrayed as intense, with harsh unforgiving expressions.
+- Aether uses holy warriors and paladins to defend their temples. These warriors use traditional armor and weapons, especially pikes and swords.
+- Aether magical effects should have primarily white color, and give an impression of divine, light magic.
+
+#### Priestesses of Rihn
+
+Rihn is the primary Deity established in Argentum Age so far. Depicted as a Goddess with wings, the Priestesses of Rihn wear white wings on their backs to denote their devotion to the Goddess.
+
+Priestesses of Rihn do not themselves wield weapons at all, instead relying on the powers bestowed on them by the Goddess. They are often depicted as martyrs, relying on divine intervention to save them from enemies.
+
+![](http://theargentlark.com/david/art-guidelines/rihns-anointed.png)
+![](http://theargentlark.com/david/art-guidelines/rihns-martyr.png)
+![](http://theargentlark.com/david/art-guidelines/hymn-to-the-goddess.png)
