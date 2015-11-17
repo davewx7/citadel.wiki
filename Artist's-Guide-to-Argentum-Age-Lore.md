@@ -52,7 +52,7 @@ Examples:
 
 ![](http://theargentlark.com/david/art-guidelines/guardian-sapper.png)
 
-![](http://theargentlark.com/david/art-guidelines/guardian-king-01_960.png)
+![](http://theargentlark.com/david/art-guidelines/guardian-king-01.png)
 
 ### Minerva
 
