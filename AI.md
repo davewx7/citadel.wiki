@@ -4,15 +4,15 @@ Current AI is driven by an eval() system. That is to say, it has this function c
 
 **Current eval functions:**
 
-_eval_gamestate=eval_players()+eval_creatures()+eval_lands()_,
+eval_gamestate=eval_players()+eval_creatures()+eval_lands(),
 
-_eval_creatures=sum(eval_creature(ai's creature))-sum(eval_creature(opponent's creature))_ and same with the other 2 terms
+eval_creatures=sum(eval_creature(ai's creature))-sum(eval_creature(opponent's creature)) and same with the other 2 terms
 
-_eval_player=life x15+income x10+max_handsize x5_,
+eval_player=life x15+income x10+max_handsize x5,
 
-_eval_land=num(your creature in lane) - num(opponent's creature in lane) - num(opponent's land in lane)_,
+eval_land=num(your creature in lane) - num(opponent's creature in lane) - num(opponent's land in lane),
 
-_eval_creature=4*life+6*attack+10*fight_outcome(enemy_in_lane)+seal_num*score(distance_to_endzone)_,
+eval_creature=4*life+6*attack+10*fight_outcome(enemy_in_lane)+seal_num*score(distance_to_endzone),
 
 Note: eval_land is a term with tiny value, used mainly to decide the location of a land; whether it's feasible to place the land is to be decided by other factors (Mine by income, Obelisks by eval_creature)
 
