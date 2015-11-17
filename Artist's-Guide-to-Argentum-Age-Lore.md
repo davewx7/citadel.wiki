@@ -58,7 +58,7 @@ Examples:
 
 The school of Minerva (previously known as Sapienza) aims to restore the world to its perfect state by studying science and technology. They believe through knowledge and wisdom the world can be completely restored. Minerva's followers seek after any and all knowledge, including both magic and technology.
 
-- Minerva magic should use bright, saturated colors 
+- Minerva magic should use bright, saturated colors, especially blue to suggest the possibility of either magic or high technology. Fire may feature in Minerva magical powers.
 
 ![](http://theargentlark.com/david/art-guidelines/blink-mage.png)
 ![](http://theargentlark.com/david/art-guidelines/astral-walk.png)
@@ -72,6 +72,9 @@ The school of Entropia aims to bring an end to things. They see this fallen worl
 - Cold, ice, freezing is a common theme of Entropia. 
 - Entropia magical effects might use black, deep red, and light blue (for ice), or a sickly green as their main color choices.
 - Altars, sacrifices, rituals, monks with robes are a common Entropia theme.
+
+![](http://theargentlark.com/david/art-guidelines/bloodaltar.png)
+
 
 ### Aether
 
