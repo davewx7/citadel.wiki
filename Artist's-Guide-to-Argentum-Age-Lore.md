@@ -37,10 +37,21 @@ The school of Materia aims to recover from the Fall by constructing traditional 
 
 The school of Gaea aims to create a world ruled by the forces of nature. Wanting to construct a world full of animal and plant life, the forces of Gaea see humans and other sapient life as having no place in the world beyond that of other animals. 
 
+#### Race: Guardians
+
+
 ### Minerva
 
 The school of Minerva (previously known as Sapienza) aims to restore the world to its perfect state by studying science and technology. They believe through knowledge and wisdom the world can be completely restored. Minerva's followers seek after any and all knowledge, including both magic and technology.
 
 ### Entropia
 
+The school of Entropia aims to bring an end to things. They see this fallen world as inherently corrupt and wish to ultimately snuff out all life. Entropia may contain ghosts and ghouls and demonic creatures, however it also may contain simple priests and followers of a dark order who somberly believe that life is inherently destructive and would be better of snuffed out.
+
+- Cold, ice, freezing is a common theme of Entropia. 
+- Altars, sacrifices, rituals, monks with robes are a common Entropia theme.
+
 ### Aether
+
+The school of Aether believes that the Fall was caused by lack of reverence for the gods, and wishes to establish worship of and devotion to the gods. There are certain 'gods' that will appear in the lore, though it is left intentionally ambiguous as to whether they are truly gods or simply powerful beings which are worshiped as such.
+
