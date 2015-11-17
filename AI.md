@@ -2,7 +2,7 @@ AI is mainly defined in the file "citadel/data/classes/bot_eval.cfg."
 
 Current AI is driven by an eval() system. That is to say, it has this function called eval() which return an evaluation value to tell how much of an advantage/disadvantage AI is having with the game state. A positive value means AI is advantageous, while a negative value means the opposite. AI will try out different combination of card plays, then "simulate" the game playing until the end of turn, then it will look at the game result and call eval() on it and see how it's doing.
 
-Current eval functions:
+**Current eval functions:**
 
 _eval_gamestate=eval_players()+eval_creatures()+eval_lands()_,
 
