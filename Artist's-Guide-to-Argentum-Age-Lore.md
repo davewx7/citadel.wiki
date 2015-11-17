@@ -67,7 +67,7 @@ The school of Minerva (previously known as Sapienza) aims to restore the world t
 
 The Acolytes are an order of Minerva scholars who are devoted to rediscovering the lost secrets of the Gilded Age. They study in cloistered institutions where they read great tomes and books, and delve into the arcane arts.
 
-Acolytes generally wear dark blue robes, with encrusted orbs and are found in dusty hallways with artifacts that might appear to be from ~18th century, though there is always the possibility for anachronisms, with very futuristic looking devices present.
+Acolytes generally wear dark blue robes, berets, and are found in dusty hallways with artifacts that might appear to be from ~18th century, though there is always the possibility for anachronisms, with very futuristic looking devices present.
 
 ![](http://theargentlark.com/david/art-guidelines/acolyte.png)
 
