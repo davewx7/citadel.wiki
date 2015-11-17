@@ -63,7 +63,7 @@ The school of Minerva (previously known as Sapienza) aims to restore the world t
 ![](http://theargentlark.com/david/art-guidelines/blink-mage.png)
 ![](http://theargentlark.com/david/art-guidelines/astral-walk.png)
 
-#### The Acolytes
+#### Race: The Acolytes
 
 The Acolytes are an order of Minerva scholars who are devoted to rediscovering the lost secrets of the Gilded Age. They study in cloistered institutions where they read great tomes and books, and delve into the arcane arts.
 
@@ -95,7 +95,7 @@ The school of Aether believes that the Fall was caused by lack of reverence for 
 - Aether uses holy warriors and paladins to defend their temples. These warriors use traditional armor and weapons, especially pikes and swords.
 - Aether magical effects should have primarily white color, and give an impression of divine, light magic.
 
-#### Priestesses of Rihn
+#### Race: Priestesses of Rihn
 
 Rihn is the primary Deity established in Argentum Age so far. Depicted as a Goddess with wings, the Priestesses of Rihn wear white wings on their backs to denote their devotion to the Goddess.
 
