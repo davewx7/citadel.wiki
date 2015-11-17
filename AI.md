@@ -12,7 +12,7 @@ eval_player=life x15+income x10+max_handsize x5,
 
 eval_land=num(your creature in lane) - num(opponent's creature in lane) - num(opponent's land in lane),
 
-eval_creature=4*life+6*attack+10*fight_outcome(enemy_in_lane)+seal_num*score(distance_to_endzone),
+eval_creature=4x life+6x attack+10x fight_outcome(enemy_in_lane)+seal_num*score(distance_to_endzone),
 
 Note: eval_land is a term with tiny value, used mainly to decide the location of a land; whether it's feasible to place the land is to be decided by other factors (Mine by income, Obelisks by eval_creature)
 
