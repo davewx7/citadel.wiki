@@ -13,3 +13,9 @@ Current AI is driven by an eval() system. That is to say, it has this function c
 4. Land Score: It's a tiny value for each land. The score is used to determine the position of the placement of the land, while whether it's feasible to play the land is determined by other board states. For example, placing Mine can enhance income, and playing Duskwind Obelisk can reduce opponents' creatures score.
 
 5. Loyalty Score: Only considering the controlled player's loyalty levels. For each school, the score is 8/15/20/23/25 if the loyalty level is 1/2/3/4/>=5.
+
+**Discard Strategy:** 
+
+If a card costs 3 mana more than the income, discard it.
+
+If the summed number of non-spell cards in hand and cards to draw next turn is no more than 2, discard the most expensive ones.
