@@ -16,6 +16,6 @@ Current AI is driven by an eval() system. That is to say, it has this function c
 
 **Discard Strategy:** 
 
-If a card costs 3 mana more than the income, discard it.
+If a card costs 3 mana more than the current income, discard it.
 
 If the summed number of non-spell cards in hand and cards to draw next turn is no more than 2, discard the most expensive ones.
