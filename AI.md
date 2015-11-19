@@ -4,15 +4,12 @@ Current AI is driven by an eval() system. That is to say, it has this function c
 
 **Current eval functions:**
 
-eval_gamestate=eval_players()+eval_creatures()+eval_lands(),
+1. The game state score is divided into 4 parts: player score, creature score, land score and loyalty score.
 
-eval_creatures=sum(eval_creature(ai's creature))-sum(eval_creature(opponent's creature)) and same with the other 2 terms
+2. Player Score: Positive value for the controlled player and negative value for the opponent. Each life point from 1~20 worths 15 score, while each above worths 10. Each mana income worths 10, and the handsize worths 5 for each card. 
 
-eval_player=life x15+income x10+max_handsize x5,
+3. Creature Score: Positive value for the controlled player's creatures and negative value for the opponent's ones. For each creature, every life worths 4, attack worths 6, and there's a bonus score equal to the product of opponent's seal value of the lane and a factor determined by the distance the creature is from the endzone. 
 
-eval_land=num(your creature in lane) - num(opponent's creature in lane) - num(opponent's land in lane),
+4. Land Score: It's a tiny value for each land. The score is used to determine the position of the placement of the land, while whether it's feasible to play the land is determined by other board states. For example, placing Mine can enhance income, and playing Duskwind Obelisk can reduce opponents' creatures score.
 
-eval_creature=4x life+6x attack+10x fight_outcome(enemy_in_lane)+seal_num*score(distance_to_endzone),
-
-Note: eval_land is a term with tiny value, used mainly to decide the location of a land; whether it's feasible to place the land is to be decided by other factors (Mine by income, Obelisks by eval_creature)
-
+5. Loyalty Score: Only considering the controlled player's loyalty levels. For each school, the score is 8/15/20/23/25 if the loyalty level is 1/2/3/4/>=5.
