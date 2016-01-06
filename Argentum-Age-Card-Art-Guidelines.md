@@ -18,9 +18,9 @@ Artists should note this template that can be used when composing their art to s
 
 Art for Argentum Age is commissioned in one of two formats. Our *Large* format is for the more important cards in the game, cards which reflect important characters in the lore of Argentum Age or important scenes. This will be for art which will likely be used in several places other than just on the cards.
 
-Art for large format art may be delivered in 800x996 (portrait, usually used for characters) or 996x800 (landscape, usually for scenes). Noting that in each case the hexagonal template will be used to extract the important part of the scene.
+Art for large format art should be delivered in 960x840 images, noting that in each case the hexagonal template will be used to extract the important part of the scene for display on the card. Areas outside of the template may be used in other areas of the game.
 
-*Small* format art is art for cards that will be used primarily for display on the cards. It is commissioned in the highest resolution that cards will normally be displayed in. Art for small format art  is delivered in 498x400 resolution. The area outside of the hexagonal displayed area is not considered important in this art, and the area toward the bottom of the hexagon does not need to be finely detailed. Only the white area in the template needs to be highly detailed.
+*Small* format art is art for cards that will be used primarily for display on the cards. It is commissioned in the highest resolution that cards will normally be displayed in. Art for small format art  is delivered in 400x350 resolution. The area outside of the hexagonal displayed area is not considered important in this art, and the area toward the bottom of the hexagon does not need to be finely detailed. Only the white area in the template needs to be highly detailed.
 
 **Deliverables**
 
