@@ -199,4 +199,4 @@ SMALL CARDS -- DEATH SPELLS
 * Ghost -- Lucy (In progress) -- A creature which returns to your hand when it dies.
 * Eji, the Summoner ---- Lucy (In progress)  A powerful lord of sapienza who can summon creatures around them.
 * Scry -- stepwang -- a spell which allows you to draw cards of your choice
-*'Grizzis, Lord of the Hunt' -- Lisa A Guardian creature, lord of the guardians, and very powerful.
+* Grizzis, Lord of the Hunt' -- Lisa A Guardian creature, lord of the guardians, and very powerful.
