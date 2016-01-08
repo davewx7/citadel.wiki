@@ -1,62 +1,112 @@
-#GAEA
+#Aether
 
-Troll Whelp: A young troll. Substantially weaker than the adult form (3/2).
+'Ardent Defender' -- A powerful warrior who is defending a temple or other sacred site.
+'Cleric of the Vanguard' -- A powerful holy warrior.
+'Devout Priest' -- A priest who can sacrifice themselves to heal another. Should show a priest, perhaps armed for battle with a mace or similar, but with some kind of somber look, complete dedicated to their cause .
+'Disciple' -- A holy warrior completely devoted to their cause. Perhaps carrying a mace as a weapon?
+'High Guard' -- A devoted warrior with *First Strike* -- should be portrayed with a very long weapon, such as a spear, pike, or halberd.
+'Inquisition' -- A spell which forces the enemy player to discard a card. Could show some kind of council in session. Or a mage under duress. Or simply some scrolls with one being burned.
 
-Relentless Behemeth: A large tough (5/8+1armour) beast that can attack twice per turn.
+SMALL CARDS -- SPELLS:
+'Blessed Lance' -- An ethereal lance which gives a creature first strike
+'Oil of Anointing' -- Some oil used to anoint a creature giving them protection from enemy spells. Could show someone kneeling being anointed. Or simply show the oil coming from a pouch or vial.
+'Weakness' -- A spell which causes a creature's attack power to be greatly reduced. Could show a sword shattering, a lance breaking. Maybe even a sword being put into a plowshare. (e.g. http://kingsenglish.info/wp-content/uploads/2011/05/Swords-into-plowshares-225x300.jpg )
 
-Gilbane Hatching Ground/Gilbane Spider: A terrain land which allows you to spawn spiders/(3/3)Spiders spawned by that land.
 
-#AETHER
+#Materia
 
-Rider of the Thorn: Cheap aggressive cavalry unit (5/3)
+'Armory' -- A building full of weapons such as swords, shields, spears, etc.
+'Blade of the Reaver' -- A very powerful, mystical sword which gives a large bonus to a creature
+'Eager Swordsman' -- A young warrior with a sword, looking eager to charge into battle
+'Garron, the Smuggler' -- A devious and resourceful looking rogue. Causes the opponent to lose mana and player to gain mana.
+'Hillclan Auxiliary' -- A support warrior who gives nearby warriors bonuses.
+'Shield Bearer' -- A warrior bearing a shield, very defensive. (could make it a female warrior and call it 'Shield Maiden').
 
-High Guard: A sturdy soldier (4/6) with first strike. Basically an upgraded Temple Guard.
+SMALL CARDS -- EQUIPMENT
+'Iron Warhammer' -- A warhammer that gives a large attack bonus to a creature.
+'Longsword' -- A finely crafted long sword which gives bonuses to the creature wielding it.
+'Trusty Shield' -- A large shield which gives a big defensive bonus.
 
-Lady Meira, the Hopeful: An expensive Aether hero (5/5) who gives all of your creatures valiant and makes it so that if your creatures life is reduced to 0 or below they'll recover some before having a chance to die.
+SMALL CARDS -- SPELLS:
+'Desperate Evasion' -- Should show a soldier dodging quickly out of the way of something dangerous (an arrow? Fireball? Lightning? etc...)
+'Staged Duel' -- A spell which causes two adjacent creatures to fight each other. Should show a formal duel of some kind.
+'Tactical Maneuver' -- A spell which causes free movement of a creature. Could perhaps show military orders, or simply a soldier moving quickly across terrain to outflank an enemy.
 
-Water Elemental: A being of water that immediately recovers combat damage insufficient to immediately kill it.
 
-Prayer of the Valorous: Gives all of your creatures an attack buff equal to your aether level. (Velensk: I must say, that I really like the placeholder as is. Unfortunately it's not the right size).
+#Gaea
 
-Weakness: A spell that reduces a creature's attack substancially.
+'Battlecry' -- A spell which makes creatures move quickly into battle. Perhaps show a warrior holding his sword in the air. Note this is a Gaea spell so it should not show Materia-style weaponry or armor. It could also show a horde of beasts charging etc.
+'Direwolf' -- A vicious, powerful looking wolf. Should look bigger / more imposing than Savage Wolf if possible (perhaps by showing it next to a warrior or something about to eat them??)
+'Elder Treant' -- A huge, powerful tree spirit / treant.
+'Furious Rampage' -- A spell which causes a creature to go on a vicoius rampage attacking enemies.
+'Grizzis, Lord of the Hunt' -- A *Guardian* creature, lord of the guardians, and very powerful.
+'Intense Warfare' -- A spell which causes creatures to regain their movement allowance and fight a second  time in a turn. Should show an intense battle of some kind ongoing.
+'Savage Lands' -- Arid land full of vicious creatures and violence.
 
-Tree of Life: A fragile land that increases your life while it is unharmed.
+SMALL CARDS:
+'Nature's Blessing' -- A spell which gives a burst of mana. Perhaps should show flowers in bloom? Growth of trees? Something more abstract? Should look green and bountiful
+'Collapse' -- A spell which makes a building collapse
+'Green Adder' -- A vicious snake which lunges at enemies. Has very little wife but very high attack.
 
-Monument: A token land that does nothing, spawn from the death of Rihn's Martyr.
+SMALL CARD SET -- GUARDIANS/ADDER
+'Guardian Herald' -- A Guardian creature who holds some kind of banner leading other guardians into battle.
+'Guardian Tracker' -- A Guardian dedicated to tracking down enemies of nature. Could be riding a wolf or using a wolf to track.
+'Hunting Grounds' -- Forested land on which Guardians hunt. Could show several guardians or wolves moving through hunting prey.
 
-#ENTROPIA
 
--Doomsday Crypt: Epic land which you must sacrifice a creature to build. If it is not captured within a 4 turn window it destroys all enemy creatures.
+#Minerva
 
--Deathly Arrow: Inflicts direct life loss to a creature equal to your Entropia level.
+'Dream Eater' -- An intellectual being that grants its controller more cards and opponent less. It should look to be in the same order as Spirit of Intellect, but more aggressive as it negatively affects the opponent.
+'Eji, the Archmage' -- A powerful wizard and spell caster. should look both learned and cunning.
+'Ilz Riddlespinner' -- A cunning mage that makes nearby enemies lose attack power and vulnerable. Should look very mysterious and cunning.
 
--Festering Wound: Inflicts poison
+SMALL CARDS:
+'Blink' -- A spell which lets a creature teleport to a nearby lane
+'Chain Lightning' -- A spell which strikes several creatures in a row with lightning, doing damage to each.
+'Counter Spell' -- A spell which makes another spell fizzle out.
 
--Demanding Devlings: Very cheap creature with very high attack but which decreases it's owners hand size. (Velensk: I actually really like the placeholder art (which is freely available) but it needs a background. If someone just wants to provide a background I think it'd work as is.
+SMALL CARDS:
+'Fated Shards' -- A spell which converts cards into shards which rain down on enemy creatures.
+'Polymorph' -- A spell which turns an enemy creature into a harmless creature such as a sheep or frog.
+'Hailstorm' -- A storm of hail which does a little damage to all creatures in the game.
 
--Zombie: Of the slow, shambling, weak, but turns victims into new zombies variety.
+#Entropia
 
-#SAPIENZA
+'Dark Fate' -- A spell which makes an opponent sacrifice one of their creatures. Should portray a person or creature dying, perhaps of some kind of mysterious sickness. Could also have a fairly symbolic representation such as showing a tombstone.
+'Doom' -- A spell which causes a creature to die after a turn. Perhaps show this symbolically somehow?
+'Doomsday Crypt' -- A crypt which destroys all creatures after 3 turns. This should look like some ominous cryptic device that will destroy everything.
+'Dwarvish Fiend' -- A warrior that fights with a poison blade, probably an axe. Doesn't necessarily need to be a dwarf.
+'Festering Wound' -- A bloody wound which causes a creature to lose life over time. Could show something like a warrior clutching a bloody wound on their abdomen.
+'Ghost' -- A creature which can return again and again to battle. Could be shown as a classic ghost or some kind of ghostly warrior with a sword.
+'Obliterate' -- A spell which utterly destroys an enemy creature. Should show them being struck down and completely destroyed.
 
-Polymorph/Frog: Spell that turns target into a frog/the frog the spell turns you into.
 
-Hailstorm: Spell which pelts all creatures with hail for very minor damage.
+UNSORTED:
+'Infantry Support'
+'Kelos, the Devourer'
+'Liana, the Lost Saint'
+'Mage's Apprentice'
+'Mistlands'
+'Morphling'
+'Mystic Scholar'
+'Nether Word'
+'Nightblade'
+'Orin's Phalanx'
+'Pestilence'
+'Prayer of the Valorous'
+'Pyre Zombie'
+'Pyromancer'
+'Radiant Guardian'
+'Relentless Behemoth'
+'Rider of the Thorn'
+'Rihn's Crusader'
+'Spell Warden'
+'Temple of Many Blessings'
+'Treant Sapling'
+'Tulnun Friar'
+'Vampire'
+'Warrior Elite'
 
-Chain Lightning: Spell which hits a target with lightning then bounces to other nearby creatures.
-
-Mystic Schoolar: A (5/6) Mage creature which allows you to draw a card for a small mana cost.
-
-Channeler: A (4/7) Mage creature which can steal/give attack power from/to allies.
-
-Morgan the Entrancer: a Sorcerer Hero (8/5) that decreases your opponents hand size.
-
-Zupadin's Moving Castle: A Large Fortification that can pay mana to move. (Velensk: I'd always imagined it as a castle with legs but any take on the idea would work.)
-
-#MATERIA
-
-Hillclan Auxiliary: Cheap weak soldier which makes an ally in front of it hit harder. (Velensk: I'd always imagined it as representing skirmishers or light ranged units of some kind)
-
-Staged Duel: One of your creatures and an adjacent creature deal damage equal to their attack to each other.
 
 #COMPLETED ART
 * Thunderer -- DONE --LordBob -- A creature that uses a steampunk-looking gun/rifle.
