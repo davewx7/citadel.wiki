@@ -177,6 +177,8 @@ SMALL CARDS -- DEATH SPELLS
 * Loyal Guard -- DONE -- LordBob -- A brave, valiant warrior who fights on even after he is doomed to die. Replaces the previous Oldric illustration
 * Guardian Sapper -- DONE -- LordBob -- A forest guardian that specializes in mining under human buildings and destroying them.
 * Toughness -- DONE -- LordBob -- A spell which gives an attack/armor/life buff to all your creatures.
+* If-Uluk, the Swift --DONE -- Lisa a powerful Gaea lord, most likely riding a wolf, who can move swiftly and attack aggressively
+* Blink Mage --Wendy-- DONE -- A cunning mage who can blink between lanes.
 
 
 #In progress/assigned
@@ -197,5 +199,4 @@ SMALL CARDS -- DEATH SPELLS
 * Ghost -- Lucy (In progress) -- A creature which returns to your hand when it dies.
 * Eji, the Summoner ---- Lucy (In progress)  A powerful lord of sapienza who can summon creatures around them.
 * Scry -- stepwang -- a spell which allows you to draw cards of your choice
-* If-Uluk, the Swift -- Lisa a powerful Gaea lord, most likely riding a wolf, who can move swiftly and attack aggressively
-* Blink Mage --Wendy-- A cunning mage who can blink between lanes.
+*'Grizzis, Lord of the Hunt' -- A Guardian creature, lord of the guardians, and very powerful.
