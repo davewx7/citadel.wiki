@@ -56,7 +56,7 @@ SMALL CARD SET -- GUARDIANS/ADDER
 
 #Minerva
 
-* 'Dream Eater' -- An intellectual being that grants its controller more cards and opponent less. It should look to be in the same order as Spirit of Intellect, but more aggressive as it negatively affects the opponent.
+* 'Dream Eater' -- (in progress -- Wendy) An intellectual being that grants its controller more cards and opponent less. It should look to be in the same order as Spirit of Intellect, but more aggressive as it negatively affects the opponent.
 * 'Eji, the Archmage' -- A powerful wizard and spell caster. should look both learned and cunning.
 * 'Ilz Riddlespinner' -- A cunning mage that makes nearby enemies lose attack power and vulnerable. Should look very mysterious and cunning.
 
@@ -75,7 +75,7 @@ SMALL CARDS:
 * 'Doom' -- A spell which causes a creature to die after a turn. Perhaps show this symbolically somehow?
 * 'Doomsday Crypt' -- A crypt which destroys all creatures after 3 turns. This should look like some ominous cryptic device that will destroy everything.
 * 'Dwarvish Fiend' -- A warrior that fights with a poison blade, probably an axe. Doesn't necessarily need to be a dwarf.
-* 'Ghost' -- A creature which can return again and again to battle. Could be shown as a classic ghost or some kind of ghostly warrior with a sword.
+* 'Ghost' -- (in progress -- Wendy) A creature which can return again and again to battle. Could be shown as a classic ghost or some kind of ghostly warrior with a sword.
 
 SMALL CARDS -- DEATH SPELLS
 * 'Festering Wound' -- A bloody wound which causes a creature to lose life over time. Could show something like a warrior clutching a bloody wound on their abdomen.
