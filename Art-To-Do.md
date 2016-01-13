@@ -36,8 +36,8 @@ SMALL CARDS -- SPELLS:
 #Gaea
 
 * 'Battlecry' -- A spell which makes creatures move quickly into battle. Perhaps show a warrior holding his sword in the air. Note this is a Gaea spell so it should not show Materia-style weaponry or armor. It could also show a horde of beasts charging etc.
-* 'Direwolf' -- A vicious, powerful looking wolf. Should look bigger / more imposing than Savage Wolf if possible (perhaps by showing it next to a warrior or something about to eat them??)
-* 'Elder Treant' -- A huge, powerful tree spirit / treant.
+* 'Direwolf' --(in progress - Lisa) A vicious, powerful looking wolf. Should look bigger / more imposing than Savage Wolf if possible (perhaps by showing it next to a warrior or something about to eat them??)
+* 'Elder Treant' --(in progress - Lisa) A huge, powerful tree spirit / treant.
 * 'Furious Rampage' -- A spell which causes a creature to go on a vicoius rampage attacking enemies.
 * 'Intense Warfare' -- A spell which causes creatures to regain their movement allowance and fight a second  time in a turn. Should show an intense battle of some kind ongoing.
 **  'Savage Lands' -- Arid land full of vicious creatures and violence.
