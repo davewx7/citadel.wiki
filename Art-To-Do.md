@@ -176,6 +176,9 @@ SMALL CARDS -- DEATH SPELLS
 * Toughness -- DONE -- LordBob -- A spell which gives an attack/armor/life buff to all your creatures.
 * If-Uluk, the Swift --DONE -- Lisa a powerful Gaea lord, most likely riding a wolf, who can move swiftly and attack aggressively
 * Blink Mage --Wendy-- DONE -- A cunning mage who can blink between lanes.
+* Grizzis, Lord of the Hunt' - DONE - Lisa A Guardian creature, lord of the guardians, and very powerful.
+* 'Elder Treant' - DONE -Lisa A huge, powerful tree spirit / treant.
+* 'Direwolf' -DONE - Lisa A vicious, powerful looking wolf. Should look bigger / more imposing than Savage Wolf if possible (perhaps by showing it next to a warrior or something about to eat them??)
 
 
 #In progress/assigned
@@ -196,6 +199,3 @@ SMALL CARDS -- DEATH SPELLS
 * Ghost -- Lucy (In progress) -- A creature which returns to your hand when it dies.
 * Eji, the Summoner ---- Lucy (In progress)  A powerful lord of sapienza who can summon creatures around them.
 * Scry -- stepwang -- a spell which allows you to draw cards of your choice
-* Grizzis, Lord of the Hunt' -- Lisa A Guardian creature, lord of the guardians, and very powerful.
-* 'Elder Treant' -Lisa A huge, powerful tree spirit / treant.
-* 'Direwolf' -- Lisa A vicious, powerful looking wolf. Should look bigger / more imposing than Savage Wolf if possible (perhaps by showing it next to a warrior or something about to eat them??)
