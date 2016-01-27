@@ -36,8 +36,6 @@ SMALL CARDS -- SPELLS:
 #Gaea
 
 * 'Battlecry' -- A spell which makes creatures move quickly into battle. Perhaps show a warrior holding his sword in the air. Note this is a Gaea spell so it should not show Materia-style weaponry or armor. It could also show a horde of beasts charging etc.
-* 'Direwolf' --(in progress - Lisa) A vicious, powerful looking wolf. Should look bigger / more imposing than Savage Wolf if possible (perhaps by showing it next to a warrior or something about to eat them??)
-* 'Elder Treant' --(in progress - Lisa) A huge, powerful tree spirit / treant.
 * 'Furious Rampage' -- A spell which causes a creature to go on a vicoius rampage attacking enemies.
 * 'Intense Warfare' -- A spell which causes creatures to regain their movement allowance and fight a second  time in a turn. Should show an intense battle of some kind ongoing.
 **  'Savage Lands' -- Arid land full of vicious creatures and violence.
@@ -64,7 +62,7 @@ SMALL CARDS:
 * 'Chain Lightning' -- A spell which strikes several creatures in a row with lightning, doing damage to each.
 * 'Counter Spell' -- A spell which makes another spell fizzle out.
 
-SMALL CARDS:
+SMALL CARDS: - (Lisa)
 * 'Fated Shards' -- A spell which converts cards into shards which rain down on enemy creatures.
 * 'Polymorph' -- A spell which turns an enemy creature into a harmless creature such as a sheep or frog.
 * 'Hailstorm' -- A storm of hail which does a little damage to all creatures in the game.
@@ -199,3 +197,5 @@ SMALL CARDS -- DEATH SPELLS
 * Eji, the Summoner ---- Lucy (In progress)  A powerful lord of sapienza who can summon creatures around them.
 * Scry -- stepwang -- a spell which allows you to draw cards of your choice
 * Grizzis, Lord of the Hunt' -- Lisa A Guardian creature, lord of the guardians, and very powerful.
+* 'Elder Treant' -Lisa A huge, powerful tree spirit / treant.
+* 'Direwolf' -- Lisa A vicious, powerful looking wolf. Should look bigger / more imposing than Savage Wolf if possible (perhaps by showing it next to a warrior or something about to eat them??)
