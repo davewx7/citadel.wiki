@@ -106,7 +106,29 @@ SMALL CARDS -- DEATH SPELLS
 * 'Vampire'
 * 'Warrior Elite'
 
+
+#In progress/assigned
+
+
+* Grizzis, Lord of the Hunt -- Lucy (In progress) Gaea lord that gives your creatures a buff and haste
+* Green Adder-- Lucy (In progress)  -- A vicious snake. Can be anything as long as it has very low health very high attack.
+* Nature's Blessing -- Lucy (In progress) -- Spell which gives you bonus mana
+* Furious Rampage-- Lucy (In progress)  -- Spell which buffs a single creature heavily for one turn making it faster and more powerul. Should maybe show a vicious looking creature in a rage. Or could just be a red texture or something. :)
+* Intense Warfare-- Lucy (In progress)  -- Spell which makes it so all your creatures move and attack twice this turn. Might show creatures charging forward viciously.
+* Blessed Lance-- Lucy (In progress)  -- A spell which Gives one of your creatures First Strike. Can just show a long looking lance maybe?
+* Orin's Phalanx-- Lucy (In progress)  -- A fairly expensive, powerful creature who has first strike. Probably should have a shield and very long looking spear/pike.
+* Inquisition-- Lucy (In progress)  -- A spell which lets you look at the opponent's hand and makes them discard a spell.
+* Disciple-- Lucy (In progress)  -- A basic Aether creature. No special abilities. Should look like a simple devout disciple.
+* Temple Guard-- Lucy (In progress)  -- A slightly more powerful Aether creature than Disciple. Has First Strike. Not as powerful as Orin's Phalanx.
+* Nightblade-- Lucy (In progress)  -- A weak creature that instantly destroys any creature it damages.
+* Vampire-- Lucy (In progress)  -- A creature which drains life on attacks.
+* Ghost -- Lucy (In progress) -- A creature which returns to your hand when it dies.
+* Eji, the Summoner ---- Lucy (In progress)  A powerful lord of sapienza who can summon creatures around them.
+* Scry -- stepwang -- a spell which allows you to draw cards of your choice
+
+
 #COMPLETED ART
+
 * Thunderer -- DONE --LordBob -- A creature that uses a steampunk-looking gun/rifle.
 * Royal Armourer -- DONE -- Lisa A creature with high armor/resistance to damage.
 * King's Rider -- DONE -- Wendy -- A cavalry creature, moves two spaces each turn.
@@ -179,23 +201,3 @@ SMALL CARDS -- DEATH SPELLS
 * Grizzis, Lord of the Hunt' - DONE - Lisa A Guardian creature, lord of the guardians, and very powerful.
 * 'Elder Treant' - DONE -Lisa A huge, powerful tree spirit / treant.
 * 'Direwolf' -DONE - Lisa A vicious, powerful looking wolf. Should look bigger / more imposing than Savage Wolf if possible (perhaps by showing it next to a warrior or something about to eat them??)
-
-
-#In progress/assigned
-
-
-* Grizzis, Lord of the Hunt -- Lucy (In progress) Gaea lord that gives your creatures a buff and haste
-* Green Adder-- Lucy (In progress)  -- A vicious snake. Can be anything as long as it has very low health very high attack.
-* Nature's Blessing -- Lucy (In progress) -- Spell which gives you bonus mana
-* Furious Rampage-- Lucy (In progress)  -- Spell which buffs a single creature heavily for one turn making it faster and more powerul. Should maybe show a vicious looking creature in a rage. Or could just be a red texture or something. :)
-* Intense Warfare-- Lucy (In progress)  -- Spell which makes it so all your creatures move and attack twice this turn. Might show creatures charging forward viciously.
-* Blessed Lance-- Lucy (In progress)  -- A spell which Gives one of your creatures First Strike. Can just show a long looking lance maybe?
-* Orin's Phalanx-- Lucy (In progress)  -- A fairly expensive, powerful creature who has first strike. Probably should have a shield and very long looking spear/pike.
-* Inquisition-- Lucy (In progress)  -- A spell which lets you look at the opponent's hand and makes them discard a spell.
-* Disciple-- Lucy (In progress)  -- A basic Aether creature. No special abilities. Should look like a simple devout disciple.
-* Temple Guard-- Lucy (In progress)  -- A slightly more powerful Aether creature than Disciple. Has First Strike. Not as powerful as Orin's Phalanx.
-* Nightblade-- Lucy (In progress)  -- A weak creature that instantly destroys any creature it damages.
-* Vampire-- Lucy (In progress)  -- A creature which drains life on attacks.
-* Ghost -- Lucy (In progress) -- A creature which returns to your hand when it dies.
-* Eji, the Summoner ---- Lucy (In progress)  A powerful lord of sapienza who can summon creatures around them.
-* Scry -- stepwang -- a spell which allows you to draw cards of your choice
