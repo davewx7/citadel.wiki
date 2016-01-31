@@ -40,7 +40,7 @@ SMALL CARDS -- SPELLS:
 * 'Intense Warfare' -- A spell which causes creatures to regain their movement allowance and fight a second  time in a turn. Should show an intense battle of some kind ongoing.
 **  'Savage Lands' -- Arid land full of vicious creatures and violence.
 
-SMALL CARDS:
+SMALL CARDS: -(Lisa)
 * 'Nature's Blessing' -- A spell which gives a burst of mana. Perhaps should show flowers in bloom? Growth of trees? Something more abstract? Should look green and bountiful
 * 'Collapse' -- A spell which makes a building collapse
 * 'Green Adder' -- A vicious snake which lunges at enemies. Has very little wife but very high attack.
@@ -61,11 +61,6 @@ SMALL CARDS:
 * 'Blink' -- A spell which lets a creature teleport to a nearby lane
 * 'Chain Lightning' -- A spell which strikes several creatures in a row with lightning, doing damage to each.
 * 'Counter Spell' -- A spell which makes another spell fizzle out.
-
-SMALL CARDS: - (Lisa)
-* 'Fated Shards' -- A spell which converts cards into shards which rain down on enemy creatures.
-* 'Polymorph' -- A spell which turns an enemy creature into a harmless creature such as a sheep or frog.
-* 'Hailstorm' -- A storm of hail which does a little damage to all creatures in the game.
 
 #Entropia
 
@@ -202,3 +197,8 @@ SMALL CARDS -- DEATH SPELLS
 * Grizzis, Lord of the Hunt' - DONE - Lisa A Guardian creature, lord of the guardians, and very powerful.
 * 'Elder Treant' - DONE -Lisa A huge, powerful tree spirit / treant.
 * 'Direwolf' -DONE - Lisa A vicious, powerful looking wolf. Should look bigger / more imposing than Savage Wolf if possible (perhaps by showing it next to a warrior or something about to eat them??)
+SMALL CARDS: - DONE (Lisa)
+* 'Fated Shards' -- A spell which converts cards into shards which rain down on enemy creatures.
+* 'Polymorph' -- A spell which turns an enemy creature into a harmless creature such as a sheep or frog.
+* 'Hailstorm' -- A storm of hail which does a little damage to all creatures in the game.
+
