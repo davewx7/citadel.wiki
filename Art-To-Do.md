@@ -59,8 +59,9 @@ SMALL CARD SET -- GUARDIANS/ADDER
 
 SMALL CARDS:
 * 'Blink' -- A spell which lets a creature teleport to a nearby lane
-* 'Chain Lightning' -- A spell which strikes several creatures in a row with lightning, doing damage to each.
 * 'Counter Spell' -- A spell which makes another spell fizzle out.
+
+* Lisa - 'Chain Lightning' -- A spell which strikes several creatures in a row with lightning, doing damage to each.
 
 #Entropia
 
