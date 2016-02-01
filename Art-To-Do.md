@@ -57,11 +57,11 @@ SMALL CARD SET -- GUARDIANS/ADDER
 * 'Eji, the Archmage' -- A powerful wizard and spell caster. should look both learned and cunning.
 * 'Ilz Riddlespinner' -- A cunning mage that makes nearby enemies lose attack power and vulnerable. Should look very mysterious and cunning.
 
-SMALL CARDS:
+SMALL CARDS: (incomplete batch) 
 * 'Blink' -- A spell which lets a creature teleport to a nearby lane
 * 'Counter Spell' -- A spell which makes another spell fizzle out.
 
-* Lisa - 'Chain Lightning' -- A spell which strikes several creatures in a row with lightning, doing damage to each.
+* (Lisa) - 'Chain Lightning' -- A spell which strikes several creatures in a row with lightning, doing damage to each.
 
 #Entropia
 
