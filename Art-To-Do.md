@@ -75,6 +75,9 @@ SMALL CARDS -- DEATH SPELLS
 * 'Obliterate' -- A spell which utterly destroys an enemy creature. Should show them being struck down and completely destroyed.
 * 'Detonation' -- A spell which detonates a creature that the player owns and use the explosion to deal damage to adjacent creatures. 
 
+#Others
+* 'Default Land/Creature/Spell' -- Default place holder arts, showing card types in a clear and elegant way.
+
 
 #UNSORTED
 * 'Infantry Support'
