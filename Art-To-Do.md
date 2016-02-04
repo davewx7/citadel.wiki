@@ -23,9 +23,7 @@ SMALL CARDS -- SPELLS:
 * 'Shield Bearer' -- A warrior bearing a shield, very defensive. (could make it a female warrior and call it 'Shield Maiden').
 
 SMALL CARDS -- EQUIPMENT
-* 'Iron Warhammer' -- A warhammer that gives a large attack bonus to a creature.
-* 'Longsword' -- A finely crafted long sword which gives bonuses to the creature wielding it.
-* 'Trusty Shield' -- A large shield which gives a big defensive bonus.
+
 
 SMALL CARDS -- SPELLS:
 * 'Desperate Evasion' -- Should show a soldier dodging quickly out of the way of something dangerous (an arrow? Fireball? Lightning? etc...)
@@ -110,6 +108,9 @@ SMALL CARDS -- DEATH SPELLS
 #In progress/assigned
 
 
+* 'Iron Warhammer' -- Lordbob -- A warhammer that gives a large attack bonus to a creature.
+* 'Longsword' -- Lordbob -- A finely crafted long sword which gives bonuses to the creature wielding it.
+* 'Trusty Shield' -- Lordbob -- A large shield which gives a big defensive bonus.
 * Grizzis, Lord of the Hunt -- Lucy (In progress) Gaea lord that gives your creatures a buff and haste
 * Green Adder-- Lucy (In progress)  -- A vicious snake. Can be anything as long as it has very low health very high attack.
 * Nature's Blessing -- Lucy (In progress) -- Spell which gives you bonus mana
