@@ -41,6 +41,7 @@ SMALL CARDS -- SPELLS:
 SMALL CARDS: 
 * 'Collapse' -- A spell which makes a building collapse
 
+
 * (Done - Lisa) 'Nature's Blessing' -- A spell which gives a burst of mana. Perhaps should show flowers in bloom? Growth of trees? Something more abstract? Should look green and bountiful
 * (Done - Lisa) 'Green Adder' -- A vicious snake which lunges at enemies. Has very little wife but very high attack.
 
