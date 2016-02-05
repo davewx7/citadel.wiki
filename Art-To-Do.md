@@ -38,10 +38,11 @@ SMALL CARDS -- SPELLS:
 * 'Intense Warfare' -- A spell which causes creatures to regain their movement allowance and fight a second  time in a turn. Should show an intense battle of some kind ongoing.
 **  'Savage Lands' -- Arid land full of vicious creatures and violence.
 
-SMALL CARDS: -(Lisa)
-* 'Nature's Blessing' -- A spell which gives a burst of mana. Perhaps should show flowers in bloom? Growth of trees? Something more abstract? Should look green and bountiful
+SMALL CARDS: 
 * 'Collapse' -- A spell which makes a building collapse
-* 'Green Adder' -- A vicious snake which lunges at enemies. Has very little wife but very high attack.
+
+* (Done - Lisa) 'Nature's Blessing' -- A spell which gives a burst of mana. Perhaps should show flowers in bloom? Growth of trees? Something more abstract? Should look green and bountiful
+* (Done - Lisa) 'Green Adder' -- A vicious snake which lunges at enemies. Has very little wife but very high attack.
 
 SMALL CARD SET -- GUARDIANS/ADDER
 * 'Guardian Herald' -- A Guardian creature who holds some kind of banner leading other guardians into battle.
@@ -59,7 +60,7 @@ SMALL CARDS: (incomplete batch)
 * 'Blink' -- A spell which lets a creature teleport to a nearby lane
 * 'Counter Spell' -- A spell which makes another spell fizzle out.
 
-* (Lisa) - 'Chain Lightning' -- A spell which strikes several creatures in a row with lightning, doing damage to each.
+* (Done - Lisa) - 'Chain Lightning' -- A spell which strikes several creatures in a row with lightning, doing damage to each.
 
 #Entropia
 
