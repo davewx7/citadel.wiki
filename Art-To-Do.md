@@ -65,7 +65,7 @@ SMALL CARDS: (incomplete batch)
 
 #Entropia
 
-* 'Doom' -- A spell which causes a creature to die after a turn. Perhaps show this symbolically somehow?
+* 'Doom' -- (In progress - Lisa) A spell which causes a creature to die after a turn. Perhaps show this symbolically somehow?
 * 'Doomsday Crypt' -- A crypt which destroys all creatures after 3 turns. This should look like some ominous cryptic device that will destroy everything.
 * 'Dwarvish Fiend' -- A warrior that fights with a poison blade, probably an axe. Doesn't necessarily need to be a dwarf.
 * 'Ghost' -- (in progress -- Wendy) A creature which can return again and again to battle. Could be shown as a classic ghost or some kind of ghostly warrior with a sword.
