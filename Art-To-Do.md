@@ -110,9 +110,6 @@ SMALL CARDS -- DEATH SPELLS
 #In progress/assigned
 
 
-* 'Iron Warhammer' -- Lordbob -- A warhammer that gives a large attack bonus to a creature.
-* 'Longsword' -- Lordbob -- A finely crafted long sword which gives bonuses to the creature wielding it.
-* 'Trusty Shield' -- Lordbob -- A large shield which gives a big defensive bonus.
 * Grizzis, Lord of the Hunt -- Lucy (In progress) Gaea lord that gives your creatures a buff and haste
 * Green Adder-- Lucy (In progress)  -- A vicious snake. Can be anything as long as it has very low health very high attack.
 * Nature's Blessing -- Lucy (In progress) -- Spell which gives you bonus mana
@@ -208,4 +205,7 @@ SMALL CARDS: - DONE (Lisa)
 * 'Fated Shards' -- A spell which converts cards into shards which rain down on enemy creatures.
 * 'Polymorph' -- A spell which turns an enemy creature into a harmless creature such as a sheep or frog.
 * 'Hailstorm' -- A storm of hail which does a little damage to all creatures in the game.
+* 'Iron Warhammer' -- DONE -- Lordbob -- A warhammer that gives a large attack bonus to a creature.
+* 'Longsword' -- DONE -- Lordbob -- A finely crafted long sword which gives bonuses to the creature wielding it.
+* 'Trusty Shield' -- DONE -- Lordbob -- A large shield which gives a big defensive bonus.
 
