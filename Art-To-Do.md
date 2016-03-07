@@ -26,9 +26,7 @@ SMALL CARDS -- EQUIPMENT
 
 
 SMALL CARDS -- SPELLS:
-* 'Desperate Evasion' -- Should show a soldier dodging quickly out of the way of something dangerous (an arrow? Fireball? Lightning? etc...)
-* 'Staged Duel' -- A spell which causes two adjacent creatures to fight each other. Should show a formal duel of some kind.
-* 'Tactical Maneuver' -- A spell which causes free movement of a creature. Could perhaps show military orders, or simply a soldier moving quickly across terrain to outflank an enemy.
+
 
 
 #Gaea
@@ -125,7 +123,9 @@ SMALL CARDS -- DEATH SPELLS
 * Ghost -- Lucy (In progress) -- A creature which returns to your hand when it dies.
 * Eji, the Summoner ---- Lucy (In progress)  A powerful lord of sapienza who can summon creatures around them.
 * Scry -- stepwang -- a spell which allows you to draw cards of your choice
-
+* 'Desperate Evasion' -- LordBob -- Should show a soldier dodging quickly out of the way of something dangerous (an arrow? Fireball? Lightning? etc...)
+* 'Staged Duel' -- LordBob -- A spell which causes two adjacent creatures to fight each other. Should show a formal duel of some kind.
+* 'Tactical Maneuver' -- LordBob -- A spell which causes free movement of a creature. Could perhaps show military orders, or simply a soldier moving quickly across terrain to outflank an enemy.
 
 #COMPLETED ART
 
