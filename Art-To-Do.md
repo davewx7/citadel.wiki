@@ -66,7 +66,7 @@ SMALL CARDS: (incomplete batch)
 * 'Doom' -- (In progress - Lisa) A spell which causes a creature to die after a turn. Perhaps show this symbolically somehow?
 * 'Doomsday Crypt' -- A crypt which destroys all creatures after 3 turns. This should look like some ominous cryptic device that will destroy everything.
 * 'Dwarvish Fiend' -- A warrior that fights with a poison blade, probably an axe. Doesn't necessarily need to be a dwarf.
-* 'Ghost' -- (in progress -- Wendy) A creature which can return again and again to battle. Could be shown as a classic ghost or some kind of ghostly warrior with a sword.
+
 
 SMALL CARDS -- DEATH SPELLS
 * 'Festering Wound' -- A bloody wound which causes a creature to lose life over time. Could show something like a warrior clutching a bloody wound on their abdomen.
@@ -129,6 +129,7 @@ SMALL CARDS -- DEATH SPELLS
 
 #COMPLETED ART
 
+* 'Ghost' -- DONE -- A creature which can return again and again to battle. Could be shown as a classic ghost or some kind of ghostly warrior with a sword.
 * Thunderer -- DONE --LordBob -- A creature that uses a steampunk-looking gun/rifle.
 * Royal Armourer -- DONE -- Lisa A creature with high armor/resistance to damage.
 * King's Rider -- DONE -- Wendy -- A cavalry creature, moves two spaces each turn.
