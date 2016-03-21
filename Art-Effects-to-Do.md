@@ -32,5 +32,7 @@ Knife in the Dark (killerkun)
 ## Done
 
 Fireball (killerkun)
+
 Blessing of Endurance (OneBlueWolf)
+
 Polymorph (OneBlueWolf)
