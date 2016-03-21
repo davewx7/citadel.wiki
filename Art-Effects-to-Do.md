@@ -13,7 +13,6 @@ Press ctrl+d again to close the debug console. Then you can cast your spells. Yo
 
 See https://github.com/davewx7/citadel/wiki/Artist's-Guide-to-Argentum-Age-Lore for guidelines on the different schools and lore
 
-* Polymorph (Minerva) -- this card turns a creature into a frog. Right now it just instantly turns into a frog. Perhaps smoke should conceal the creature and then dissipate and after it dissipates there is a frog there instead?
 * Duskwind Obelisk (Entropia) -- once summoned this land has an ongoing effect where enemy creatures in the lane have less life. Perhaps it should have some kind of 'plague' like effect? Or simply a dark aura? It is a continuous thing so it should be fairly subtle. The Diseased Corpse is similar but affects creatures in a radius around it. So the effect should be reusable in a radial manner. Perhaps some kind of particle effect.
 * Dawn Obelisk (Aether) -- this is like a reverse of the Duskwind Obelisk. It buffs the life of your creatures in the lane. An ongoing effect, so it should be fairly subtle.
 * Hypothermia (Entropia) -- a card which makes an enemy lose life for the turn. Should indicate some kind of frost/freezing to fit in thematically. Should also be fairly dark/ominous since it's an Entropia effect.
@@ -23,6 +22,8 @@ See https://github.com/davewx7/citadel/wiki/Artist's-Guide-to-Argentum-Age-Lore 
 ## In Progress
 
 Knife in the Dark (killerkun)
+* Polymorph (OneBlueWolf) (Minerva) -- this card turns a creature into a frog. Right now it just instantly turns into a frog. Perhaps smoke should conceal the creature and then dissipate and after it dissipates there is a frog there instead?
+
 
 ## Done
 
