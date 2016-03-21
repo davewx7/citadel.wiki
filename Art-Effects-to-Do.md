@@ -21,15 +21,16 @@ See https://github.com/davewx7/citadel/wiki/Artist's-Guide-to-Argentum-Age-Lore 
 * Burrow (Gaea) -- a card which makes a creature 'burrow' underground, giving them the effects of cover plus a big defensive bonus.
 * Furious Rampage (Gaea) -- Makes a creature get a big movement and attack/life buff for the turn
 * Testudo (Materia) -- A card which gives a creature a large shield for the turn. 
-* Poison (effect) -- sometimes creatures can get poisoned, making them get weaker each turn. Would be nice to have an ongoing effect to put on a creature which shows they are poisoned.
 
 ## In Progress
 
 Knife in the Dark (killerkun)
-* Polymorph (OneBlueWolf) (Minerva) -- this card turns a creature into a frog. Right now it just instantly turns into a frog. Perhaps smoke should conceal the creature and then dissipate and after it dissipates there is a frog there instead?
+
+* Poison (effect) -- sometimes creatures can get poisoned, making them get weaker each turn. Would be nice to have an ongoing effect to put on a creature which shows they are poisoned.
 
 
 ## Done
 
 Fireball (killerkun)
 Blessing of Endurance (OneBlueWolf)
+Polymorph (OneBlueWolf)
