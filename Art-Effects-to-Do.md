@@ -26,7 +26,7 @@ See https://github.com/davewx7/citadel/wiki/Artist's-Guide-to-Argentum-Age-Lore 
 
 Knife in the Dark (killerkun)
 
-* Poison (effect) -- sometimes creatures can get poisoned, making them get weaker each turn. Would be nice to have an ongoing effect to put on a creature which shows they are poisoned.
+* Poison (effect) (onebluewolf)  -- sometimes creatures can get poisoned, making them get weaker each turn. Would be nice to have an ongoing effect to put on a creature which shows they are poisoned. 
 
 
 ## Done
