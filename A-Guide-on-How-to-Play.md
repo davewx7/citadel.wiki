@@ -1,6 +1,6 @@
 Argentum Age has a complex gameplay. And while its gaming rules resembles other CCGs like MtG or Hearthstone for a little, there are fairly much differences to make the gameplay unique enough. So one can't learn the tricks of the game just by borrowing experiences from other games.So I think a guide for new players should be helpful. 
 
-Admittedly, at this stage even the developers are not extremelly good with the game. There are still large room for exploration and optimization. But still, at least we can offer some basic tips.
+Admittedly, at this stage even the developers are not extremelly good with the game. There are still large room for exploration and optimization. But still, at least we can offer some basic tips here.
 
 #Basic concepts: 
 
@@ -91,5 +91,7 @@ Early Game Plays:
 * Better to at least get the central lane village.
 * It's risky to contest for the side village. If your hand is not good enough, might be better just to pose your threats or develop your board elsewhere. Chance is good that you can't defend the lane the whole game, and you will also be able to pressure your opponent into further investment in the lane. 
 
+#links
 
+A brief introduction of the rules: http://www.argentumage.com/guide/
 	
