@@ -2,7 +2,7 @@
 
   Admittedly, at this stage even the developers are not extremelly good with the game. There are still large room for exploration and optimization. But still, at least we can offer some basic tips.
 
-Basic concepts: 
+#Basic concepts: 
 
   --Resource Managements--
 
@@ -80,10 +80,10 @@ Tips:
 	
   Land Placements:
 		
-    -Better to place a land that helps with the board in the central lane, as it's usually important to contest for the villages.
-    -For lands that don't help with the board but provide other values, better to place them on the 4-tile lanes, as the lanes are easy to defend and you don't necessarily want to fiercely push the lines there.
-    -You can replace opponent's valuable lands with bad lands should you manage to temporarily seize them.
-    -You can place value lands in broken lanes. The opponent may not want to invest in the lane further.
+* Better to place a land that helps with the board in the central lane, as it's usually important to contest for the villages.
+* For lands that don't help with the board but provide other values, better to place them on the 4-tile lanes, as the lanes are easy to defend and you don't necessarily want to fiercely push the lines there.
+* You can replace opponent's valuable lands with bad lands should you manage to temporarily seize them.
+*You can place value lands in broken lanes. The opponent may not want to invest in the lane further.
 
   Early Game Plays:
     -Better to at least get the central lane village.
