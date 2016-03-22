@@ -37,4 +37,4 @@ Blessing of Endurance (OneBlueWolf)
 
 Polymorph (OneBlueWolf)
 
-Poison (onebluewolf)
+Poison (OneBlueWolf)
