@@ -25,7 +25,6 @@ See https://github.com/davewx7/citadel/wiki/Artist's-Guide-to-Argentum-Age-Lore 
 
 Knife in the Dark (killerkun)
 
-* Hypothermia (OneBlueWolf) (Entropia) -- a card which makes an enemy lose life for the turn. Should indicate some kind of frost/freezing to fit in thematically. Should also be fairly dark/ominous since it's an Entropia effect.
 
 ## Done
 
@@ -38,3 +37,5 @@ Polymorph (OneBlueWolf)
 Poison (OneBlueWolf)
 
 Testudo (OneBlueWolf)
+
+Hypothermia (OneBlueWolf)
