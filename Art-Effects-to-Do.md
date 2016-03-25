@@ -19,12 +19,12 @@ See https://github.com/davewx7/citadel/wiki/Artist's-Guide-to-Argentum-Age-Lore 
 * Cover (Gaea) -- gives a target creature 'cover' for the turn -- that is, they can't be targeted by enemy spells. Would be good to have a subtle lingering effect that we can use on the creature for the rest of the turn after casting.
 * Burrow (Gaea) -- a card which makes a creature 'burrow' underground, giving them the effects of cover plus a big defensive bonus.
 * Furious Rampage (Gaea) -- Makes a creature get a big movement and attack/life buff for the turn
-* Chain Lightning (Minerva) -- A spell which causes lightning to strike a creature then jump to another nearby creature, then another and another. Can have any number of creatures in the chain (one or more). The lightning should come from above, flashing down onto the first creature and then an animation to jump from creature to creature.
 
 ## In Progress
 
 Knife in the Dark (killerkun)
 
+* Chain Lightning (Minerva) (OneBlueWolf)
 
 ## Done
 
