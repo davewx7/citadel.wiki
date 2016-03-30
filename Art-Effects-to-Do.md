@@ -24,11 +24,12 @@ See https://github.com/davewx7/citadel/wiki/Artist's-Guide-to-Argentum-Age-Lore 
 
 Knife in the Dark (killerkun)
 
-* Chain Lightning (Minerva) (OneBlueWolf)
 
 ## Done
 
 Fireball (killerkun)
+
+Chain Lightning (Minerva) (OneBlueWolf)
 
 Blessing of Endurance (OneBlueWolf)
 
