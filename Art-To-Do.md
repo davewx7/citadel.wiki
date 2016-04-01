@@ -8,9 +8,9 @@ Aether
 * 'Inquisition' -- A spell which forces the enemy player to discard a card. Could show some kind of council in session. Or a mage under duress. Or simply some scrolls with one being burned.
 
 SMALL CARDS -- SPELLS:
-* 'Blessed Lance' -- An ethereal lance which gives a creature first strike
-* 'Oil of Anointing' -- Some oil used to anoint a creature giving them protection from enemy spells. Could show someone kneeling being anointed. Or simply show the oil coming from a pouch or vial.
-* 'Weakness' -- A spell which causes a creature's attack power to be greatly reduced. Could show a sword shattering, a lance breaking. Maybe even a sword being put into a plowshare. (e.g. http://kingsenglish.info/wp-content/uploads/2011/05/Swords-into-plowshares-225x300.jpg )
+* 'Blessed Lance' -- IN PROGRESS (LordBob) -- An ethereal lance which gives a creature first strike
+* 'Oil of Anointing' -- IN PROGRESS (LordBob) -- Some oil used to anoint a creature giving them protection from enemy spells. Could show someone kneeling being anointed. Or simply show the oil coming from a pouch or vial.
+* 'Weakness' -- IN PROGRESS (LordBob) -- A spell which causes a creature's attack power to be greatly reduced. Could show a sword shattering, a lance breaking. Maybe even a sword being put into a plowshare. (e.g. http://kingsenglish.info/wp-content/uploads/2011/05/Swords-into-plowshares-225x300.jpg )
 
 
 #Materia
@@ -110,10 +110,8 @@ SMALL CARDS -- DEATH SPELLS
 
 * Grizzis, Lord of the Hunt -- Lucy (In progress) Gaea lord that gives your creatures a buff and haste
 * Green Adder-- Lucy (In progress)  -- A vicious snake. Can be anything as long as it has very low health very high attack.
-* Nature's Blessing -- Lucy (In progress) -- Spell which gives you bonus mana
 * Furious Rampage-- Lucy (In progress)  -- Spell which buffs a single creature heavily for one turn making it faster and more powerul. Should maybe show a vicious looking creature in a rage. Or could just be a red texture or something. :)
 * Intense Warfare-- Lucy (In progress)  -- Spell which makes it so all your creatures move and attack twice this turn. Might show creatures charging forward viciously.
-* Blessed Lance-- Lucy (In progress)  -- A spell which Gives one of your creatures First Strike. Can just show a long looking lance maybe?
 * Orin's Phalanx-- Lucy (In progress)  -- A fairly expensive, powerful creature who has first strike. Probably should have a shield and very long looking spear/pike.
 * Inquisition-- Lucy (In progress)  -- A spell which lets you look at the opponent's hand and makes them discard a spell.
 * Disciple-- Lucy (In progress)  -- A basic Aether creature. No special abilities. Should look like a simple devout disciple.
@@ -123,9 +121,6 @@ SMALL CARDS -- DEATH SPELLS
 * Ghost -- Lucy (In progress) -- A creature which returns to your hand when it dies.
 * Eji, the Summoner ---- Lucy (In progress)  A powerful lord of sapienza who can summon creatures around them.
 * Scry -- stepwang -- a spell which allows you to draw cards of your choice
-* 'Desperate Evasion' -- LordBob -- Should show a soldier dodging quickly out of the way of something dangerous (an arrow? Fireball? Lightning? etc...)
-* 'Staged Duel' -- LordBob -- A spell which causes two adjacent creatures to fight each other. Should show a formal duel of some kind.
-* 'Tactical Maneuver' -- LordBob -- A spell which causes free movement of a creature. Could perhaps show military orders, or simply a soldier moving quickly across terrain to outflank an enemy.
 
 #COMPLETED ART
 
@@ -209,4 +204,6 @@ SMALL CARDS: - DONE (Lisa)
 * 'Iron Warhammer' -- DONE -- Lordbob -- A warhammer that gives a large attack bonus to a creature.
 * 'Longsword' -- DONE -- Lordbob -- A finely crafted long sword which gives bonuses to the creature wielding it.
 * 'Trusty Shield' -- DONE -- Lordbob -- A large shield which gives a big defensive bonus.
-
+* 'Desperate Evasion' -- DONE -- LordBob -- Should show a soldier dodging quickly out of the way of something dangerous (an arrow? Fireball? Lightning? etc...)
+* 'Staged Duel' -- DONE -- LordBob -- A spell which causes two adjacent creatures to fight each other. Should show a formal duel of some kind.
+* 'Tactical Maneuver' -- DONE -- LordBob -- A spell which causes free movement of a creature. Could perhaps show military orders, or simply a soldier moving quickly across terrain to outflank an enemy.
