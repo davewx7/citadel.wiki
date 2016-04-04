@@ -13,8 +13,6 @@ Press ctrl+d again to close the debug console. Then you can cast your spells. Yo
 
 See https://github.com/davewx7/citadel/wiki/Artist's-Guide-to-Argentum-Age-Lore for guidelines on the different schools and lore
 
-* Duskwind Obelisk (Entropia) -- once summoned this land has an ongoing effect where enemy creatures in the lane have less life. Perhaps it should have some kind of 'plague' like effect? Or simply a dark aura? It is a continuous thing so it should be fairly subtle. The Diseased Corpse is similar but affects creatures in a radius around it. So the effect should be reusable in a radial manner. Perhaps some kind of particle effect.
-* Dawn Obelisk (Aether) -- this is like a reverse of the Duskwind Obelisk. It buffs the life of your creatures in the lane. An ongoing effect, so it should be fairly subtle.
 * Blink (Minerva) -- various cards allow 'blinking'. For instance, Blink Mage as well as Cunning Wisp with the creature teleporting from one place to another. It would be nice to have an effect for this (we have one right now but it's not very good). Probably show some particles in the source location as well as the destination.
 * Cover (Gaea) -- gives a target creature 'cover' for the turn -- that is, they can't be targeted by enemy spells. Would be good to have a subtle lingering effect that we can use on the creature for the rest of the turn after casting.
 * Burrow (Gaea) -- a card which makes a creature 'burrow' underground, giving them the effects of cover plus a big defensive bonus.
@@ -24,6 +22,9 @@ See https://github.com/davewx7/citadel/wiki/Artist's-Guide-to-Argentum-Age-Lore 
 
 Knife in the Dark (killerkun)
 
+Duskwind Obelisk (Entropia) (OneBlueWolf)
+
+Dawn Obelisk (Aether) (OneBlueWolf)
 
 ## Done
 
