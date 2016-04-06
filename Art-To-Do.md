@@ -8,15 +8,12 @@ Aether
 * 'Inquisition' -- A spell which forces the enemy player to discard a card. Could show some kind of council in session. Or a mage under duress. Or simply some scrolls with one being burned.
 
 SMALL CARDS -- SPELLS:
-* 'Blessed Lance' -- IN PROGRESS (LordBob) -- An ethereal lance which gives a creature first strike
-* 'Oil of Anointing' -- IN PROGRESS (LordBob) -- Some oil used to anoint a creature giving them protection from enemy spells. Could show someone kneeling being anointed. Or simply show the oil coming from a pouch or vial.
-* 'Weakness' -- IN PROGRESS (LordBob) -- A spell which causes a creature's attack power to be greatly reduced. Could show a sword shattering, a lance breaking. Maybe even a sword being put into a plowshare. (e.g. http://kingsenglish.info/wp-content/uploads/2011/05/Swords-into-plowshares-225x300.jpg )
+
 
 
 #Materia
 
 * 'Armory' -- A building full of weapons such as swords, shields, spears, etc.
-* 'Blade of the Reaver' -- A very powerful, mystical sword which gives a large bonus to a creature
 * 'Eager Swordsman' -- A young warrior with a sword, looking eager to charge into battle
 * 'Garron, the Smuggler' -- A devious and resourceful looking rogue. Causes the opponent to lose mana and player to gain mana.
 * 'Hillclan Auxiliary' -- A support warrior who gives nearby warriors bonuses.
@@ -121,6 +118,7 @@ SMALL CARDS -- DEATH SPELLS
 * Ghost -- Lucy (In progress) -- A creature which returns to your hand when it dies.
 * Eji, the Summoner ---- Lucy (In progress)  A powerful lord of sapienza who can summon creatures around them.
 * Scry -- stepwang -- a spell which allows you to draw cards of your choice
+* 'Blade of the Reaver' -- LordBob(In progress) ---- A very powerful, mystical sword which gives a large bonus to a creature
 
 #COMPLETED ART
 
@@ -207,3 +205,6 @@ SMALL CARDS: - DONE (Lisa)
 * 'Desperate Evasion' -- DONE -- LordBob -- Should show a soldier dodging quickly out of the way of something dangerous (an arrow? Fireball? Lightning? etc...)
 * 'Staged Duel' -- DONE -- LordBob -- A spell which causes two adjacent creatures to fight each other. Should show a formal duel of some kind.
 * 'Tactical Maneuver' -- DONE -- LordBob -- A spell which causes free movement of a creature. Could perhaps show military orders, or simply a soldier moving quickly across terrain to outflank an enemy.
+* 'Blessed Lance' -- DONE -- LordBob -- An ethereal lance which gives a creature first strike
+* 'Oil of Anointing' -- DONE -- LordBob -- Some oil used to anoint a creature giving them protection from enemy spells. Could show someone kneeling being anointed. Or simply show the oil coming from a pouch or vial.
+* 'Weakness' -- DONE -- LordBob -- A spell which causes a creature's attack power to be greatly reduced. Could show a sword shattering, a lance breaking. Maybe even a sword being put into a plowshare. (e.g. http://kingsenglish.info/wp-content/uploads/2011/05/Swords-into-plowshares-225x300.jpg )
