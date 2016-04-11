@@ -13,7 +13,7 @@ SMALL CARDS -- SPELLS:
 
 #Materia
 
-* 'Armory' -- A building full of weapons such as swords, shields, spears, etc.
+* 'Armory' -- IN PROGRESS (LordBob) -- A building full of weapons such as swords, shields, spears, etc.
 * 'Eager Swordsman' -- A young warrior with a sword, looking eager to charge into battle
 * 'Garron, the Smuggler' -- A devious and resourceful looking rogue. Causes the opponent to lose mana and player to gain mana.
 * 'Hillclan Auxiliary' -- A support warrior who gives nearby warriors bonuses.
