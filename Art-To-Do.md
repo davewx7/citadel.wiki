@@ -118,7 +118,7 @@ SMALL CARDS -- DEATH SPELLS
 * Ghost -- Lucy (In progress) -- A creature which returns to your hand when it dies.
 * Eji, the Summoner ---- Lucy (In progress)  A powerful lord of sapienza who can summon creatures around them.
 * Scry -- stepwang -- a spell which allows you to draw cards of your choice
-* 'Blade of the Reaver' -- LordBob(In progress) ---- A very powerful, mystical sword which gives a large bonus to a creature
+
 
 #COMPLETED ART
 
@@ -208,3 +208,4 @@ SMALL CARDS: - DONE (Lisa)
 * 'Blessed Lance' -- DONE -- LordBob -- An ethereal lance which gives a creature first strike
 * 'Oil of Anointing' -- DONE -- LordBob -- Some oil used to anoint a creature giving them protection from enemy spells. Could show someone kneeling being anointed. Or simply show the oil coming from a pouch or vial.
 * 'Weakness' -- DONE -- LordBob -- A spell which causes a creature's attack power to be greatly reduced. Could show a sword shattering, a lance breaking. Maybe even a sword being put into a plowshare. (e.g. http://kingsenglish.info/wp-content/uploads/2011/05/Swords-into-plowshares-225x300.jpg )
+* 'Blade of the Reaver' -- DONE -- LordBob -- A very powerful, mystical sword which gives a large bonus to a creature
