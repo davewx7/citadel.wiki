@@ -13,11 +13,10 @@ SMALL CARDS -- SPELLS:
 
 #Materia
 
-* 'Armory' -- IN PROGRESS (LordBob) -- A building full of weapons such as swords, shields, spears, etc.
 * 'Eager Swordsman' -- A young warrior with a sword, looking eager to charge into battle
 * 'Garron, the Smuggler' -- A devious and resourceful looking rogue. Causes the opponent to lose mana and player to gain mana.
 * 'Hillclan Auxiliary' -- A support warrior who gives nearby warriors bonuses.
-* 'Shield Bearer' -- A warrior bearing a shield, very defensive. (could make it a female warrior and call it 'Shield Maiden').
+* 'Shield Bearer' -- In progress -- LordBob -- A warrior bearing a shield, very defensive. (could make it a female warrior and call it 'Shield Maiden').
 
 SMALL CARDS -- EQUIPMENT
 
@@ -209,3 +208,4 @@ SMALL CARDS: - DONE (Lisa)
 * 'Oil of Anointing' -- DONE -- LordBob -- Some oil used to anoint a creature giving them protection from enemy spells. Could show someone kneeling being anointed. Or simply show the oil coming from a pouch or vial.
 * 'Weakness' -- DONE -- LordBob -- A spell which causes a creature's attack power to be greatly reduced. Could show a sword shattering, a lance breaking. Maybe even a sword being put into a plowshare. (e.g. http://kingsenglish.info/wp-content/uploads/2011/05/Swords-into-plowshares-225x300.jpg )
 * 'Blade of the Reaver' -- DONE -- LordBob -- A very powerful, mystical sword which gives a large bonus to a creature
+* 'Armory' -- DONE -- LordBob -- A building full of weapons such as swords, shields, spears, etc.
