@@ -48,8 +48,8 @@ SMALL CARD SET -- GUARDIANS/ADDER
 #Minerva
 
 * 'Dream Eater' -- (in progress -- Wendy) An intellectual being that grants its controller more cards and opponent less. It should look to be in the same order as Spirit of Intellect, but more aggressive as it negatively affects the opponent.
-* 'Eji, the Archmage' -- A powerful wizard and spell caster. should look both learned and cunning.
-* 'Ilz Riddlespinner' -- A cunning mage that makes nearby enemies lose attack power and vulnerable. Should look very mysterious and cunning.
+* 'Eji, the Archmage' --(in progress -- Lisa) A powerful wizard and spell caster. should look both learned and cunning.
+* 'Ilz Riddlespinner' -- (in progress -- Lisa) A cunning mage that makes nearby enemies lose attack power and vulnerable. Should look very mysterious and cunning.
 
 SMALL CARDS: (incomplete batch) 
 * 'Blink' -- A spell which lets a creature teleport to a nearby lane
@@ -59,7 +59,6 @@ SMALL CARDS: (incomplete batch)
 
 #Entropia
 
-* 'Doom' -- (In progress - Lisa) A spell which causes a creature to die after a turn. Perhaps show this symbolically somehow?
 * 'Doomsday Crypt' -- A crypt which destroys all creatures after 3 turns. This should look like some ominous cryptic device that will destroy everything.
 * 'Dwarvish Fiend' -- A warrior that fights with a poison blade, probably an axe. Doesn't necessarily need to be a dwarf.
 
@@ -209,3 +208,4 @@ SMALL CARDS: - DONE (Lisa)
 * 'Weakness' -- DONE -- LordBob -- A spell which causes a creature's attack power to be greatly reduced. Could show a sword shattering, a lance breaking. Maybe even a sword being put into a plowshare. (e.g. http://kingsenglish.info/wp-content/uploads/2011/05/Swords-into-plowshares-225x300.jpg )
 * 'Blade of the Reaver' -- DONE -- LordBob -- A very powerful, mystical sword which gives a large bonus to a creature
 * 'Armory' -- DONE -- LordBob -- A building full of weapons such as swords, shields, spears, etc.
+* 'Doom' -- DONE -- Lisa-- A spell which causes a creature to die after a turn. Perhaps show this symbolically somehow?
