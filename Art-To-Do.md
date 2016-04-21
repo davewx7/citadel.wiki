@@ -27,8 +27,8 @@ SMALL CARDS -- SPELLS:
 
 #Gaea
 
-* 'Battlecry' -- A spell which makes creatures move quickly into battle. Perhaps show a warrior holding his sword in the air. Note this is a Gaea spell so it should not show Materia-style weaponry or armor. It could also show a horde of beasts charging etc.
-* 'Furious Rampage' -- A spell which causes a creature to go on a vicoius rampage attacking enemies.
+* (in progress -- Wendy) 'Battlecry' -- A spell which makes creatures move quickly into battle. Perhaps show a warrior holding his sword in the air. Note this is a Gaea spell so it should not show Materia-style weaponry or armor. It could also show a horde of beasts charging etc.
+* (in progress -- Wendy) 'Furious Rampage' -- A spell which causes a creature to go on a vicoius rampage attacking enemies.
 * 'Intense Warfare' -- A spell which causes creatures to regain their movement allowance and fight a second  time in a turn. Should show an intense battle of some kind ongoing.
 **  'Savage Lands' -- Arid land full of vicious creatures and violence.
 
@@ -47,7 +47,7 @@ SMALL CARD SET -- GUARDIANS/ADDER
 
 #Minerva
 
-* 'Dream Eater' -- (in progress -- Wendy) An intellectual being that grants its controller more cards and opponent less. It should look to be in the same order as Spirit of Intellect, but more aggressive as it negatively affects the opponent.
+* 'Dream Eater' -- (Done -- Wendy) An intellectual being that grants its controller more cards and opponent less. It should look to be in the same order as Spirit of Intellect, but more aggressive as it negatively affects the opponent.
 * 'Eji, the Archmage' --(in progress -- Lisa) A powerful wizard and spell caster. should look both learned and cunning.
 * 'Ilz Riddlespinner' -- (in progress -- Lisa) A cunning mage that makes nearby enemies lose attack power and vulnerable. Should look very mysterious and cunning.
 
