@@ -3,7 +3,7 @@ Aether
 * 'Ardent Defender' -- A powerful warrior who is defending a temple or other sacred site.
 * 'Cleric of the Vanguard' -- A powerful holy warrior.
 * 'Devout Priest' -- A priest who can sacrifice themselves to heal another. Should show a priest, perhaps armed for battle with a mace or similar, but with some kind of somber look, complete dedicated to their cause .
-* 'Disciple' -- A holy warrior completely devoted to their cause. Perhaps carrying a mace as a weapon?
+* 'Disciple' -- (in progress - Lisa)-- A holy warrior completely devoted to their cause. Perhaps carrying a mace as a weapon?
 * 'High Guard' -- A devoted warrior with *First Strike* -- should be portrayed with a very long weapon, such as a spear, pike, or halberd.
 * 'Inquisition' -- A spell which forces the enemy player to discard a card. Could show some kind of council in session. Or a mage under duress. Or simply some scrolls with one being burned.
 
@@ -48,8 +48,6 @@ SMALL CARD SET -- GUARDIANS/ADDER
 #Minerva
 
 * 'Dream Eater' -- (Done -- Wendy) An intellectual being that grants its controller more cards and opponent less. It should look to be in the same order as Spirit of Intellect, but more aggressive as it negatively affects the opponent.
-* 'Eji, the Archmage' --(in progress -- Lisa) A powerful wizard and spell caster. should look both learned and cunning.
-* 'Ilz Riddlespinner' -- (in progress -- Lisa) A cunning mage that makes nearby enemies lose attack power and vulnerable. Should look very mysterious and cunning.
 
 SMALL CARDS: (incomplete batch) 
 * 'Blink' -- A spell which lets a creature teleport to a nearby lane
@@ -209,3 +207,5 @@ SMALL CARDS: - DONE (Lisa)
 * 'Blade of the Reaver' -- DONE -- LordBob -- A very powerful, mystical sword which gives a large bonus to a creature
 * 'Armory' -- DONE -- LordBob -- A building full of weapons such as swords, shields, spears, etc.
 * 'Doom' -- DONE -- Lisa-- A spell which causes a creature to die after a turn. Perhaps show this symbolically somehow?
+* 'Eji, the Archmage' --(DONE -- Lisa) A powerful wizard and spell caster. should look both learned and cunning.
+* 'Ilz Riddlespinner' -- (DONE -- Lisa) A cunning mage that makes nearby enemies lose attack power and vulnerable. Should look very mysterious and cunning.
