@@ -2,7 +2,8 @@
 
 [Guide: How to Play](https://github.com/davewx7/citadel/wiki/A-Guide-on-How-to-Play)  
 [Fiddly Rules](https://github.com/davewx7/citadel/wiki/Fiddly-Rules)  
-[Settings Design](https://github.com/davewx7/citadel/wiki/SettingsPageDesign)
+[Settings Design](https://github.com/davewx7/citadel/wiki/SettingsPageDesign)  
+[Useful Links](https://github.com/davewx7/citadel/wiki/Useful-Links)
 
 # Art
 
