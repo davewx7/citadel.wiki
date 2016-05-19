@@ -1,14 +1,14 @@
 Welcome to the Argentum Age (formerly Citadel) wiki!
 
 
-## General
+### General
 
 [Guide: How to Play](https://github.com/davewx7/citadel/wiki/A-Guide-on-How-to-Play)  
 [Fiddly Rules](https://github.com/davewx7/citadel/wiki/Fiddly-Rules)  
 [Settings Design](https://github.com/davewx7/citadel/wiki/SettingsPageDesign)  
 [Useful Links](https://github.com/davewx7/citadel/wiki/Useful-Links)
 
-# Art
+### Art
 
 [Art Guidelines](https://github.com/davewx7/citadel/wiki/Argentum-Age-Card-Art-Guidelines)  
 [Art - To Do](https://github.com/davewx7/citadel/wiki/Art-To-Do)  
@@ -16,7 +16,7 @@ Welcome to the Argentum Age (formerly Citadel) wiki!
 [Animations Worklist](https://github.com/davewx7/citadel/wiki/Particle-Effect-Worklist)  
 [Artists Lore Guide](https://github.com/davewx7/citadel/wiki/Artist's-Guide-to-Argentum-Age-Lore)
 
-# Developing
+### Developing
 
 [Getting Started as a Deveoloper](https://github.com/davewx7/citadel/wiki/GettingStartedAsADeveloper)  
 [Game Design Document](https://github.com/davewx7/citadel/wiki/DesignDocument)  
