@@ -1,7 +1,6 @@
 # test
 
-page 1
-Page 2
+[Art Effect - To Do](https://github.com/davewx7/citadel/wiki/Art-Effects-to-Do)
 
 # art
 
