@@ -1,4 +1,4 @@
-Welcome to the Argentum Age (formerly Citadel) wiki!
+## Welcome to the Argentum Age (formerly Citadel) wiki!
 
 
 ### General
