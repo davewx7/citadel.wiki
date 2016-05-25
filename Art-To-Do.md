@@ -16,7 +16,7 @@ SMALL CARDS -- SPELLS:
 * 'Eager Swordsman' -- A young warrior with a sword, looking eager to charge into battle
 * 'Garron, the Smuggler' -- A devious and resourceful looking rogue. Causes the opponent to lose mana and player to gain mana.
 * 'Hillclan Auxiliary' -- A support warrior who gives nearby warriors bonuses.
-* 'Shield Bearer' -- In progress -- LordBob -- A warrior bearing a shield, very defensive. (could make it a female warrior and call it 'Shield Maiden').
+
 
 SMALL CARDS -- EQUIPMENT
 
@@ -209,3 +209,4 @@ SMALL CARDS: - DONE (Lisa)
 * 'Doom' -- DONE -- Lisa-- A spell which causes a creature to die after a turn. Perhaps show this symbolically somehow?
 * 'Eji, the Archmage' --(DONE -- Lisa) A powerful wizard and spell caster. should look both learned and cunning.
 * 'Ilz Riddlespinner' -- (DONE -- Lisa) A cunning mage that makes nearby enemies lose attack power and vulnerable. Should look very mysterious and cunning.
+* 'Shield Bearer' -- DONE -- LordBob -- A warrior bearing a shield, very defensive. (could make it a female warrior and call it 'Shield Maiden').
