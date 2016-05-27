@@ -18,7 +18,7 @@
 * Hide Window
 * Show Window
 
-_Library_
+**Library**
 * Transition to Library
 * Transition of leaving Library
 * Vault?
@@ -43,7 +43,7 @@ _Library_
 * Attacking hero (11+ damage)
 * Card is hovering in hand
 
-_Specific Cards_
+**Specific Cards**
 * Blood Altar
 * Fireball
 * Polymorph
