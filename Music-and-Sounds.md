@@ -1,10 +1,10 @@
-# Music
+### Music
 
 
-# Sounds
+### Sounds
 
-### Menu Sounds
+**Menu Sounds**
 
 
-### In-game Sounds
+**Game Sounds**
 
