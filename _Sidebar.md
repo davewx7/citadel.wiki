@@ -12,6 +12,7 @@
 [Art Effects - To Do](https://github.com/davewx7/citadel/wiki/Art-Effects-to-Do)  
 [Animations Worklist](https://github.com/davewx7/citadel/wiki/Particle-Effect-Worklist)  
 [Artists Lore Guide](https://github.com/davewx7/citadel/wiki/Artist's-Guide-to-Argentum-Age-Lore)
+[Music and Sounds] (https://github.com/davewx7/citadel/wiki/Music-and-Sounds)
 
 # Development
 
