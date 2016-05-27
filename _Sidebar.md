@@ -5,7 +5,7 @@
 [Settings Design](https://github.com/davewx7/citadel/wiki/SettingsPageDesign)  
 [Useful Links](https://github.com/davewx7/citadel/wiki/Useful-Links)
 
-# Art
+# Look and Feel
 
 [Art Guidelines](https://github.com/davewx7/citadel/wiki/Argentum-Age-Card-Art-Guidelines)  
 [Art - To Do](https://github.com/davewx7/citadel/wiki/Art-To-Do)  
