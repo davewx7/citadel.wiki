@@ -26,7 +26,8 @@
 * Mouse enter rival choice -- interface/rival-mouseover
 * Mouse click rival choice -- interface/rival-click
 
-
+* Mouse enter combo label -- interface/label-mouseover
+* Mouse click combo label -- interface/label-click
 **Library**
 * Transition to Library -- interface/enter-library
 * Transition of leaving Library -- interface/leave-library
