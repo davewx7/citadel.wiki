@@ -20,8 +20,8 @@
 * Hide Window
 * Show Window
 
-* Mouse enter deck choice -- gameplay/deck-avatar-mouseover
-* Mouse click deck choice -- gameplay/deck-avatar-click
+* Mouse enter deck choice -- interface/deck-avatar-mouseover
+* Mouse click deck choice -- interface/deck-avatar-click
 
 **Library**
 * Transition to Library -- interface/enter-library
