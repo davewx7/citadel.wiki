@@ -40,6 +40,9 @@
 * Enter escape menu -- interface/enter-escape-menu
 
 **Game Sounds**
+* Select card to Mulligan -- interface/mulligan-discard
+* Cancel discarding card -- interface/mulligan-cancel-discard
+* Mouseover a card in mulligan or choice interface -- interface/choice-mouseover-card
 * Shuffle cards -- interface/shuffle
 * Deal cards -- this is the same as draw card played multiple times?
 * Draw card -- interface/draw-cards
