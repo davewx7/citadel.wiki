@@ -20,6 +20,9 @@
 * Hide Window
 * Show Window
 
+* Mouse enter deck choice -- gameplay/deck-avatar-mouseover
+* Mouse click deck choice -- gameplay/deck-avatar-click
+
 **Library**
 * Transition to Library -- interface/enter-library
 * Transition of leaving Library -- interface/leave-library
