@@ -23,6 +23,10 @@
 * Mouse enter deck choice -- interface/deck-avatar-mouseover
 * Mouse click deck choice -- interface/deck-avatar-click
 
+* Mouse enter rival choice -- interface/rival-mouseover
+* Mouse click rival choice -- interface/rival-click
+
+
 **Library**
 * Transition to Library -- interface/enter-library
 * Transition of leaving Library -- interface/leave-library
