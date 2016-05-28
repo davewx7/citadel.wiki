@@ -37,6 +37,8 @@
 * Adding cards to deck -- interface/card-add
 * Removing cards from deck -- interface/card-remove
 
+* Enter escape menu -- interface/enter-escape-menu
+
 **Game Sounds**
 * Shuffle cards -- interface/shuffle
 * Deal cards -- this is the same as draw card played multiple times?
