@@ -10,37 +10,46 @@
 ### Sounds
 
 **Menu Sounds**
-* Button Mouse over
-* Button Click
-* Battle Button Mouse over
-* Battle Button Click
-* Difficulty Drop Down Menu
+* Button Mouse over -- interface/button-mouseover
+* Button Mouse off -- interface/button-mouseoff
+* Button Click -- interface/button-mouseclick
+* Battle Button Mouse over -- interface/battle-button-mouseover
+* Battle Button Mouse off -- interface/battle-button-mouseoff
+* Battle Button Click -- interface/battle-button-click
+* Drop Down Menus -- interface/combo-mouseover interface/combo-mouseoff interface/combo-dropdown interface/combo-select
 * Hide Window
 * Show Window
 
 **Library**
-* Transition to Library
-* Transition of leaving Library
-* Vault?
-* Button that finishes deck creation
-* Adding cards to deck
-* Removing cards from deck
+* Transition to Library -- interface/enter-library
+* Transition of leaving Library -- interface/leave-library
+* Vault? -- interface/enter-vault
+* Create Deck button pressed -- interface/create-deck
+* Button that finishes deck creation -- interface/done-editing-deck
+* Adding cards to deck -- interface/card-add
+* Removing cards from deck -- interface/card-remove
 
 **Game Sounds**
-* Shuffle cards
-* Deal cards
-* Draw card
-* Play card (creature, spell?)
-* Creature landing on board
+* Shuffle cards -- interface/shuffle
+* Deal cards -- this is the same as draw card played multiple times?
+* Draw card -- interface/draw-cards
+* Play card (creature, spell?) -- 
+
+NOTE: creature sounds can be customized on a per-creature basis. But there are defaults:
+
+* Creature landing on board -- gameplay/creature-summoned
 * Creature moving on board
-* Combat
+* Combat -- gameplay/creature-attack
+* Creature Dying -- gameplay/creature-death
+* Life drain -- gameplay/life-drain
+* 'Zapping' with Blood Altar / Skeletal Parasite / etc -- gameplay/blood-altar-zap
 * Bow
 * Gun?
 * Siege
 * Barrier breaking
-* Attacking hero (1-5 damage)
-* Attacking hero (5-10 damage)
-* Attacking hero (11+ damage)
+* Attacking hero (1-5 damage) -- gameplay/creature-hit-player-low
+* Attacking hero (5-10 damage) -- gameplay/creature-hit-player-medium
+* Attacking hero (11+ damage) -- gameplay/creature-hit-player-high
 * Card is hovering in hand
 
 **Specific Cards**
