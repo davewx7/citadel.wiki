@@ -5,7 +5,7 @@ Aether
 * 'Devout Priest' -- A priest who can sacrifice themselves to heal another. Should show a priest, perhaps armed for battle with a mace or similar, but with some kind of somber look, complete dedicated to their cause .
 * 'Disciple' -- (in progress - Lisa)-- A holy warrior completely devoted to their cause. Perhaps carrying a mace as a weapon?
 * 'High Guard' -- A devoted warrior with *First Strike* -- should be portrayed with a very long weapon, such as a spear, pike, or halberd.
-* 'Inquisition' -- In progress -- LordBob -- A spell which forces the enemy player to discard a card. Could show some kind of council in session. Or a mage under duress. Or simply some scrolls with one being burned.
+
 
 SMALL CARDS -- SPELLS:
 
@@ -14,7 +14,6 @@ SMALL CARDS -- SPELLS:
 #Materia
 
 * 'Eager Swordsman' -- A young warrior with a sword, looking eager to charge into battle
-* 'Garron, the Smuggler' -- A devious and resourceful looking rogue. Causes the opponent to lose mana and player to gain mana.
 * 'Hillclan Auxiliary' -- A support warrior who gives nearby warriors bonuses.
 
 
@@ -114,6 +113,7 @@ SMALL CARDS -- DEATH SPELLS
 * Ghost -- Lucy (In progress) -- A creature which returns to your hand when it dies.
 * Eji, the Summoner ---- Lucy (In progress)  A powerful lord of sapienza who can summon creatures around them.
 * Scry -- stepwang -- a spell which allows you to draw cards of your choice
+* 'Garron, the Smuggler' -- LordBob (In progress) -- A devious and resourceful looking rogue. Causes the opponent to lose mana and player to gain mana.
 
 
 #COMPLETED ART
@@ -210,3 +210,4 @@ SMALL CARDS: - DONE (Lisa)
 * 'Eji, the Archmage' --(DONE -- Lisa) A powerful wizard and spell caster. should look both learned and cunning.
 * 'Ilz Riddlespinner' -- (DONE -- Lisa) A cunning mage that makes nearby enemies lose attack power and vulnerable. Should look very mysterious and cunning.
 * 'Shield Bearer' -- DONE -- LordBob -- A warrior bearing a shield, very defensive. (could make it a female warrior and call it 'Shield Maiden').
+* 'Inquisition' -- DONE -- LordBob -- A spell which forces the enemy player to discard a card. Could show some kind of council in session. Or a mage under duress. Or simply some scrolls with one being burned.
