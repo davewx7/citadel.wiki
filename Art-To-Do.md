@@ -1,8 +1,6 @@
 Aether
 
 * 'Ardent Defender' -- A powerful warrior who is defending a temple or other sacred site.
-* 'Cleric of the Vanguard' -- A powerful holy warrior.
-* 'Disciple' -- (in progress - Lisa)-- A holy warrior completely devoted to their cause. Perhaps carrying a mace as a weapon?
 * 'High Guard' -- A devoted warrior with *First Strike* -- should be portrayed with a very long weapon, such as a spear, pike, or halberd.
 
 
@@ -212,3 +210,5 @@ SMALL CARDS: - DONE (Lisa)
 * 'Shield Bearer' -- DONE -- LordBob -- A warrior bearing a shield, very defensive. (could make it a female warrior and call it 'Shield Maiden').
 * 'Inquisition' -- DONE -- LordBob -- A spell which forces the enemy player to discard a card. Could show some kind of council in session. Or a mage under duress. Or simply some scrolls with one being burned.
 * 'Garron, the Smuggler' -- LordBob (In progress) -- A devious and resourceful looking rogue. Causes the opponent to lose mana and player to gain mana.
+* 'Cleric of the Vanguard' -- (DONE  - Lisa) -- A powerful holy warrior.
+* 'Disciple' -- (DONE - Lisa)-- A holy warrior completely devoted to their cause. Perhaps carrying a mace as a weapon?
