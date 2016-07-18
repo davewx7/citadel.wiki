@@ -1,6 +1,6 @@
 Aether
 
-* 'Ardent Defender' -- A powerful warrior who is defending a temple or other sacred site.
+* 'Ardent Defender' -- (In progress -- Lisa) A powerful warrior who is defending a temple or other sacred site.
 * 'High Guard' -- A devoted warrior with *First Strike* -- should be portrayed with a very long weapon, such as a spear, pike, or halberd.
 
 
@@ -26,7 +26,6 @@ SMALL CARDS -- SPELLS:
 * (in progress -- Wendy) 'Battlecry' -- A spell which makes creatures move quickly into battle. Perhaps show a warrior holding his sword in the air. Note this is a Gaea spell so it should not show Materia-style weaponry or armor. It could also show a horde of beasts charging etc.
 * (in progress -- Wendy) 'Furious Rampage' -- A spell which causes a creature to go on a vicoius rampage attacking enemies.
 * 'Intense Warfare' -- A spell which causes creatures to regain their movement allowance and fight a second  time in a turn. Should show an intense battle of some kind ongoing.
-*  'Savage Lands' --(in progress -- Lisa) -- Arid land full of vicious creatures and violence.
 
 SMALL CARDS: 
 * 'Collapse' -- A spell which makes a building collapse
@@ -211,4 +210,5 @@ SMALL CARDS: - DONE (Lisa)
 * 'Garron, the Smuggler' -- LordBob (In progress) -- A devious and resourceful looking rogue. Causes the opponent to lose mana and player to gain mana.
 * 'Cleric of the Vanguard' -- (DONE  - Lisa) -- A powerful holy warrior.
 * 'Disciple' -- (DONE - Lisa)-- A holy warrior completely devoted to their cause. Perhaps carrying a mace as a weapon?
-* 'Doomsday Crypt' -- (Done - Stephen Wang) A crypt which destroys all creatures after 3 turns. This should look like some ominous cryptic device that will destroy everything.
+* 'Doomsday Crypt' -- (DONE - Stephen Wang) A crypt which destroys all creatures after 3 turns. This should look like some ominous cryptic device that will destroy everything.
+*  'Savage Lands' --(DONE -- Lisa) -- Arid land full of vicious creatures and violence.
