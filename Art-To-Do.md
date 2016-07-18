@@ -53,7 +53,7 @@ SMALL CARDS: (incomplete batch)
 
 #Entropia
 
-* 'Doomsday Crypt' -- A crypt which destroys all creatures after 3 turns. This should look like some ominous cryptic device that will destroy everything.
+* 'Doomsday Crypt' -- (in progress -- Lisa) A crypt which destroys all creatures after 3 turns. This should look like some ominous cryptic device that will destroy everything.
 * 'Dwarvish Fiend' -- A warrior that fights with a poison blade, probably an axe. Doesn't necessarily need to be a dwarf.
 
 
