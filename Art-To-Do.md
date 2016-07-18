@@ -53,7 +53,6 @@ SMALL CARDS: (incomplete batch)
 
 #Entropia
 
-* 'Doomsday Crypt' -- (in progress -- Lisa) A crypt which destroys all creatures after 3 turns. This should look like some ominous cryptic device that will destroy everything.
 * 'Dwarvish Fiend' -- A warrior that fights with a poison blade, probably an axe. Doesn't necessarily need to be a dwarf.
 
 
@@ -212,3 +211,4 @@ SMALL CARDS: - DONE (Lisa)
 * 'Garron, the Smuggler' -- LordBob (In progress) -- A devious and resourceful looking rogue. Causes the opponent to lose mana and player to gain mana.
 * 'Cleric of the Vanguard' -- (DONE  - Lisa) -- A powerful holy warrior.
 * 'Disciple' -- (DONE - Lisa)-- A holy warrior completely devoted to their cause. Perhaps carrying a mace as a weapon?
+* 'Doomsday Crypt' -- (Done - Stephen Wang) A crypt which destroys all creatures after 3 turns. This should look like some ominous cryptic device that will destroy everything.
