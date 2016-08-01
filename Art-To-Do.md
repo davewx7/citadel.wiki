@@ -1,7 +1,6 @@
 Aether
 
-* 'Ardent Defender' -- (In progress -- Lisa) A powerful warrior who is defending a temple or other sacred site.
-* 'High Guard' -- A devoted warrior with *First Strike* -- should be portrayed with a very long weapon, such as a spear, pike, or halberd.
+* 'High Guard' --(In progress -- Lisa) A devoted warrior with *First Strike* -- should be portrayed with a very long weapon, such as a spear, pike, or halberd.
 
 
 SMALL CARDS -- SPELLS:
@@ -212,3 +211,4 @@ SMALL CARDS: - DONE (Lisa)
 * 'Disciple' -- (DONE - Lisa)-- A holy warrior completely devoted to their cause. Perhaps carrying a mace as a weapon?
 * 'Doomsday Crypt' -- (DONE - Stephen Wang) A crypt which destroys all creatures after 3 turns. This should look like some ominous cryptic device that will destroy everything.
 *  'Savage Lands' --(DONE -- Lisa) -- Arid land full of vicious creatures and violence.
+* 'Ardent Defender' -- (DONE -- Lisa) A powerful warrior who is defending a temple or other sacred site.
