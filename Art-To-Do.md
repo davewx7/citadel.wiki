@@ -51,7 +51,7 @@ SMALL CARDS: (incomplete batch)
 
 #Entropia
 
-* 'Dwarvish Fiend' -- A warrior that fights with a poison blade, probably an axe. Doesn't necessarily need to be a dwarf.
+* 'Dwarvish Fiend'(in progress - Lisa) -- A warrior that fights with a poison blade, probably an axe. Doesn't necessarily need to be a dwarf.
 
 
 SMALL CARDS -- DEATH SPELLS
