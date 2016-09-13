@@ -1,4 +1,4 @@
-Aether
+#Aether
 
 * 'High Guard' --(In progress -- Lisa) A devoted warrior with *First Strike* -- should be portrayed with a very long weapon, such as a spear, pike, or halberd.
 
@@ -10,7 +10,6 @@ SMALL CARDS -- SPELLS:
 #Materia
 
 * 'Eager Swordsman' -- A young warrior with a sword, looking eager to charge into battle
-* 'Hillclan Auxiliary' -- A support warrior who gives nearby warriors bonuses.
 
 
 SMALL CARDS -- EQUIPMENT
@@ -30,9 +29,6 @@ SMALL CARDS:
 * 'Collapse' -- A spell which makes a building collapse
 
 
-* (Done - Lisa) 'Nature's Blessing' -- A spell which gives a burst of mana. Perhaps should show flowers in bloom? Growth of trees? Something more abstract? Should look green and bountiful
-* (Done - Lisa) 'Green Adder' -- A vicious snake which lunges at enemies. Has very little wife but very high attack.
-
 SMALL CARD SET -- GUARDIANS/ADDER
 * 'Guardian Herald' -- A Guardian creature who holds some kind of banner leading other guardians into battle.
 * 'Guardian Tracker' -- A Guardian dedicated to tracking down enemies of nature. Could be riding a wolf or using a wolf to track.
@@ -41,13 +37,11 @@ SMALL CARD SET -- GUARDIANS/ADDER
 
 #Minerva
 
-* 'Dream Eater' -- (Done -- Wendy) An intellectual being that grants its controller more cards and opponent less. It should look to be in the same order as Spirit of Intellect, but more aggressive as it negatively affects the opponent.
 
 SMALL CARDS: (incomplete batch) 
 * 'Blink' -- A spell which lets a creature teleport to a nearby lane
 * 'Counter Spell' -- A spell which makes another spell fizzle out.
 
-* (Done - Lisa) - 'Chain Lightning' -- A spell which strikes several creatures in a row with lightning, doing damage to each.
 
 #Entropia
 
@@ -99,7 +93,6 @@ SMALL CARDS -- DEATH SPELLS
 * Furious Rampage-- Lucy (In progress)  -- Spell which buffs a single creature heavily for one turn making it faster and more powerul. Should maybe show a vicious looking creature in a rage. Or could just be a red texture or something. :)
 * Intense Warfare-- Lucy (In progress)  -- Spell which makes it so all your creatures move and attack twice this turn. Might show creatures charging forward viciously.
 * Orin's Phalanx-- Lucy (In progress)  -- A fairly expensive, powerful creature who has first strike. Probably should have a shield and very long looking spear/pike.
-* Inquisition-- Lucy (In progress)  -- A spell which lets you look at the opponent's hand and makes them discard a spell.
 * Disciple-- Lucy (In progress)  -- A basic Aether creature. No special abilities. Should look like a simple devout disciple.
 * Temple Guard-- Lucy (In progress)  -- A slightly more powerful Aether creature than Disciple. Has First Strike. Not as powerful as Orin's Phalanx.
 * Nightblade-- Lucy (In progress)  -- A weak creature that instantly destroys any creature it damages.
@@ -107,8 +100,7 @@ SMALL CARDS -- DEATH SPELLS
 * Ghost -- Lucy (In progress) -- A creature which returns to your hand when it dies.
 * Eji, the Summoner ---- Lucy (In progress)  A powerful lord of sapienza who can summon creatures around them.
 * Scry -- stepwang -- a spell which allows you to draw cards of your choice
-* 'Devout Priest' -- LordBob (In progress) -- A priest who can sacrifice themselves to heal another. Should show a priest, perhaps armed for battle with a mace or similar, but with some kind of somber look, complete dedicated to their cause .
-
+* 'Hillclan Auxiliary' -- Lordbob (In progress) A support warrior who gives nearby warriors bonuses.
 
 
 #COMPLETED ART
@@ -206,9 +198,14 @@ SMALL CARDS: - DONE (Lisa)
 * 'Ilz Riddlespinner' -- (DONE -- Lisa) A cunning mage that makes nearby enemies lose attack power and vulnerable. Should look very mysterious and cunning.
 * 'Shield Bearer' -- DONE -- LordBob -- A warrior bearing a shield, very defensive. (could make it a female warrior and call it 'Shield Maiden').
 * 'Inquisition' -- DONE -- LordBob -- A spell which forces the enemy player to discard a card. Could show some kind of council in session. Or a mage under duress. Or simply some scrolls with one being burned.
-* 'Garron, the Smuggler' -- LordBob (In progress) -- A devious and resourceful looking rogue. Causes the opponent to lose mana and player to gain mana.
+* 'Garron, the Smuggler' -- (DONE -- LordBob) -- A devious and resourceful looking rogue. Causes the opponent to lose mana and player to gain mana.
 * 'Cleric of the Vanguard' -- (DONE  - Lisa) -- A powerful holy warrior.
 * 'Disciple' -- (DONE - Lisa)-- A holy warrior completely devoted to their cause. Perhaps carrying a mace as a weapon?
 * 'Doomsday Crypt' -- (DONE - Stephen Wang) A crypt which destroys all creatures after 3 turns. This should look like some ominous cryptic device that will destroy everything.
 *  'Savage Lands' --(DONE -- Lisa) -- Arid land full of vicious creatures and violence.
 * 'Ardent Defender' -- (DONE -- Lisa) A powerful warrior who is defending a temple or other sacred site.
+* 'Devout Priest' -- (DONE -- LordBob) -- A priest who can sacrifice themselves to heal another. Should show a priest, perhaps armed for battle with a mace or similar, but with some kind of somber look, complete dedicated to their cause .
+* (Done - Lisa) 'Nature's Blessing' -- A spell which gives a burst of mana. Perhaps should show flowers in bloom? Growth of trees? Something more abstract? Should look green and bountiful
+* (Done - Lisa) 'Green Adder' -- A vicious snake which lunges at enemies. Has very little wife but very high attack.
+* (Done - Lisa) - 'Chain Lightning' -- A spell which strikes several creatures in a row with lightning, doing damage to each.
+* 'Dream Eater' -- (Done -- Wendy) An intellectual being that grants its controller more cards and opponent less. It should look to be in the same order as Spirit of Intellect, but more aggressive as it negatively affects the opponent.
