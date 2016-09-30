@@ -48,7 +48,7 @@ Deck building is hard and bewildering. I don't think anyone has mastered the art
 	
 -How many cards of each mana should be included in the deck?
 
-One thing to consider is that how many cards you can comfortably play in your first turn, especially when you start with 3 mana. You would have 4-8 options. Generally you want to play a 3-mana land or a 3-mana creature, but if things go bad you may use a Hypothermia to kill the opponent's first creature. Conservatively, I guess you need at least 12-15 such cards.
+One thing to consider is that how many cards you can comfortably play in your first turn, especially when you start with 3 mana. That means you can draw 4-8 cards, depending on how you mulligan. Generally you want to play a 3-mana land or a 3-mana creature, but if things go bad you may use a Hypothermia to kill the opponent's first creature. Conservatively, I guess you need at least 12-15 such cards.
 
 And you may want the majority of your cards no more than 4-mana, and also include a few powerful late game cards. Aside from these, there're not obvious rule to follow. There is much freedom in this aspect, as you can employ different discard strategies.
 			
@@ -64,6 +64,15 @@ On the other hand, multi-schools gives you flexibility. Every school has things 
 			
 From my experience, most dual-school decks work well as long as you don't use the most loyalty-requiring cards from the schools. Including cards from 3 or 4 schools might also profit, if with care.
 				
+As a side note, you should adjust your discard strategy according to the consistency of your deck.
+
+-Lands
+
+Lands are stapled on the ground, therefore they are more reliable loyalty provider than creatures. If not for the other effects of the lands, the cost reduction alone warrant the cards' inclusion. You should almost always include several lands into your deck. 
+
+However, there're only limited space on the board, therefore in many cases you can only safely place your lands on 7 or 8 tiles. So you don't need too many lands, 10 lands at most are often enough.
+
+
 #Tips:
 
 Archetypes:
@@ -77,19 +86,20 @@ Discard Strategy:
 
 * In most times, discard unless you have the right card to play next turn. 
 * In late game, if the game goes to a race. Discard aggressively for the answer/finisher.
-* When building decks, consider the factor that sometimes the card would be discarded.
+* When building decks, take it into consideration that any card in your deck may be discarded in some circumstances.
 	
-  Land Placements:
+Land Placements:
 		
 * Better to place a land that helps with the board in the central lane, as it's usually important to contest for the villages.
-* For lands that don't help with the board but provide other values, better to place them on the 4-tile lanes, as the lanes are easy to defend and you don't necessarily want to fiercely push the lines there.
+* For lands that don't help with the board but provide other values, you can place them on the 4-tile lanes. Because the 3-tile lanes are harder to defend, and the central lane are usually fiercely contested so you want a land that helps your creatures there.
 * You can replace opponent's valuable lands with bad lands should you manage to temporarily seize them.
-* You can place value lands in broken lanes. The opponent may not want to invest in the lane further.
+* You can place valuable lands in broken lanes. The opponent may not want to invest in the lane further.
 
 Early Game Plays:
 
-* Better to at least get the central lane village.
-* It's risky to contest for the side village. If your hand is not good enough, might be better just to pose your threats or develop your board elsewhere. Chance is good that you can't defend the lane the whole game, and you will also be able to pressure your opponent into further investment in the lane. 
+* Very important to play on curve.
+* Get villages for increased handsize. If your initial hand is not good enough, at least secure the central lane village.
+* It's risky to contest for the side village. If your hand is not good enough, might be better just to pose your threats or develop your board elsewhere. You can try to retake the village after he breaks the sigil, to force him to further invest in a lane he has already broken.
 
 #links
 
