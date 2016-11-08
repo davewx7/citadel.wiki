@@ -8,7 +8,7 @@ SMALL CARDS -- SPELLS:
 
 #Materia
 
-* 'Eager Swordsman' -- A young warrior with a sword, looking eager to charge into battle
+* 'Eager Swordsman' --(in progress -- Lisa) A young warrior with a sword, looking eager to charge into battle
 
 
 SMALL CARDS -- EQUIPMENT
@@ -22,7 +22,7 @@ SMALL CARDS -- SPELLS:
 
 * (in progress -- Wendy) 'Battlecry' -- A spell which makes creatures move quickly into battle. Perhaps show a warrior holding his sword in the air. Note this is a Gaea spell so it should not show Materia-style weaponry or armor. It could also show a horde of beasts charging etc.
 * (in progress -- Wendy) 'Furious Rampage' -- A spell which causes a creature to go on a vicoius rampage attacking enemies.
-* 'Intense Warfare' -- A spell which causes creatures to regain their movement allowance and fight a second  time in a turn. Should show an intense battle of some kind ongoing.
+* 'Intense Warfare' -- (in progress -- Lisa) A spell which causes creatures to regain their movement allowance and fight a second  time in a turn. Should show an intense battle of some kind ongoing.
 
 SMALL CARDS: 
 * 'Collapse' -- A spell which makes a building collapse
