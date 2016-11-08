@@ -1,6 +1,5 @@
 #Aether
 
-* 'High Guard' --(In progress -- Lisa) A devoted warrior with *First Strike* -- should be portrayed with a very long weapon, such as a spear, pike, or halberd.
 
 
 SMALL CARDS -- SPELLS:
@@ -44,8 +43,6 @@ SMALL CARDS: (incomplete batch)
 
 
 #Entropia
-
-* 'Dwarvish Fiend'(in progress - Lisa) -- A warrior that fights with a poison blade, probably an axe. Doesn't necessarily need to be a dwarf.
 
 
 SMALL CARDS -- DEATH SPELLS
@@ -209,3 +206,5 @@ SMALL CARDS: - DONE (Lisa)
 * (Done - Lisa) 'Green Adder' -- A vicious snake which lunges at enemies. Has very little wife but very high attack.
 * (Done - Lisa) - 'Chain Lightning' -- A spell which strikes several creatures in a row with lightning, doing damage to each.
 * 'Dream Eater' -- (Done -- Wendy) An intellectual being that grants its controller more cards and opponent less. It should look to be in the same order as Spirit of Intellect, but more aggressive as it negatively affects the opponent.
+* 'High Guard' --(Done -- Lisa) A devoted warrior with *First Strike* -- should be portrayed with a very long weapon, such as a spear, pike, or halberd.
+* 'Dwarvish Fiend'(Done - Lisa) -- A warrior that fights with a poison blade, probably an axe. Doesn't necessarily need to be a dwarf.
