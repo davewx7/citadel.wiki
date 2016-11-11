@@ -1,3 +1,20 @@
+## Binaries
+
+Download the Linux binaries here: http://theargentlark.com/files/argentum-age.tar.bz2
+
+Run these commands to extract and run 
+
+```
+bunzip2 argentum-age.tar.bz2
+tar xfv argentum-age.tar
+cd argentum-age
+./run.sh
+```
+
+Note that Argentum Age will automatically update itself when it runs. It will store its files in $HOME/.citadel/dlc
+
+## Building from source
+
 The simplest way to get an installation of Argentum Age and keep it up-to-date is using git. If you don't have git installed yet, get it now:
 
 ```sh
