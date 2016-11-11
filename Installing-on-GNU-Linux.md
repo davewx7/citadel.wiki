@@ -50,3 +50,5 @@ This will take some time. If everything runs smoothly, you should have a binary 
 ```sh
 ./anura --module=citadel
 ```
+
+Note that Argentum Age is regularly updated, and to play it online with others you must be up-to-date. You are responsible for regularly updating from github if you want to build from source.
