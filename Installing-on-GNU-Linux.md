@@ -21,7 +21,7 @@ The simplest way to get an installation of Argentum Age and keep it up-to-date i
 # On a Debian-based system
 sudo apt-get install git
 ```
-Afterwards, you can use git to get a copy of the [anura](https://github.com/anura-engine/anura] engine Argentum Age uses:
+Afterwards, you can use git to get a copy of the [anura](https://github.com/anura-engine/anura) engine Argentum Age uses:
 
 ```sh
 git clone --depth 5 https://github.com/anura-engine/anura.git
@@ -51,4 +51,13 @@ This will take some time. If everything runs smoothly, you should have a binary 
 ./anura --module=citadel
 ```
 
-Note that Argentum Age is regularly updated, and to play it online with others you must be up-to-date. You are responsible for regularly updating from github if you want to build from source.
+Note that Argentum Age is regularly updated, and to play it online with others you must be up-to-date. You are responsible for regularly updating from github if you want to build from source. For updating, do the following:
+
+```
+cd /path/to/anura
+git pull
+cd modules/citadel
+git pull
+cd ../..
+make
+```
