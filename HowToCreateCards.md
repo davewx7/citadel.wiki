@@ -63,7 +63,7 @@ The type of the card. This is either "creature" or "spell". (Lands use "creature
                 hue_shift: 0.5,
 ```
 
-This defines the portrait the card uses. The portrait must exist in the images/portrait/card-size folder.
+This defines the portrait the card uses. The portrait must exist in the images/portrait/card-size folder. The image should be a RGBA 32-bit PNG with dimensions of 480x420.
 
 The hue_shift parameter is an optional parameter that shifts the hue of the image. It isn't normally used for 'final' cards but is very useful if you want to add a new card and simply use an existing image from the game temporarily. Here we use the Mercenary's image but shift the hue so our new Example Warrior card looks distinct from the Mercenary card. Our eventual plan would be to add a example-warrior.png and remove the hue shift.
 
@@ -235,3 +235,9 @@ rarity: 0,
 This makes the card an uncommon card in the core set. (rarity 0 = common, 1 = uncommon, 2 = rare).
 
 To purchase this card in your library the card must be known to the *server*. To have this happen you must either get your card accepted into the official servers, or you must run your own Argentum Age server and connect to it. Follow the directions in GettingStartedAsADeveloper under "Running your own local server" to do this. 
+
+## Image adjustments
+
+You can tweak how a card is displayed in-game -- its cropping and zooming  -- by going to the titlescreen, accessing the debug console with `ctrl+d` and typing `adjustcards`.
+
+This will show all the cards in the game which are considered to have 'complete' art -- that is, have an `artist:` field set. Click on a card, and all the contexts in which that card is used are displayed. You can left-click + drag to adjust the panning and right-click + drag to adjust the zooming to frame the art perfectly.
