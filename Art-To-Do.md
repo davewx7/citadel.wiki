@@ -8,7 +8,6 @@ SMALL CARDS -- SPELLS:
 
 #Materia
 
-* 'Eager Swordsman' --(in progress -- Lisa) A young warrior with a sword, looking eager to charge into battle
 
 
 SMALL CARDS -- EQUIPMENT
@@ -22,7 +21,6 @@ SMALL CARDS -- SPELLS:
 
 * (in progress -- Wendy) 'Battlecry' -- A spell which makes creatures move quickly into battle. Perhaps show a warrior holding his sword in the air. Note this is a Gaea spell so it should not show Materia-style weaponry or armor. It could also show a horde of beasts charging etc.
 * (in progress -- Wendy) 'Furious Rampage' -- A spell which causes a creature to go on a vicoius rampage attacking enemies.
-* 'Intense Warfare' -- (in progress -- Lisa) A spell which causes creatures to regain their movement allowance and fight a second  time in a turn. Should show an intense battle of some kind ongoing.
 
 SMALL CARDS: 
 * 'Collapse' -- A spell which makes a building collapse
@@ -202,9 +200,11 @@ SMALL CARDS: - DONE (Lisa)
 *  'Savage Lands' --(DONE -- Lisa) -- Arid land full of vicious creatures and violence.
 * 'Ardent Defender' -- (DONE -- Lisa) A powerful warrior who is defending a temple or other sacred site.
 * 'Devout Priest' -- (DONE -- LordBob) -- A priest who can sacrifice themselves to heal another. Should show a priest, perhaps armed for battle with a mace or similar, but with some kind of somber look, complete dedicated to their cause .
-* (Done - Lisa) 'Nature's Blessing' -- A spell which gives a burst of mana. Perhaps should show flowers in bloom? Growth of trees? Something more abstract? Should look green and bountiful
-* (Done - Lisa) 'Green Adder' -- A vicious snake which lunges at enemies. Has very little wife but very high attack.
-* (Done - Lisa) - 'Chain Lightning' -- A spell which strikes several creatures in a row with lightning, doing damage to each.
-* 'Dream Eater' -- (Done -- Wendy) An intellectual being that grants its controller more cards and opponent less. It should look to be in the same order as Spirit of Intellect, but more aggressive as it negatively affects the opponent.
-* 'High Guard' --(Done -- Lisa) A devoted warrior with *First Strike* -- should be portrayed with a very long weapon, such as a spear, pike, or halberd.
-* 'Dwarvish Fiend'(Done - Lisa) -- A warrior that fights with a poison blade, probably an axe. Doesn't necessarily need to be a dwarf.
+* (DONE - Lisa) 'Nature's Blessing' -- A spell which gives a burst of mana. Perhaps should show flowers in bloom? Growth of trees? Something more abstract? Should look green and bountiful
+* (DONE - Lisa) 'Green Adder' -- A vicious snake which lunges at enemies. Has very little wife but very high attack.
+* (DONE - Lisa) - 'Chain Lightning' -- A spell which strikes several creatures in a row with lightning, doing damage to each.
+* 'Dream Eater' -- (DONE -- Wendy) An intellectual being that grants its controller more cards and opponent less. It should look to be in the same order as Spirit of Intellect, but more aggressive as it negatively affects the opponent.
+* 'High Guard' --(DONE -- Lisa) A devoted warrior with *First Strike* -- should be portrayed with a very long weapon, such as a spear, pike, or halberd.
+* 'Dwarvish Fiend'(DONE - Lisa) -- A warrior that fights with a poison blade, probably an axe. Doesn't necessarily need to be a dwarf.
+* 'Intense Warfare' -- (DONE -- Lisa) A spell which causes creatures to regain their movement allowance and fight a second  time in a turn. Should show an intense battle of some kind ongoing.
+* 'Eager Swordsman' --(DONE -- Lisa) A young warrior with a sword, looking eager to charge into battle
