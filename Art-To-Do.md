@@ -43,7 +43,7 @@ SMALL CARDS: (incomplete batch)
 #Entropia
 
 
-SMALL CARDS -- DEATH SPELLS -- (In progress -- Lisa)
+SMALL CARDS -- DEATH SPELLS -- 
 * 'Festering Wound' -- A bloody wound which causes a creature to lose life over time. Could show something like a warrior clutching a bloody wound on their abdomen.
 * 'Dark Fate' -- A spell which makes an opponent sacrifice one of their creatures. Should portray a person or creature dying, perhaps of some kind of mysterious sickness. Could also have a fairly symbolic representation such as showing a tombstone.
 * 'Obliterate' -- A spell which utterly destroys an enemy creature. Should show them being struck down and completely destroyed.
