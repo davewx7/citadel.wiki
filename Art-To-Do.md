@@ -26,7 +26,7 @@ SMALL CARDS:
 * 'Collapse' -- A spell which makes a building collapse
 
 
-SMALL CARD SET -- GUARDIANS/ADDER
+SMALL CARD SET -- GUARDIANS/ADDER (In progress -- Lisa)
 * 'Guardian Herald' -- A Guardian creature who holds some kind of banner leading other guardians into battle.
 * 'Guardian Tracker' -- A Guardian dedicated to tracking down enemies of nature. Could be riding a wolf or using a wolf to track.
 * 'Hunting Grounds' -- Forested land on which Guardians hunt. Could show several guardians or wolves moving through hunting prey.
@@ -35,10 +35,7 @@ SMALL CARD SET -- GUARDIANS/ADDER
 #Minerva
 
 
-SMALL CARDS: (In progress -- Lisa)
-* 'Blink' -- A spell which lets a creature teleport to a nearby lane
-* 'Counter Spell' -- A spell which makes another spell fizzle out.
-* "Magic Missile" -- ?
+SMALL CARDS: 
 
 #Entropia
 
@@ -208,3 +205,7 @@ SMALL CARDS: - DONE (Lisa)
 * 'Intense Warfare' -- (DONE -- Lisa) A spell which causes creatures to regain their movement allowance and fight a second  time in a turn. Should show an intense battle of some kind ongoing.
 * 'Eager Swordsman' --(DONE -- Lisa) A young warrior with a sword, looking eager to charge into battle
 * (DONE -- Killerkun - set) 'Festering Wound' -- A bloody wound which causes a creature to lose life over time. Could show something like a warrior clutching a bloody wound on their abdomen.
+(DONE -- SET -- Lisa)
+* 'Blink' -- A spell which lets a creature teleport to a nearby lane
+* 'Counter Spell' -- A spell which makes another spell fizzle out.
+* "Magic Missile" -- ?
