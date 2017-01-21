@@ -43,6 +43,10 @@ The explorer is entering combat and looks certain to die. She should sound scare
  * "I will go down fighting!"
  * "A little help, please!"
 
+## Several turns with no activity
+
+ * "Well this is exciting..."
+
 ## Escaping death
 
 This prompt is played when the Explorer looked certain to die but the player worked out a way to save her. It is usually a very positive feeling for the player and the explorer should sound cheery and non-chalant about her brush with death.
