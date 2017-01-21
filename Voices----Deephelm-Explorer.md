@@ -45,7 +45,8 @@ The explorer is entering combat and looks certain to die. She should sound scare
 
 ## Several turns with no activity
 
- * "Well this is exciting..."
+ * "Well, this is exciting..."
+ * "There really are so many other things I could be doing right now."
 
 ## Escaping death
 
