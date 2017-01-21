@@ -59,3 +59,4 @@ This prompt is played when the Explorer looked certain to die but the player wor
  * "I perish..."
  * "So much left ... undiscovered..."
  * "So this will be ... my tomb!"
+ * "My journey ends..."
