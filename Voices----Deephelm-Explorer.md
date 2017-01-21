@@ -9,6 +9,7 @@ The Deephelm Explorer is a Materia character who grows more powerful by entering
 [Summoning Animation](https://gfycat.com/OldLimitedBream)
 
  * "And so I begin my journey of discovery"
+ * "What artifacts have I been summoned to discover?"
 
 ## Being summoned (in a lane with no lands)
 
