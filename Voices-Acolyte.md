@@ -6,7 +6,11 @@ The Acolyte is a Minerva character who grants the player an extra spell when she
 
 ## Being Summoned
 
-* 
+When summoned the Acolyte should sound like she's waking up from a long slumber. Perhaps a little yawn or stretch.
+
+* "So much to read, so much to learn!"
+* "If only I could curl up with a good book..."
+* "Must I really begin my learning so early in the day?"
 
 ## Dying
 
