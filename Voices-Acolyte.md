@@ -12,11 +12,29 @@ When summoned the Acolyte should sound like she's waking up from a long slumber.
 * "If only I could curl up with a good book..."
 * "Must I really begin my learning so early in the day?"
 
+## Entering combat (favorable odds)
+
+The Acolyte is weak and rarely gets to win combat, she should sound enthusiastic and surprised when she does.
+
+* "Ha! I think I can win this!"
+
+## Entering combat (unfavorable odds)
+
+The Acolyte should sound nervous and afraid when entering combat against stronger enemies than her.
+
+* "I'm not sure if I can win this"
+* "I gave you scrolls, now use them to save me!"
+
+## Several turns with no activity
+
+* "I think I'm just going to sit here and read a good book"
+
 ## Escaping Death
 
 Played when the Acolyte looked certain to die but somehow avoided death.
 
 * "That was a close one!"
+* "Today, the pen prevails"
 
 ## Dying
 
