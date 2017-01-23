@@ -17,6 +17,7 @@ When summoned the Acolyte should sound like she's waking up from a long slumber.
 The Acolyte is weak and rarely gets to win combat, she should sound enthusiastic and surprised when she does.
 
 * "Ha! I think I can win this!"
+* "The pen will prevail today."
 
 ## Entering combat (unfavorable odds)
 
@@ -31,7 +32,7 @@ The Acolyte should sound nervous and afraid when entering combat against stronge
 
 ## Escaping Death
 
-Played when the Acolyte looked certain to die but somehow avoided death.
+Played when the Acolyte looked certain to die but somehow avoided death. She sound sound upbeat and enthused.
 
 * "That was a close one!"
 * "Today, the pen prevails"
