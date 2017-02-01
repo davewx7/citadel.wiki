@@ -26,11 +26,7 @@ SMALL CARDS:
 * 'Collapse' -- A spell which makes a building collapse
 
 
-SMALL CARD SET -- GUARDIANS/ADDER (In progress -- Lisa)
-* 'Guardian Herald' -- A Guardian creature who holds some kind of banner leading other guardians into battle.
-* 'Guardian Tracker' -- A Guardian dedicated to tracking down enemies of nature. Could be riding a wolf or using a wolf to track.
-* 'Hunting Grounds' -- Forested land on which Guardians hunt. Could show several guardians or wolves moving through hunting prey.
-
+SMALL CARD SET -- GUARDIANS/ADDER 
 
 #Minerva
 
@@ -209,3 +205,7 @@ SMALL CARDS: - DONE (Lisa)
 * 'Blink' -- A spell which lets a creature teleport to a nearby lane
 * 'Counter Spell' -- A spell which makes another spell fizzle out.
 * "Magic Missile" -- ?
+(DONE -- SET -- Lisa)
+* 'Guardian Herald' -- A Guardian creature who holds some kind of banner leading other guardians into battle.
+* 'Guardian Tracker' -- A Guardian dedicated to tracking down enemies of nature. Could be riding a wolf or using a wolf to track.
+* 'Hunting Grounds' -- Forested land on which Guardians hunt. Could show several guardians or wolves moving through hunting prey.
