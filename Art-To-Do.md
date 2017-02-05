@@ -1,6 +1,7 @@
 #Aether
 
-
+* 'Orin's Phalanx' -- One or more powerful looking soldiers should be depicted with very long weapons -- pikes or similar. They should be on foot, perhaps in a tight formation, ready for battle.
+* 'Rider of the Thorn' -- A holy crusader/warrior riding a horse. might have a lance or a sword.
 
 SMALL CARDS -- SPELLS:
 
@@ -8,6 +9,8 @@ SMALL CARDS -- SPELLS:
 
 #Materia
 
+* 'Warrior Elite' -- an elite powerful warrior wielding a sword or battle axe. He should look very imposing (perhaps an angle where he is viewed from below) -- perhaps striding through a live active battlefield.
+* 'Infantry Support' -- a young warrior, perhaps with a pack on his back with a bunch of spears or whatnot -- he is a supporting unit carrying supplies for others, though also with a weapon of his own.
 
 
 SMALL CARDS -- EQUIPMENT
@@ -18,6 +21,8 @@ SMALL CARDS -- SPELLS:
 
 
 #Gaea
+
+* 'Treant Sapling' -- A baby version of the Elder Treant (http://theargentlark.com/david/cards/core-food-complete-Elder-Treant.png) -- a smaller tree spirit that will grow over time.
 
 * (in progress -- Wendy) 'Battlecry' -- A spell which makes creatures move quickly into battle. Perhaps show a warrior holding his sword in the air. Note this is a Gaea spell so it should not show Materia-style weaponry or armor. It could also show a horde of beasts charging etc.
 * (in progress -- Wendy) 'Furious Rampage' -- A spell which causes a creature to go on a vicoius rampage attacking enemies.
@@ -30,11 +35,15 @@ SMALL CARD SET -- GUARDIANS/ADDER
 
 #Minerva
 
+* 'Mage's Apprentice' -- A mage who enters the battlefield and casts a magic missile at an enemy creature when she does so. A young sorceress in the middle of preparing to cast an attack spell should be depicted. 
+* 'Spell Warden' -- A mage who grows more powerful as each spell is cast. A young enigmatic figure, perhaps show power channeling through his hands. Compare with the Blink Mage
+
 
 SMALL CARDS: 
 
 #Entropia
 
+* 'Vampire' -- a creepy looking Vampire creature, perhaps wiping blood from its face after a kill. Or perhaps in the act of grabbing someone and sucking blood from their neck.
 
 SMALL CARDS -- DEATH SPELLS -- (In progress -- Killerkun)
 * 'Dark Fate' -- A spell which makes an opponent sacrifice one of their creatures. Should portray a person or creature dying, perhaps of some kind of mysterious sickness. Could also have a fairly symbolic representation such as showing a tombstone.
@@ -46,30 +55,22 @@ SMALL CARDS -- DEATH SPELLS -- (In progress -- Killerkun)
 
 
 #UNSORTED
-* 'Infantry Support'
 * 'Kelos, the Devourer'
 * 'Liana, the Lost Saint'
-* 'Mage's Apprentice'
 * 'Mistlands'
 * 'Morphling'
 * 'Mystic Scholar'
 * 'Nether Word'
 * 'Nightblade'
-* 'Orin's Phalanx'
 * 'Pestilence'
 * 'Prayer of the Valorous'
 * 'Pyre Zombie'
 * 'Pyromancer'
 * 'Radiant Guardian'
 * 'Relentless Behemoth'
-* 'Rider of the Thorn'
 * 'Rihn's Crusader'
-* 'Spell Warden'
 * 'Temple of Many Blessings'
-* 'Treant Sapling'
 * 'Tulnun Friar'
-* 'Vampire'
-* 'Warrior Elite'
 
 
 #In progress/assigned
