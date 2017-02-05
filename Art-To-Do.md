@@ -22,7 +22,7 @@ SMALL CARDS -- SPELLS:
 
 #Gaea
 
-* 'Treant Sapling' -- A baby version of the Elder Treant (http://theargentlark.com/david/cards/core-food-complete-Elder-Treant.png) -- a smaller tree spirit that will grow over time.
+* 'Treant Sapling' -- (In progress -- Lisa) A baby version of the Elder Treant (http://theargentlark.com/david/cards/core-food-complete-Elder-Treant.png) -- a smaller tree spirit that will grow over time.
 
 * (in progress -- Wendy) 'Battlecry' -- A spell which makes creatures move quickly into battle. Perhaps show a warrior holding his sword in the air. Note this is a Gaea spell so it should not show Materia-style weaponry or armor. It could also show a horde of beasts charging etc.
 * (in progress -- Wendy) 'Furious Rampage' -- A spell which causes a creature to go on a vicoius rampage attacking enemies.
@@ -43,7 +43,7 @@ SMALL CARDS:
 
 #Entropia
 
-* 'Vampire' -- a creepy looking Vampire creature, perhaps wiping blood from its face after a kill. Or perhaps in the act of grabbing someone and sucking blood from their neck.
+* 'Vampire' -- (In progress -- Lisa) a creepy looking Vampire creature, perhaps wiping blood from its face after a kill. Or perhaps in the act of grabbing someone and sucking blood from their neck.
 
 SMALL CARDS -- DEATH SPELLS -- (In progress -- Killerkun)
 * 'Dark Fate' -- A spell which makes an opponent sacrifice one of their creatures. Should portray a person or creature dying, perhaps of some kind of mysterious sickness. Could also have a fairly symbolic representation such as showing a tombstone.
