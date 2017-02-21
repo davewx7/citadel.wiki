@@ -33,8 +33,8 @@ SMALL CARD SET -- GUARDIANS/ADDER
 
 #Minerva
 
-* 'Mage's Apprentice' -- A mage who enters the battlefield and casts a magic missile at an enemy creature when she does so. A young sorceress in the middle of preparing to cast an attack spell should be depicted. 
-* 'Spell Warden' -- A mage who grows more powerful as each spell is cast. A young enigmatic figure, perhaps show power channeling through his hands. Compare with the Blink Mage
+* (in progress - Lisa) 'Mage's Apprentice' -- A mage who enters the battlefield and casts a magic missile at an enemy creature when she does so. A young sorceress in the middle of preparing to cast an attack spell should be depicted. 
+* (in progress - Lisa) 'Spell Warden' -- A mage who grows more powerful as each spell is cast. A young enigmatic figure, perhaps show power channeling through his hands. Compare with the Blink Mage
 
 
 SMALL CARDS: 
