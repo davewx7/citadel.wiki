@@ -22,8 +22,6 @@ SMALL CARDS -- SPELLS:
 
 #Gaea
 
-* 'Treant Sapling' -- (In progress -- Lisa) A baby version of the Elder Treant (http://theargentlark.com/david/cards/core-food-complete-Elder-Treant.png) -- a smaller tree spirit that will grow over time.
-
 * (in progress -- Wendy) 'Battlecry' -- A spell which makes creatures move quickly into battle. Perhaps show a warrior holding his sword in the air. Note this is a Gaea spell so it should not show Materia-style weaponry or armor. It could also show a horde of beasts charging etc.
 * (in progress -- Wendy) 'Furious Rampage' -- A spell which causes a creature to go on a vicoius rampage attacking enemies.
 
@@ -43,7 +41,6 @@ SMALL CARDS:
 
 #Entropia
 
-* 'Vampire' -- (In progress -- Lisa) a creepy looking Vampire creature, perhaps wiping blood from its face after a kill. Or perhaps in the act of grabbing someone and sucking blood from their neck.
 
 SMALL CARDS -- DEATH SPELLS -- (In progress -- Killerkun)
 * 'Dark Fate' -- A spell which makes an opponent sacrifice one of their creatures. Should portray a person or creature dying, perhaps of some kind of mysterious sickness. Could also have a fairly symbolic representation such as showing a tombstone.
@@ -210,3 +207,5 @@ SMALL CARDS: - DONE (Lisa)
 * 'Guardian Herald' -- A Guardian creature who holds some kind of banner leading other guardians into battle.
 * 'Guardian Tracker' -- A Guardian dedicated to tracking down enemies of nature. Could be riding a wolf or using a wolf to track.
 * 'Hunting Grounds' -- Forested land on which Guardians hunt. Could show several guardians or wolves moving through hunting prey.
+* 'Treant Sapling' -- (DONE -- Lisa) A baby version of the Elder Treant (http://theargentlark.com/david/cards/core-food-complete-Elder-Treant.png) -- a smaller tree spirit that will grow over time.
+* 'Vampire' -- (DONE -- Lisa) a creepy looking Vampire creature, perhaps wiping blood from its face after a kill. Or perhaps in the act of grabbing someone and sucking blood from their neck.
