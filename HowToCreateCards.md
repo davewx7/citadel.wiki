@@ -8,11 +8,11 @@ To create your own cards, get setup with access to Argentum Age's data folder. Y
 
 Cards are defined in text files, found in the data/ folder. These files include,
 
- * cards-blood.cfg -- the core set collection of Entropia cards.
- * cards-gold.cfg -- the core set collection of Materia cards.
- * cards-scrolls.cfg -- the core set collection of Minerva cards.
- * cards-faith.cfg -- the core set collection of Aether cards.
- * cards-food.cfg -- the core set collection of Gaea cards.
+ * cards-entropia.cfg -- the core set collection of Entropia cards.
+ * cards-materia.cfg -- the core set collection of Materia cards.
+ * cards-minerva.cfg -- the core set collection of Minerva cards.
+ * cards-aether.cfg -- the core set collection of Aether cards.
+ * cards-gaea.cfg -- the core set collection of Gaea cards.
 
 To begin with you can open one of these files in a text editor and look around it to become familiar with it. Search for some of your favorite cards to see how they are defined. 
 
