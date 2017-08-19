@@ -20,7 +20,14 @@ Now, you want to locate the directory that the Argentum Age game rules are synce
 
 Delete this directory (or rename it to something else) and in its place sync the citadel github from https://github.com/davewx7/Citadel
 
-You want to make sure the auto update process doesn't overwrite what you have from github though. To do this you want to go to the folder you installed Argentum Age into and find the **master-config.cfg** file. Find the argument reading "--update-module=true" and change it to "--update-module=false"
+You want to make sure the auto update process doesn't overwrite what you have
+from github though. To do this you want to go to the folder you installed
+Argentum Age into and find the **master-config.cfg** file. Find the argument
+reading `"--update-module=true"` and change it to `"--update-module=false"`.
+Or, if there it exists an argument reading `"--auto-update-module"`, remove it
+or move it from the original `arguments` JSON list to another JSON list keyed
+like `disabled_arguments` or any other thing the application most probably
+will safely ignore.
 
 Now when you run Argentum Age it will use what you synced from github. It might still do some automatic updates to update the Anura engine, but will leave you to sync your game data from github. You're ready to develop.
 
