@@ -1,4 +1,4 @@
-The Stoneclan Berserker is a Gaea character whose attack power becomes higher every time he takes damage -- as he becomes more 'enraged'. He is a deranged, manic fellow, with a twisted and cruel sense of humor, ready to strike back hard at thoes who hurt him.
+The Stoneclan Berserker is a Gaea character whose attack power becomes higher every time he takes damage -- as he becomes more 'enraged'. He is a deranged, manic fellow, with a twisted and cruel sense of humor, ready to strike back hard at those who hurt him.
 
 ![](http://theargentlark.com/david/card-db/Stoneclan-Berserker.png)
 ## Triggers
