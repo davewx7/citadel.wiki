@@ -59,7 +59,7 @@ Human or human-like characters in Argentum Age should be chosen with a diverse r
 | Aether   | Magic of faith and the divine          |
 | Entropia | Magic of death and shadows             |
 | Gaea     | Magic of nature and the wild           |
-| Sapienza | Arcane magic and magic of the elements |
+| Minerva  | Arcane magic and magic of the elements |
 | Materia  | Magic of wealth and empire             |
 
 ### Gameplay
@@ -150,14 +150,14 @@ Human or human-like characters in Argentum Age should be chosen with a diverse r
 * Card Draw
 
 
-#### Sapienza
+#### Minerva
 
 ###### Style
-* Sapienza has the weakest ability to efficiently put power on the board in the form of creatures but makes up for it by having by far the most versatile, varied, and powerful set of evocations of any school and the card draw to help them have just the effect they need in their hand at any time.
-* Sapienza is more likely to transform or deal direct damage with their invocations than they are to have access to hard removal.
-* Sapienza relies on trickery to protect its creatures from their generally higher stat counter parts and to keep them alive long enough to cross the enemy finish line.
-* Sapienza is much more likely to decrease the price of their cards than to gain mana.
-* Sapienza creatures are more likely than any school to have activated abilities and/or abilities that you actively have to pay attention to in your planning.
+* Minerva has the weakest ability to efficiently put power on the board in the form of creatures but makes up for it by having by far the most versatile, varied, and powerful set of evocations of any school and the card draw to help them have just the effect they need in their hand at any time.
+* Minerva is more likely to transform or deal direct damage with their invocations than they are to have access to hard removal.
+* Minerva relies on trickery to protect its creatures from their generally higher stat counter parts and to keep them alive long enough to cross the enemy finish line.
+* Minerva is much more likely to decrease the price of their cards than to gain mana.
+* Minerva creatures are more likely than any school to have activated abilities and/or abilities that you actively have to pay attention to in your planning.
 
 ##### Strong Access to:
 * Card Draw/Deck Manipulation/Permanent hand size bonuses
