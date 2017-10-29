@@ -16,6 +16,8 @@ Cards are defined in text files, found in the data/ folder. These files include,
 
 To begin with you can open one of these files in a text editor and look around it to become familiar with it. Search for some of your favorite cards to see how they are defined. 
 
+Later, if you want to add your own file with cards rather than adding cards to an existing one, edit `cards.cfg` to add your new file to the list -- cards.cfg contains a master list of all files with card definitions.
+
 ## A minimal creature card
 
 Let's get started by defining a minimal creature card and seeing how we can test it in-game. In cards-gold.cfg add the following entry:
