@@ -240,4 +240,4 @@ To purchase this card in your library the card must be known to the *server*. To
 
 You can tweak how a card is displayed in-game -- its cropping and zooming  -- by going to the titlescreen, accessing the debug console with `ctrl+d` and typing `adjustcards`.
 
-This will show all the cards in the game which are considered to have 'complete' art -- that is, have an `artist:` field set. Click on a card, and all the contexts in which that card is used are displayed. You can left-click + drag to adjust the panning and right-click + drag to adjust the zooming to frame the art perfectly.
+Click on a card, and all the contexts in which that card is used are displayed. You can left-click + drag to adjust the panning and right-click + drag to adjust the zooming to frame the art perfectly.
