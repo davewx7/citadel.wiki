@@ -243,3 +243,28 @@ To purchase this card in your library the card must be known to the *server*. To
 You can tweak how a card is displayed in-game -- its cropping and zooming  -- by going to the titlescreen, accessing the debug console with `ctrl+d` and typing `adjustcards`.
 
 Click on a card, and all the contexts in which that card is used are displayed. You can left-click + drag to adjust the panning and right-click + drag to adjust the zooming to frame the art perfectly.
+
+## Renaming Cards
+
+Sometimes we want to rename a card. Early in development of a card this can be done easily. However, once we have distributed a card and players own it, we must always provide that card -- we don't want players to find their card disappearing on them.
+
+we can, however, rename a card by using an **alias**. Suppose we have a card definition like this:
+
+```
+"Old Card Name": {
+    name: "Old Card Name",
+   ...rest of definition....
+}
+```
+
+We can rename it, providing an alias, like this:
+
+```
+"Old Card Name": "New Card Name",
+"New Card Name": {
+    name: "New Card Name",
+   ...rest of definition....
+}
+```
+
+This will make the game understand that any references to "Old Card Name" should now map to "New Card Name".
