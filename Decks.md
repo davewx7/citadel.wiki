@@ -65,10 +65,10 @@ Dominate the board with cheap but strong creatures, damage the player so you hav
 Fast, depends on having more creatures on the board than the opponent. Uses medium creatures with the best power/cost ratio. Usually needs cca 10 turns - depends on a channelled Infernal (cca 7+3 mana) damaging the opponent for several turns.
 
 ## Support
-Use Blessed Lance, Testudo and Inner Strength to let your creatures live a bit longer. Kill too strong creatures with spells. Install the Plague as soon as possible in a lane you don't intend to conquer. Start with Dark Priest and/or Dream Eater to get an early advantage.
+Use Blessed Lance, Testudo and Inner Strength to let your creatures live a bit longer. Kill too strong creatures with spells. Kill weaker creatures with Thunderer installed in a longer lane. Install the Plague as soon as possible in a lane you don't intend to conquer to prepare your life advantage. Start with Dark Priest and/or Dream Eater to get an early advantage.
 
 ## Weakness
-Minerva deck with Translocate and mass-destruction can use this deck's power against its owner. Materia deck with heavy use of armor and moving of creatures may get too close to the citadel and the deck doesn't have too many answers to strong enemy on your summon tile. Protect your Infernal
+Minerva deck with Translocate and mass-destruction can use this deck's power against its owner. Materia deck with heavy use of armor and moving of creatures may get too close to the citadel and the deck doesn't have too many answers to strong enemy on your summon tile. Losing the Infernal equals to cca 4 lost turns - which may be enough for the enemy to break you several seals.
 
 ## Note
-The deck quite quickly gets medium loyality to several schools, however most of the cards do not have any loyality bonus. Using more expensive creatures would unnecessarily slow the deck down - it can cast several creatures per turn in mid/late stage of the game.
+The deck quite quickly gets medium loyality to several schools, however most of the cards do not have any loyality bonus. Using more expensive creatures would unnecessarily slow the deck down - it can cast several creatures per turn in mid/late stage of the game. Beware of life-adding cards (Tree of Life, Temple of many Blessings) if your life is only a bit higher than your enemy's. Expect that at least one of your seals will be broken.
