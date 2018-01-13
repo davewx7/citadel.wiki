@@ -21,7 +21,7 @@ Decks submitted by the players:
 * 2x Hecatomb
 
 ## Strategy
-Cause direct damage to the player by killing his creatures (mostly by spells).
+Let your lands cause direct damage to the opponent when you're killing enemy creatures by spells.
 
 ## Backup strategy
 Repeatedly boost Dark Emissary with Wraith (over 20) and break a seal in one of the middle lanes.
