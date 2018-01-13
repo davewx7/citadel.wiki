@@ -36,7 +36,7 @@ Place Fetid Marsh on opponent's summon tiles so enemy creatures with less than 5
 Aggro deck with haste/swift creatures or spells moving the creatures forward can quickly break two seals before you accumulate enough mana for Hecatomb. The deck has no means for eliminating enemy's buildings. Sometimes there is no cheap enough card to play in the first turn with 3 mana. Minerva deck reducing your hand size (two unblocked Dream Eaters in the first turns) can disrupt this deck.
 
 ## Note
-The loyalty to Entropia is quite low until the late stage of the game - adding expensive cards with high loyalty bonus to the deck doesn't pay off. Discarding is rather discouraged to avoid losing components of the combos. Increasing the deck size is not necessary, usually the opponent has to use the shadow deck sooner in longer games.
+The loyalty to Entropia is quite low for a single-school deck until very late stage of the game - adding expensive cards with high loyalty bonus to the deck doesn't pay off (Frost Blast is not better than Hypotermia, Deathly Arrow deals up to 5 damage). Discarding is rather discouraged to avoid losing components of the combos. Increasing the deck size is not necessary, usually the opponent has to use the shadow deck sooner in longer games.
 
 # Burning Horde (multi-school, 50 cards, creature-based)
 * 3x Plague
@@ -68,7 +68,7 @@ Fast, depends on having more creatures on the board than the opponent. Uses medi
 Use Blessed Lance, Testudo and Inner Strength to let your creatures live a bit longer. Kill too strong creatures with spells. Kill weaker creatures with Thunderer installed in a longer lane. Install the Plague as soon as possible in a lane you don't intend to conquer to prepare your life advantage. Start with Dark Priest and/or Dream Eater to get an early advantage.
 
 ## Weakness
-Minerva deck with Translocate and mass-destruction can use this deck's power against its owner. Materia deck with heavy use of armor and moving of creatures may get too close to the citadel and the deck doesn't have too many answers to strong enemy on your summon tile. Losing the Infernal equals to cca 4 lost turns - which may be enough for the enemy to break you several seals.
+Minerva deck with Translocate and mass-destruction can use this deck's power against its owner. Materia deck with heavy use of armor and moving of creatures may get too close to the citadel and the deck doesn't have too many answers to strong enemy on your summon tile except discarding in a hope for Knife or Obliterate. Losing the Infernal leads to cca 4 lost turns - which may be enough for the enemy to break you several seals.
 
 ## Note
 The deck quite quickly gets medium loyality to several schools, however most of the cards do not have any loyality bonus. Using more expensive creatures would unnecessarily slow the deck down - it can cast several creatures per turn in mid/late stage of the game. Beware of life-adding cards (Tree of Life, Temple of many Blessings) if your life is only a bit higher than your enemy's. Expect that at least one of your seals will be broken.
