@@ -20,17 +20,23 @@ Decks submitted by the players:
 * 3x Soul Thief
 * 2x Hecatomb
 
-Strategy: Cause direct damage to the player by killing his creatures (mostly by spells).
+## Strategy
+Cause direct damage to the player by killing his creatures (mostly by spells).
 
-Backup strategy: Repeatedly boost Dark Emissary with Wraith (over 20) and break a seal in one of the middle lanes.
+## Backup strategy
+Repeatedly boost Dark Emissary with Wraith (over 20) and break a seal in one of the middle lanes.
 
-Pace: Slow, depends on installing expensive lands - Blood Altar and/or Doomsday Crypt and optionally Plague. Better suited for 5-lane board but works well also on 3 lanes.
+## Pace
+Slow, depends on installing expensive lands - Blood Altar and/or Doomsday Crypt and optionally Plague. Better suited for 5-lane board but works well also on 3 lanes.
 
-Support: Place Fetid Marsh on opponent's summon tiles so enemy creatures with less than 5 life die before reaching the seal. Place Swamp to your summon tiles so Wraith can kill enemies of any power which are close to your citadel. Place Plague to opponent's summon tile in a lane you don't intend to conquer. Wipe the board with Hecatomb when enemy overwhelms you with strong creatures. Repeatedly poison enemies with Blightstone (will lose -1/-1 for every poison counter every turn).
+## Support
+Place Fetid Marsh on opponent's summon tiles so enemy creatures with less than 5 life die before reaching the seal. Place Swamp to your summon tiles so Wraith can kill enemies of any power which are close to your citadel. Place Plague to opponent's summon tile in a lane you don't intend to conquer. Wipe the board with Hecatomb when enemy overwhelms you with strong creatures. Repeatedly poison enemies with Blightstone (will lose -1/-1 for every poison counter every turn).
 
-Weakness: Aggro deck with haste/swift creatures or spells moving the creatures forward can quickly break two seals before you accumulate enough mana for Hecatomb. The deck has no means for eliminating enemy's buildings. Sometimes there is no cheap enough card to play in the first turn with 3 mana. Minerva deck reducing your hand size (two unblocked Dream Eaters in the first turns) can disrupt this deck.
+## Weakness
+Aggro deck with haste/swift creatures or spells moving the creatures forward can quickly break two seals before you accumulate enough mana for Hecatomb. The deck has no means for eliminating enemy's buildings. Sometimes there is no cheap enough card to play in the first turn with 3 mana. Minerva deck reducing your hand size (two unblocked Dream Eaters in the first turns) can disrupt this deck.
 
-Note: The loyalty to Entropia is quite low until the late stage of the game - adding expensive cards with high loyalty bonus to the deck doesn't pay off. Discarding is rather discouraged to avoid losing components of the combos. Increasing the deck size is not necessary, usually the opponent has to use the shadow deck sooner in longer games.
+## Note
+The loyalty to Entropia is quite low until the late stage of the game - adding expensive cards with high loyalty bonus to the deck doesn't pay off. Discarding is rather discouraged to avoid losing components of the combos. Increasing the deck size is not necessary, usually the opponent has to use the shadow deck sooner in longer games.
 
 # Burning Horde (multi-school, 50 cards, creature-based)
 * 3x Plague
@@ -52,12 +58,17 @@ Note: The loyalty to Entropia is quite low until the late stage of the game - ad
 * 2x Thunderer
 * 3x Infernal
 
-Strategy: Dominate the board with cheap but strong creatures, damage the player so you have more remaining life and finish the player with channelled Infernal(s).
+## Strategy
+Dominate the board with cheap but strong creatures, damage the player so you have more remaining life and finish the player with channelled Infernal(s).
 
-Pace: Fast, depends on having more creatures on the board than the opponent. Uses medium creatures with the best power/cost ratio. Usually needs cca 10 turns - depends on a channelled Infernal (cca 7+3 mana) damaging the opponent for several turns.
+## Pace
+Fast, depends on having more creatures on the board than the opponent. Uses medium creatures with the best power/cost ratio. Usually needs cca 10 turns - depends on a channelled Infernal (cca 7+3 mana) damaging the opponent for several turns.
 
-Support: Use Blessed Lance, Testudo and Inner Strength to let your creatures live a bit longer. Kill too strong creatures with spells. Install the Plague as soon as possible in a lane you don't intend to conquer. Start with Dark Priest and/or Dream Eater to get an early advantage.
+## Support
+Use Blessed Lance, Testudo and Inner Strength to let your creatures live a bit longer. Kill too strong creatures with spells. Install the Plague as soon as possible in a lane you don't intend to conquer. Start with Dark Priest and/or Dream Eater to get an early advantage.
 
-Weakness: Minerva deck with Translocate and mass-destruction can use this deck's power against its owner. Materia deck with heavy use of armor and moving of creatures may get too close to the citadel and the deck doesn't have too many answers to strong enemy on your summon tile. Protect your Infernal
+## Weakness
+Minerva deck with Translocate and mass-destruction can use this deck's power against its owner. Materia deck with heavy use of armor and moving of creatures may get too close to the citadel and the deck doesn't have too many answers to strong enemy on your summon tile. Protect your Infernal
 
-Note: The deck quite quickly gets medium loyality to several schools, however most of the cards do not have any loyality bonus. Using more expensive creatures would unnecessarily slow the deck down - it can cast several creatures per turn in mid/late stage of the game.
+## Note
+The deck quite quickly gets medium loyality to several schools, however most of the cards do not have any loyality bonus. Using more expensive creatures would unnecessarily slow the deck down - it can cast several creatures per turn in mid/late stage of the game.
