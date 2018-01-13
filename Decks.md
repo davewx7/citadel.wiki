@@ -59,10 +59,10 @@ The loyalty to Entropia is quite low for a single-school deck until very late st
 * 3x Infernal
 
 ## Strategy
-Dominate the board with cheap but strong creatures, damage the player so you have more remaining life and finish the player with channelled Infernal(s).
+Control the board with cheap but strong creatures, have slightly more life than the opponent and damage all players with channelled Infernal(s).
 
 ## Pace
-Fast, depends on having more creatures on the board than the opponent. Uses medium creatures with the best power/cost ratio. Usually needs cca 10 turns - depends on a channelled Infernal (cca 7+3 mana) damaging the opponent for several turns.
+Fast, depends on having more creatures on the board than the opponent. Uses medium creatures of any school with the best power/cost ratio. Usually needs cca 10 turns - depends on a channelled Infernal (cca 7+3 mana) damaging the opponent for several turns.
 
 ## Support
 Use Blessed Lance, Testudo and Inner Strength to let your creatures live a bit longer. Kill too strong creatures with spells. Kill weaker creatures with Thunderer installed in a longer lane. Install the Plague as soon as possible in a lane you don't intend to conquer to prepare your life advantage. Start with Dark Priest and/or Dream Eater to get an early advantage.
