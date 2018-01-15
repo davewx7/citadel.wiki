@@ -50,13 +50,13 @@ Pre-built decks included in the game:
 * 3x Skeleton
 * 3x Diseased Corpse
 * 3x Duskwind Obelisk
-* 3x Ghost
+* 3x Ghost (Wraith?)
 * 3x Grave Stalker
 * 3x Nightblade
 * 3x Blood Altar
 * 2x Dark Emissary
 * 3x Flesh Golem
-* 3x Vampire
+* 3x Vampire (Soul Thief?)
 
 # Entropic Scholars (Entropia and Minerva)
 * 3x Hypothermia
@@ -71,7 +71,7 @@ Pre-built decks included in the game:
 * 3x Skeletal Parasite
 * 3x Diseased Corpse
 * 3x Duskwind Obelisk
-* 2x Ghost
+* 2x Ghost (?)
 * 2x Endless Studies
 * 3x Mage's Apprentice
 * 3x Blood Altar
@@ -89,7 +89,7 @@ Pre-built decks included in the game:
 * 3x Guardian Tracker
 * 3x Green Adder
 * 3x Savage Wolf
-* 3x Troll Whelp
+* 3x Troll Whelp (?)
 * 3x Wolf Rider
 * 3x Guardian Tunneler
 * 3x Intense Warfare
@@ -131,7 +131,7 @@ Pre-built decks included in the game:
 * 3x Mine
 * 3x Shield Bearer
 * 3x Anthem of Battle
-* 3x Eager Swordsman
+* 3x Eager Swordsman (Warrior Elite?)
 * 3x Loyal Guard
 * 3x Man-at-Arms
 * 2x Thunderer
