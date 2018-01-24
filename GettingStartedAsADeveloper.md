@@ -15,8 +15,11 @@ You should have run the game at least once and started it up. Then quit the game
 
 Now, you want to locate the directory that the Argentum Age game rules are synced to.
 
- - On Windows this will be something like User\(your username)\AppData\Roaming\citadel\dlc\citadel
- - On OSX this will be something like ~/Library/Application Support/citadel/dlc/citadel
+ - On Windows this will be something like `User\(your username)\AppData\Roaming\citadel\dlc\citadel`.
+ - On macOS this will be something like `~/Library/Application Support/citadel/dlc/citadel/`.
+ - On GNU/Linux this will be something like `/PATH/TO/ARGENTUM_AGE/aa/`, but was previously something
+   like `~/.citadel/dlc/citadel/` so your mileage may vary depending on how old is your original
+   install of Argentum Age.
 
 Delete this directory (or rename it to something else) and in its place sync the citadel github from https://github.com/davewx7/Citadel
 
