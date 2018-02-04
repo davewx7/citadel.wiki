@@ -72,3 +72,36 @@ Minerva deck with Translocate and mass-destruction can use this deck's power aga
 
 ## Note
 The deck quite quickly gets medium loyality to several schools, however most of the cards do not have any loyality bonus. Using more expensive creatures would unnecessarily slow the deck down - it can cast several creatures per turn in mid/late stage of the game. Beware of life-adding cards (Tree of Life, Temple of many Blessings) if your life is only a bit higher than your enemy's. Expect that at least one of your seals will be broken.
+
+# Crusader (mostly AEther, 50 cards, creature-based)
+* 3x Testudo
+* 3x Blessed Lance
+* 2x Oil of Anointing
+* 2x Pasture
+* 3x Angelic Favor
+* 3x Disciple
+* 3x Prayer of the Valorious
+* 2x Rihn's Martyr
+* 3x Smite the Defilers
+* 3x Ardent Defender
+* 3x Chosen Warrior
+* 3x Dawn Obelisk
+* 2x High Guard
+* 3x Knife in the Dark
+* 2x Temple of Triumph
+* 3x Cleric of the Vanguard
+* 3x Rihn's Crusader
+* 2x Warrior of Light
+* 2x Rihn, Incarnate
+
+## Strategy
+Control the board with strong creatures supported by life-adding lands and wipe the enemy with Rihn or boosted Warrior of Light.
+
+## Pace
+Fast, leverags 4+ loyalty to AEther both via lands and creatures. Usually wins with 40 life and overkilling the enemy to cca -20 life. Needs cca 10 turns to cast the Rihn.
+
+## Support
+The lands are more important for boosting the creatures than for the loyalty bonus (4 is enough for Rihn or Prayer, 6 is enough for Warrior of Light).
+
+## Weakness
+Materia creatures with valiant can counter the first-strike, creature moving can circumvent strong defense in early turns. Sometimes lacks a card for the first turn (but usually it doesn't matter and there are many 4 mana cards). Destroying enemy creature on your summon tile is possible but difficult.
