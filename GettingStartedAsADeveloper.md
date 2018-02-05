@@ -130,7 +130,7 @@ Likewise you can edit campaign scenarios, and make most other modifications with
 
 ## Important files
 
-Here are some important files under the Citadel module:
+Here are some important files under the Citadel module (argentum-age/aa/modules/citadel):
 
  * data/cards-food.cfg, cards-blood.cfg, etc. These contain all the card definitions for the different schools.
  * data/campaign-map.cfg: This contains the configuration of the 'world map' with all the map locations on it.
