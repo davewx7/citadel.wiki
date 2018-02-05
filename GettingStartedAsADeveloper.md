@@ -10,7 +10,7 @@ You should have downloaded Argentum Age:
 
  - Windows: http://theargentlark.com/david/ArgentumAge-setup.exe
  - OSX: http://theargentlark.com/david/ArgentumAge-OSX.zip
- - Linux: http://theargentlark.com/files/argentum-age.tar.bz2
+ - Linux: [installation guide](https://github.com/davewx7/citadel/wiki/Installing-on-GNU-Linux)
 
 You should have run the game at least once and started it up. Then quit the game.
 
