@@ -140,8 +140,12 @@ Here are some important files under the Citadel module (argentum-age/aa/modules/
 
  * images/portraits/*.png: This contains all the card art.
 
+The *.cfg files use JSON-like format for declarative description of lists of objects and their properties. Any code required for game rules or card's special effects is stored as string value of a dictionary where keys are events which trigger the code.
+
 ## Relevant Links:
 
 The game uses the Frogatto Formula Language (FFL), and here are some brief introductions to the FFL:
 * http://www.frogatto.com/?p=1060
 * http://www.frogatto.com/?p=999
+
+The code is purely functional (immutable architecture) with syntax slightly similar to Python, uses classes and functions and usually responds to an event by returning a list of commands which are first evaluated and then executed by the game engine. Conditions in the code ("if") are realised using ternary operator returning a value, repetitions ("for") are replaced by list comprehensions, map() function or find() function with boolean criteria etc. For example Dark Priest has triggered ability activated by on_summoned event which finds creatures in the same lane owned by different player and returns list of two commands if none are found: inflict 3 damage to the opponent and add animation hint for player damage.
