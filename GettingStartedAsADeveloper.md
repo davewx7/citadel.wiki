@@ -10,6 +10,7 @@ You should have downloaded Argentum Age:
 
  - Windows: http://theargentlark.com/david/ArgentumAge-setup.exe
  - OSX: http://theargentlark.com/david/ArgentumAge-OSX.zip
+ - Linux: http://theargentlark.com/files/argentum-age.tar.bz2
 
 You should have run the game at least once and started it up. Then quit the game.
 
@@ -149,3 +150,5 @@ The game uses the Frogatto Formula Language (FFL), and here are some brief intro
 * http://www.frogatto.com/?p=999
 
 The code is purely functional (immutable architecture) with syntax slightly similar to Python, uses classes and functions and usually responds to an event by returning a list of commands which are first evaluated and then executed by the game engine. Conditions in the code ("if") are realised using ternary operator returning a value, repetitions ("for") are replaced by list comprehensions, map() function or find() function with boolean criteria etc. For example Dark Priest has triggered ability activated by on_summoned event which finds creatures in the same lane owned by different player and returns list of two commands if none are found: inflict 3 damage to the opponent and add animation hint for player damage.
+
+[HOWTO for creating own cards](https://github.com/davewx7/citadel/wiki/HowToCreateCards)
