@@ -20,7 +20,7 @@ Later, if you want to add your own file with cards rather than adding cards to a
 
 ## A minimal creature card
 
-Let's get started by defining a minimal creature card and seeing how we can test it in-game. In cards-gold.cfg add the following entry:
+Let's get started by defining a minimal creature card and seeing how we can test it in-game. In cards-materia.cfg add the following entry:
 
 ```
 	"Example Warrior": {
