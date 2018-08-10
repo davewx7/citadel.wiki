@@ -1,26 +1,26 @@
 ## Core Set cards that are currently using a Palette Swap and need their own art
 
-* Certain Death is a palette swap of Knife in the Dark
+* Certain Death (**DONE**) is a palette swap of Knife in the Dark
+* House of Meditation is a palette swap of Library
+* Inner Strength is a palette swap of Furious Rampage
+* Gatehouse is a palette swap of Wall of Stone
+* Frost Blast is a palette swap of Hypothermia
+* Kala's Faithful is a palette swap of Disciple
+* Reinforcements is a palette swap of Thunderer
+* Last Stand is a palette swap of Anthem of Battle
+* Ambush is a palette swap of Intense Warfare
 * Cultist, Dark Priest, and Enlightened Monk are a palette swap of Soothsayer
+* Militant Priest is the same image as Ardent Defender
 * Feral Beast is a palette swap of Cave Troll
 * Dark Spire is a palette swap of Duskwind Obelisk
-* Doomsayer is a palette swap of Acolyte
-* Reinforcements is a palette swap of Thunderer
-* Inner Strength is a palette swap of Furious Rampage
-* Frost Blast is a palette swap of Hypothermia
-* House of Meditation is a palette swap of Library
-* Kala's Faithful is a palette swap of Disciple
-* Terramorph is a palette swap of Overgrowth
-* Tainted Beast and Deepwood Shaman are palette swaps of Wolf Rider
 * Glade of Fury and Temple of Triumph are a palette swap of Dawn Obelisk
-* Gatehouse is a palette swap of Wall of Stone
+* Tainted Beast and Deepwood Shaman are palette swaps of Wolf Rider
 * Wild Warrior and Doomed Warrior are a palette swap of Mercenary
 * Frugal Scholar and Dark Scholar are a palette swap of Fate Seer
 * Druidic Scholar is a palette swap of Ilz Apprentice
-* Ambush is a palette swap of Intense Warfare
 * Tactical Advantage is a palette swap of Testudo
-* Last Stand is a palette swap of Anthem of Battle
-* Militant Priest is the same image as Ardent Defender
+* Doomsayer is a palette swap of Acolyte
+* Terramorph is a palette swap of Overgrowth
 
 
 ## Core Art Wishlist
