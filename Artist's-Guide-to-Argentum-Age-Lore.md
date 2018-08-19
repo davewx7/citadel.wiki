@@ -10,7 +10,7 @@ The Argentum Age has regressed the technology level to something roughly equal t
 
 ## Technology Guidelines
 
-- Pay attention to the school a card is in when considering technology. Generally, Sapienza is the school most interested in using and understanding ancient technology. Materia will willingly craft ancient technology into new items, and Entropia is willing to use ancient technology in somewhat horrifying and grotesque ways. Gaea and Aether are both generally hostile to the use of technology.
+- Pay attention to the school a card is in when considering technology. Generally, Minerva is the school most interested in using and understanding ancient technology. Materia will willingly craft ancient technology into new items, and Entropia is willing to use ancient technology in somewhat horrifying and grotesque ways. Gaea and Aether are both generally hostile to the use of technology.
 - Artifacts might look advanced but should look very different from technology we might recognize from the real world. For instance, the Library card shows an interface which looks vaguely like a screen but is not recognizable as real-world screens and is shown against the background of ancient looking architecture:
 
 ![](http://theargentlark.com/david/art-guidelines/greatlibrary.png)
