@@ -1,10 +1,10 @@
 ## Core Set cards that are currently using a Palette Swap and need their own art
 
 * Certain Death (**DONE**) is a palette swap of Knife in the Dark
-* House of Meditation is a palette swap of Library
+* House of Meditation (**DONE**) is a palette swap of Library
 * Inner Strength is a palette swap of Furious Rampage
 * Gatehouse is a palette swap of Wall of Stone
-* Frost Blast is a palette swap of Hypothermia
+* Frost Blast (**DONE**) is a palette swap of Hypothermia
 * Kala's Faithful is a palette swap of Disciple
 * Reinforcements is a palette swap of Thunderer
 * Last Stand is a palette swap of Anthem of Battle
