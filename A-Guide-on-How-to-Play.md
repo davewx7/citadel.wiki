@@ -1,18 +1,18 @@
-Argentum Age has a complex gameplay. And while its gaming rules resembles other CCGs like MtG or Hearthstone for a little, there are fairly much differences to make the gameplay unique enough. So one can't learn the tricks of the game just by borrowing experiences from other games.So I think a guide for new players should be helpful. 
+Argentum Age has a complex gameplay, and while its gaming rules resemble other CCGs like MtG or Hearthstone to some extent, there are enough differences to make the gameplay quite unique so one can't learn the tricks of the game just by borrowing experiences from other games. This is why a guide for new players should be helpful. 
 
-Admittedly, at this stage even the developers are not extremelly good with the game. There are still large room for exploration and optimization. But still, at least we can offer some basic tips here.
+Admittedly, at this stage even the developers are not extremely good at the game. There is still a lot of room for exploration and optimization. But still, at least we can offer some basic tips here.
 
 #Basic concepts: 
 
---Resource Managements--
+--Resource Management--
 
-The goal of the game is to bring your opponent's life to 0, and you are equipped with different kinds of expendable tools to help you achieve the goal. You use *mana* to play the *cards*, thus dealing damage to your opponent mainly through the *board*, while soaking your opponent's damage with your own *life* during the limited *time* of the process. These resources are exchangable. For example, you can play a card to draw more cards, exchanging mana into card. Or you can choose not to answer an opponent's threat, exchanging your health into the mana and the cards that you saved. Fairly like MtG or Hearthstone, ultimately the game is about managing your resources.	
+The goal of the game is to bring your opponent's life to 0, and you are equipped with different kinds of expendable tools to help you achieve this goal. You use *mana* to play the *cards*, thus dealing damage to your opponent mainly through the *board*, while soaking up your opponent's damage with your own *life* during the limited *time* of the process. These resources are exchangable. For example, you can play a card to draw more cards, exchanging mana into card. Or you can choose not to answer an opponent's threat, exchanging your health into the mana and the cards that you saved. Somewhat like MtG or Hearthstone, ultimately the game is about managing your resources.	
 
 Here are some basic concepts:
 
 --Card Advantage--
 
-The greatest difference of Argentum Age from other similar games is that you draw to your handsize at the start of your turns instead of drawing one card and you can freely discard. Therefore you would seldom run out of cards.
+The greatest difference between Argentum Age and other similar games is that you draw to your handsize at the start of your turns instead of drawing one card, and you can freely discard. Therefore you will seldom run out of cards.
 
 However, card advantage still exists in the game, though assuming a different form. You don't worry about having no card to play, but you still want to always have good cards or right cards to play. So, generally speaking it's important to increase your handsize by seizing villages or by playing cards like Library, for it allows you to keep situational cards in hand and to have better options. And if your handsize is not large enough, you need to actively discard to ensure that you keep having good cards to play.
 
